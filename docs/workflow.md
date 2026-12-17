@@ -1,6 +1,12 @@
 # Actual workflow diagrams
 
-The source of orchestration truth is app/workflows/lead_graph.py. Arrows describe execution order; optional provider calls depend on mode. The React graph is an inspection aid, not the scheduler.
+## Assessment workflow diagram
+
+![Relay AI workflow from source capture to CRM, routing, review, and failure recovery](relay-ai-workflow.svg)
+
+[Download the one-page PDF](relay-ai-workflow.pdf) · [Open the vector diagram](relay-ai-workflow.svg)
+
+The handout shows the direct assessment path. The qualification agent proposes structured facts. Code validates evidence, calculates the score, and decides whether an action is allowed. The CRM stores the event result and any outbox or review record. Review can pause the graph until an authorized decision arrives. The demo uses offline qualification and simulated delivery and booking. See the [graph source](../app/workflows/lead_graph.py) and [architecture notes](architecture.md) for implementation details.
 
 ## 1. System architecture
 
@@ -11,11 +17,13 @@ flowchart LR
   UI[React dashboard] <--> API
   API --> AD[Adapters and validation]
   AD --> GRAPH[LangGraph]
-  GRAPH --> EX[Qualification boundary]
+  GRAPH --> EX[Qualification agent and evidence validation]
   EX --> OFF[Offline rules or replay fixtures]
-  EX --> LLM[Optional NVIDIA or HTTPX provider]
+  EX --> LLM[Configured Groq, NVIDIA or HTTPX provider]
   GRAPH <--> CP[(SQLite checkpoints)]
   GRAPH --> CRM[(SQLite CRM and audit)]
+  GRAPH --> SCORE[Deterministic scoring and routing]
+  SCORE --> CRM
   CRM --> VIEWS[Conversations and review tickets]
   API --> ACTION[Deterministic action services]
   ACTION --> SIM[Simulated delivery and calendar]
@@ -31,26 +39,38 @@ flowchart LR
 flowchart TD
   IG[Instagram] --> V[Validate and normalize]
   W[Website] --> V
+  WA_SOURCE[Optional WhatsApp] --> V
+  V -->|Invalid request| INVALID[HTTP 422]
   V --> I{Event receipt exists}
   I -->|Same payload| RE[Return saved result]
   I -->|Changed payload| CO[409 conflict]
   I -->|New| D[Resolve identity]
   D --> G[Guardrails and consent]
-  G --> Q[Extract or safely screen facts]
-  Q --> S{Schema and evidence valid}
-  S -->|Repair allowed| Q
+  G -->|Identity conflict or protected state| TX
+  G -->|Continue| Q[Qualification agent: extract or safely screen facts]
+  Q --> S{Extraction outcome}
+  S -->|Retryable error within budget| RETRY[Bounded backoff or output repair]
+  RETRY --> Q
   S -->|Exhausted| ER[Error queue and review decision]
   S -->|Valid| CL[At most two clarification questions]
   CL --> SC[Deterministic scoring]
   ER --> SC
   SC --> TX[Recheck and commit CRM transaction]
-  TX --> H[Hot invite]
-  TX --> WA[Warm follow-up]
-  TX --> C[Cold park]
-  TX --> HR[Human review]
-  TX --> OO[Opt-out suppression]
-  TX --> P[Project conversation and review records]
-  HR --> PA[Persisted graph interrupt]
+  TX -->|Persisted outcome| R{Route and current consent}
+  R -->|Hot| H[Consultation invite and reply-driven booking]
+  R -->|Warm| WA[Approved follow-up or clarification]
+  R -->|Cold| C[Park without outreach]
+  R -->|Uncertain, unsafe or conflicted| HR[Review ticket and persisted interrupt]
+  R -->|Opted out| OO[Suppress automated actions]
+  R -->|Existing manual or terminal hold| PROTECTED[Record the interaction without new outreach]
+  HR --> RESUME[Authorized resume rechecks current status and consent]
+  TX -->|Transient write failure| DB_RETRY[Rollback and retry within limit]
+  DB_RETRY --> TX
+  DB_RETRY -->|Storage unavailable| QFILE[Sanitized sidecar queue and HTTP 503]
+  H -->|Unavailable slot| ALT[Offer available alternatives]
+  H -->|Delivery retries exhausted| DELIVERY[Record failure and route to review]
+  WA -->|Delivery retries exhausted| DELIVERY
+  DELIVERY --> HR
 ~~~
 
 ## 3. LangGraph transitions
@@ -150,4 +170,4 @@ flowchart LR
   V2[V2 variant] --> RUN
 ~~~
 
-Offline variants use the same rule extractor. Replay variants use frozen outputs. Only a separately authorized and successful live run can establish model/prompt performance. Diagram blocks were checked for balanced syntax and source-node names; no independent Mermaid renderer was installed for image exports.
+Offline variants use the same rule extractor. Replay variants use frozen outputs. A successful live comparison is required to measure current model and prompt performance.

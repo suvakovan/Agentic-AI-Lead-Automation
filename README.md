@@ -61,7 +61,9 @@ React reads FastAPI projections. LangGraph coordinates qualification, safety and
 
 ## End-to-end workflow
 
-Validate → normalize → check event and identity → screen risk → extract and validate → score → commit and route → review or finalize. [Workflow diagrams](docs/workflow.md)
+![Relay AI workflow diagram showing sources, qualification, CRM, scoring, routes and failure recovery](docs/relay-ai-workflow.svg)
+
+[Download the one-page workflow PDF](docs/relay-ai-workflow.pdf) · [Technical workflow diagrams](docs/workflow.md)
 
 ## Technology stack
 
