@@ -114,6 +114,15 @@ class HostedTest(unittest.TestCase):
             r = c.post(WA, content=raw, headers={"x-hub-signature-256": "sha256=" + sig})
             self.assertEqual(r.status_code, 200)
 
+    def test_public_assessment(self):
+        gateway = Gateway(self.cfg, self.password, self.folder, public_demo=True)
+        with TestClient(gateway, base_url=BASE) as client:
+            self.assertIn("React test shell", client.get("/").text)
+            self.assertEqual(client.get("/leads").status_code, 200)
+            self.assertEqual(client.get("/api/v1/evaluation/summary").status_code, 200)
+            self.assertNotIn(self.staff, client.get("/").text)
+            self.assertEqual(client.post(WA, json={}).status_code, 503)
+
     def test_config_fails_closed(self):
         with self.assertRaises(RuntimeError):
             Gateway(self.cfg, "", self.folder)

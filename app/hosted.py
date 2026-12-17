@@ -39,7 +39,8 @@ def matches(a: str, b: str) -> bool:
 
 
 class Gateway:
-    def __init__(self, config: Settings, password: str, dist: Path):
+    def __init__(self, config: Settings, password: str, dist: Path, *, public_demo: bool = False):
+        self.public_demo = public_demo
         if len(password) < 24 or len(config.workflow_reviewer_token.get_secret_value()) < 24:
             raise RuntimeError("Set independent strong demo and staff secrets on the server.")
         if (
@@ -173,7 +174,7 @@ class Gateway:
         html = method in ("GET", "HEAD") and (
             path == "/" or "text/html" in req.headers.get("accept", "")
         )
-        if self.sessions.get(sid, 0) <= now:
+        if not self.public_demo and self.sessions.get(sid, 0) <= now:
             if html:
                 return await reply(HTMLResponse(self.login.replace("<!--error-->", "")))
             return await reply(JSONResponse({"detail": "Sign in to Relay AI."}, 401))
@@ -181,7 +182,8 @@ class Gateway:
             return await self.files(scope, receive, secure)
         if html and not path.startswith(("/api/", "/webhooks/")):
             return await reply(FileResponse(self.dist / "index.html"))
-        # Staff identity comes from this verified session. Ignore client assertions.
+        # The public assessment demo grants access to simulated operations only.
+        # Private mode requires a verified session. Ignore client assertions.
         headers = [
             (k, v)
             for k, v in scope["headers"]
@@ -203,7 +205,7 @@ def create():
         from scripts.seed_demo import seed_demo
 
         seed_demo(str(db))
-    return Gateway(cfg, os.environ["RELAY_DEMO_PASSWORD"], ROOT / "frontend" / "dist")
+    return Gateway(cfg, os.environ["RELAY_DEMO_PASSWORD"], ROOT / "frontend" / "dist", public_demo=True)
 
 
 if __name__ == "__main__":
