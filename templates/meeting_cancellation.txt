@@ -1,0 +1,1 @@
+Your consultation ({booking_ref}) has been cancelled. If you would like to schedule another time later, please reply to this message.

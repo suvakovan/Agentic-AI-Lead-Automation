@@ -1,0 +1,4 @@
+The requested slot is unavailable. Here are verified available options ({timezone}):
+{alternatives}
+
+Please reply with your preferred option.

@@ -1,0 +1,46 @@
+{
+  "name": "Relay AI - Intelligent Lead Automation",
+  "nodes": [
+    {"id":"insta-hook","name":"Instagram Lead Webhook","type":"n8n-nodes-base.webhook","typeVersion":2,"position":[0,0],"webhookId":"relay-instagram","parameters":{"httpMethod":"POST","path":"relay-ai/instagram","authentication":"headerAuth","responseMode":"responseNode","options":{}}},
+    {"id":"website-hook","name":"Website Lead Webhook","type":"n8n-nodes-base.webhook","typeVersion":2,"position":[0,240],"webhookId":"relay-website","parameters":{"httpMethod":"POST","path":"relay-ai/website","authentication":"headerAuth","responseMode":"responseNode","options":{}}},
+    {"id":"insta-request","name":"Instagram Backend Request","type":"n8n-nodes-base.httpRequest","typeVersion":4.2,"position":[260,0],"parameters":{"method":"POST","url":"http://127.0.0.1:8000/webhooks/instagram","sendHeaders":true,"headerParameters":{"parameters":[{"name":"X-Relay-Correlation-ID","value":"={{ $json.headers['x-relay-correlation-id'] || '' }}"}]},"sendBody":true,"specifyBody":"json","jsonBody":"={{ JSON.stringify($json.body) }}","options":{"timeout":240000}}},
+    {"id":"website-request","name":"Website Backend Request","type":"n8n-nodes-base.httpRequest","typeVersion":4.2,"position":[260,240],"parameters":{"method":"POST","url":"http://127.0.0.1:8000/webhooks/website","sendHeaders":true,"headerParameters":{"parameters":[{"name":"X-Relay-Correlation-ID","value":"={{ $json.headers['x-relay-correlation-id'] || '' }}"}]},"sendBody":true,"specifyBody":"json","jsonBody":"={{ JSON.stringify($json.body) }}","options":{"timeout":240000}}},
+    {"id":"receipt","name":"Sanitize Backend Receipt","type":"n8n-nodes-base.code","typeVersion":2,"position":[540,120],"parameters":{"jsCode":"const x = $input.first().json; if (!x.success || !x.lead_id || !x.workflow_id || !x.event_id || !['Hot','Warm','Cold'].includes(x.score)) throw new Error('Invalid backend receipt'); const branch = x.next_action === 'suppress' ? 'opt_out' : ['human_review','review_in_progress'].includes(x.next_action) || x.workflow_status === 'pending_review' ? 'review' : x.is_duplicate ? 'duplicate' : ['await_meeting_preference','await_confirmation'].includes(x.next_action) ? 'hot' : x.next_action === 'await_customer' ? 'warm' : x.status === 'Parked' ? 'cold' : 'other'; return [{json: {lead_id:x.lead_id,event_id:x.event_id,source:x.source,workflow_id:x.workflow_id,workflow_status:x.workflow_status,correlation_id:x.correlation_id,score:x.score,status:x.status,next_action:x.next_action,is_duplicate:x.is_duplicate,branch}}];"}},
+    {"id":"switch","name":"Route Recorded Decision","type":"n8n-nodes-base.switch","typeVersion":3,"position":[780,120],"parameters":{"rules":{"values":[
+      {"conditions":{"options":{"caseSensitive":true,"leftValue":"","typeValidation":"strict"},"conditions":[{"leftValue":"={{ $json.branch }}","rightValue":"hot","operator":{"type":"string","operation":"equals"}}],"combinator":"and"},"renameOutput":true,"outputKey":"Hot"},
+      {"conditions":{"options":{"caseSensitive":true,"leftValue":"","typeValidation":"strict"},"conditions":[{"leftValue":"={{ $json.branch }}","rightValue":"warm","operator":{"type":"string","operation":"equals"}}],"combinator":"and"},"renameOutput":true,"outputKey":"Warm"},
+      {"conditions":{"options":{"caseSensitive":true,"leftValue":"","typeValidation":"strict"},"conditions":[{"leftValue":"={{ $json.branch }}","rightValue":"cold","operator":{"type":"string","operation":"equals"}}],"combinator":"and"},"renameOutput":true,"outputKey":"Cold"},
+      {"conditions":{"options":{"caseSensitive":true,"leftValue":"","typeValidation":"strict"},"conditions":[{"leftValue":"={{ $json.branch }}","rightValue":"review","operator":{"type":"string","operation":"equals"}}],"combinator":"and"},"renameOutput":true,"outputKey":"Human review"},
+      {"conditions":{"options":{"caseSensitive":true,"leftValue":"","typeValidation":"strict"},"conditions":[{"leftValue":"={{ $json.branch }}","rightValue":"opt_out","operator":{"type":"string","operation":"equals"}}],"combinator":"and"},"renameOutput":true,"outputKey":"Opt out"},
+      {"conditions":{"options":{"caseSensitive":true,"leftValue":"","typeValidation":"strict"},"conditions":[{"leftValue":"={{ $json.branch }}","rightValue":"duplicate","operator":{"type":"string","operation":"equals"}}],"combinator":"and"},"renameOutput":true,"outputKey":"Duplicate"},
+      {"conditions":{"options":{"caseSensitive":true,"leftValue":"","typeValidation":"strict"},"conditions":[{"leftValue":"={{ $json.branch }}","rightValue":"other","operator":{"type":"string","operation":"equals"}}],"combinator":"and"},"renameOutput":true,"outputKey":"Other"}
+    ]},"options":{}}},
+    {"id":"hot","name":"Hot Receipt","type":"n8n-nodes-base.noOp","typeVersion":1,"position":[1040,-180],"parameters":{}},
+    {"id":"warm","name":"Warm Receipt","type":"n8n-nodes-base.noOp","typeVersion":1,"position":[1040,-60],"parameters":{}},
+    {"id":"cold","name":"Cold Receipt","type":"n8n-nodes-base.noOp","typeVersion":1,"position":[1040,60],"parameters":{}},
+    {"id":"review","name":"Human Review Receipt","type":"n8n-nodes-base.noOp","typeVersion":1,"position":[1040,180],"parameters":{}},
+    {"id":"optout","name":"Opt Out Receipt","type":"n8n-nodes-base.noOp","typeVersion":1,"position":[1040,300],"parameters":{}},
+    {"id":"duplicate","name":"Duplicate Receipt","type":"n8n-nodes-base.noOp","typeVersion":1,"position":[1040,420],"parameters":{}},
+    {"id":"other","name":"Other Status Receipt","type":"n8n-nodes-base.noOp","typeVersion":1,"position":[1040,540],"parameters":{}},
+    {"id":"respond","name":"Respond to Webhook","type":"n8n-nodes-base.respondToWebhook","typeVersion":1.4,"position":[1300,120],"parameters":{"respondWith":"json","responseBody":"={{ JSON.stringify($json) }}","options":{}}},
+    {"id":"note","name":"Responsibilities","type":"n8n-nodes-base.stickyNote","typeVersion":1,"position":[0,-200],"parameters":{"content":"n8n transports the event. Relay validates inputs and owns scoring, consent, human review, CRM and simulated actions. Configure webhook authentication before use.","height":150,"width":700}}
+  ],
+  "connections": {
+    "Instagram Lead Webhook":{"main":[[{"node":"Instagram Backend Request","type":"main","index":0}]]},
+    "Website Lead Webhook":{"main":[[{"node":"Website Backend Request","type":"main","index":0}]]},
+    "Instagram Backend Request":{"main":[[{"node":"Sanitize Backend Receipt","type":"main","index":0}]]},
+    "Website Backend Request":{"main":[[{"node":"Sanitize Backend Receipt","type":"main","index":0}]]},
+    "Sanitize Backend Receipt":{"main":[[{"node":"Route Recorded Decision","type":"main","index":0}]]},
+    "Route Recorded Decision":{"main":[[{"node":"Hot Receipt","type":"main","index":0}],[{"node":"Warm Receipt","type":"main","index":0}],[{"node":"Cold Receipt","type":"main","index":0}],[{"node":"Human Review Receipt","type":"main","index":0}],[{"node":"Opt Out Receipt","type":"main","index":0}],[{"node":"Duplicate Receipt","type":"main","index":0}],[{"node":"Other Status Receipt","type":"main","index":0}]]},
+    "Hot Receipt":{"main":[[{"node":"Respond to Webhook","type":"main","index":0}]]},
+    "Warm Receipt":{"main":[[{"node":"Respond to Webhook","type":"main","index":0}]]},
+    "Cold Receipt":{"main":[[{"node":"Respond to Webhook","type":"main","index":0}]]},
+    "Human Review Receipt":{"main":[[{"node":"Respond to Webhook","type":"main","index":0}]]},
+    "Opt Out Receipt":{"main":[[{"node":"Respond to Webhook","type":"main","index":0}]]},
+    "Duplicate Receipt":{"main":[[{"node":"Respond to Webhook","type":"main","index":0}]]},
+    "Other Status Receipt":{"main":[[{"node":"Respond to Webhook","type":"main","index":0}]]}
+  },
+  "settings":{"executionOrder":"v1","saveDataSuccessExecution":"none","saveDataErrorExecution":"none","saveManualExecutions":false},
+  "pinData":{},
+  "active":false
+}

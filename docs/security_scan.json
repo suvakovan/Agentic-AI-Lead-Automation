@@ -1,0 +1,6 @@
+{
+  "scanned_files": 472,
+  "findings": [],
+  "scope": "Source, public reports, samples, logs outside excluded folders, env examples, frontend/dist.",
+  "limitations": "Heuristic working-tree scan. Local .env and private runtime directories excluded. Scan staged blobs and commit history separately before publishing."
+}

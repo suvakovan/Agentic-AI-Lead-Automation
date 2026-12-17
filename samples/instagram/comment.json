@@ -1,0 +1,12 @@
+{
+  "mid": "ig_comment_002",
+  "sender": {
+    "username": "cafe_demo"
+  },
+  "text": "I own a cafe. Can you build an AI chatbot for our menu?",
+  "message_type": "comment",
+  "timestamp": "2026-10-01T14:15:00+05:30",
+  "metadata": {
+    "post_id": "demo-post-9"
+  }
+}

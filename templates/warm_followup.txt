@@ -1,0 +1,3 @@
+Thank you for your interest in {service}. {questions}
+
+Reply STOP if you prefer not to receive further messages.

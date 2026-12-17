@@ -1,0 +1,1 @@
+The last answer did not validate. Re-extract from the original user data only. Return a bare JSON object with exactly the requested keys and types, no Markdown or extra commentary. Use null for every unsupported optional fact.

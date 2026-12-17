@@ -1,0 +1,11 @@
+{
+  "submission_id": "web_service_003",
+  "form": {
+    "email": "service@example.test",
+    "service": "Website development",
+    "budget_inr": 90000,
+    "timeline_days": 14,
+    "message": "I need a website in 14 days. Budget INR 90000."
+  },
+  "message_type": "service_enquiry"
+}

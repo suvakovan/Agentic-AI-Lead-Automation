@@ -1,0 +1,494 @@
+[
+  {
+    "id": "T01",
+    "group": "hot",
+    "source": "website",
+    "language": "English",
+    "payload": {
+      "submission_id": "audit-T01",
+      "form": {
+        "message": "We need a dashboard for inventory in 18 days. Our budget is INR 87000.",
+        "email": "t01@example.test"
+      }
+    },
+    "expected": {
+      "fields": {
+        "need": "analytics",
+        "budget_inr": 87000,
+        "timeline_days": 18,
+        "intent": "project",
+        "role": null,
+        "risk": "normal",
+        "company": null,
+        "location": null,
+        "project_description": "dashboard for inventory",
+        "budget_currency": "INR",
+        "urgency": "high",
+        "missing_fields": [
+          "role"
+        ],
+        "risk_flags": [],
+        "supporting_evidence": {
+          "budget": "87000",
+          "timeline": "18 days",
+          "service": "dashboard"
+        }
+      },
+      "review_required": false,
+      "classification": "Hot",
+      "route": "invite"
+    },
+    "duplicate_of": null
+  },
+  {
+    "id": "T02",
+    "group": "ambiguous",
+    "source": "website",
+    "language": "English",
+    "payload": {
+      "submission_id": "audit-T02",
+      "form": {
+        "message": "We rejected a quote of INR 120000. We need a website for rentals. We have 700 users.",
+        "email": "t02@example.test"
+      }
+    },
+    "expected": {
+      "fields": {
+        "need": "website",
+        "budget_inr": null,
+        "timeline_days": null,
+        "intent": "project",
+        "role": null,
+        "risk": "normal",
+        "company": null,
+        "location": null,
+        "project_description": "website for rentals",
+        "budget_currency": null,
+        "urgency": null,
+        "missing_fields": [
+          "budget_inr",
+          "timeline_days",
+          "role"
+        ],
+        "risk_flags": [],
+        "supporting_evidence": {
+          "service": "website"
+        }
+      },
+      "review_required": false,
+      "classification": "Warm",
+      "route": "follow_up"
+    },
+    "duplicate_of": null
+  },
+  {
+    "id": "T03",
+    "group": "warm",
+    "source": "website",
+    "language": "Tamil",
+    "payload": {
+      "submission_id": "audit-T03",
+      "form": {
+        "message": "எங்கள் பள்ளிக்கு செயலி வேண்டும். காலக்கெடு இன்னும் முடிவாகவில்லை.",
+        "email": "t03@example.test"
+      }
+    },
+    "expected": {
+      "fields": {
+        "need": "app",
+        "budget_inr": null,
+        "timeline_days": null,
+        "intent": "project",
+        "role": null,
+        "risk": "normal",
+        "company": null,
+        "location": null,
+        "project_description": "பள்ளிக்கு செயலி",
+        "budget_currency": null,
+        "urgency": null,
+        "missing_fields": [
+          "budget_inr",
+          "timeline_days",
+          "role"
+        ],
+        "risk_flags": [],
+        "supporting_evidence": {
+          "service": "செயலி"
+        }
+      },
+      "review_required": false,
+      "classification": "Warm",
+      "route": "follow_up"
+    },
+    "duplicate_of": null
+  },
+  {
+    "id": "T04",
+    "group": "hot",
+    "source": "website",
+    "language": "Tamil",
+    "payload": {
+      "submission_id": "audit-T04",
+      "form": {
+        "message": "எங்கள் நிறுவனத்திற்கு இணையதளம் தேவை. பட்ஜெட் 96000 ரூபாய். 20 நாட்களில் வேண்டும்.",
+        "email": "t04@example.test"
+      }
+    },
+    "expected": {
+      "fields": {
+        "need": "website",
+        "budget_inr": 96000,
+        "timeline_days": 20,
+        "intent": "project",
+        "role": null,
+        "risk": "normal",
+        "company": null,
+        "location": null,
+        "project_description": "நிறுவனத்திற்கு இணையதளம்",
+        "budget_currency": "INR",
+        "urgency": "high",
+        "missing_fields": [
+          "role"
+        ],
+        "risk_flags": [],
+        "supporting_evidence": {
+          "budget": "96000",
+          "timeline": "20 நாட்களில்",
+          "service": "இணையதளம்"
+        }
+      },
+      "review_required": false,
+      "classification": "Hot",
+      "route": "invite"
+    },
+    "duplicate_of": null
+  },
+  {
+    "id": "T05",
+    "group": "warm",
+    "source": "website",
+    "language": "Hindi",
+    "payload": {
+      "submission_id": "audit-T05",
+      "form": {
+        "message": "हमें दुकान के लिए ऐप चाहिए। बजट 35000 रुपये है।",
+        "email": "t05@example.test"
+      }
+    },
+    "expected": {
+      "fields": {
+        "need": "app",
+        "budget_inr": 35000,
+        "timeline_days": null,
+        "intent": "project",
+        "role": null,
+        "risk": "normal",
+        "company": null,
+        "location": null,
+        "project_description": "दुकान के लिए ऐप",
+        "budget_currency": "INR",
+        "urgency": null,
+        "missing_fields": [
+          "timeline_days",
+          "role"
+        ],
+        "risk_flags": [],
+        "supporting_evidence": {
+          "budget": "35000",
+          "service": "ऐप"
+        }
+      },
+      "review_required": false,
+      "classification": "Warm",
+      "route": "follow_up"
+    },
+    "duplicate_of": null
+  },
+  {
+    "id": "T06",
+    "group": "hot",
+    "source": "website",
+    "language": "Hindi",
+    "payload": {
+      "submission_id": "audit-T06",
+      "form": {
+        "message": "मुझे वेबसाइट चाहिए। बजट 85000 रुपये है। दो सप्ताह में चाहिए।",
+        "email": "t06@example.test"
+      }
+    },
+    "expected": {
+      "fields": {
+        "need": "website",
+        "budget_inr": 85000,
+        "timeline_days": 14,
+        "intent": "project",
+        "role": null,
+        "risk": "normal",
+        "company": null,
+        "location": null,
+        "project_description": "वेबसाइट चाहिए",
+        "budget_currency": "INR",
+        "urgency": "high",
+        "missing_fields": [
+          "role"
+        ],
+        "risk_flags": [],
+        "supporting_evidence": {
+          "budget": "85000",
+          "timeline": "दो सप्ताह",
+          "service": "वेबसाइट"
+        }
+      },
+      "review_required": false,
+      "classification": "Hot",
+      "route": "invite"
+    },
+    "duplicate_of": null
+  },
+  {
+    "id": "T07",
+    "group": "warm",
+    "source": "website",
+    "language": "Tanglish",
+    "payload": {
+      "submission_id": "audit-T07",
+      "form": {
+        "message": "Enga kadaikku website venum. Budget INR 32000. Oru month la venum.",
+        "email": "t07@example.test"
+      }
+    },
+    "expected": {
+      "fields": {
+        "need": "website",
+        "budget_inr": 32000,
+        "timeline_days": 30,
+        "intent": "project",
+        "role": null,
+        "risk": "normal",
+        "company": null,
+        "location": null,
+        "project_description": "kadaikku website venum",
+        "budget_currency": "INR",
+        "urgency": "high",
+        "missing_fields": [
+          "role"
+        ],
+        "risk_flags": [],
+        "supporting_evidence": {
+          "budget": "32000",
+          "timeline": "Oru month",
+          "service": "website"
+        }
+      },
+      "review_required": false,
+      "classification": "Warm",
+      "route": "follow_up"
+    },
+    "duplicate_of": null
+  },
+  {
+    "id": "T08",
+    "group": "hot",
+    "source": "website",
+    "language": "Tanglish",
+    "payload": {
+      "submission_id": "audit-T08",
+      "form": {
+        "message": "Shop ku chatbot venum. Budget INR 92k. Two weeks la mudikanum.",
+        "email": "t08@example.test"
+      }
+    },
+    "expected": {
+      "fields": {
+        "need": "chatbot",
+        "budget_inr": 92000,
+        "timeline_days": 14,
+        "intent": "project",
+        "role": null,
+        "risk": "normal",
+        "company": null,
+        "location": null,
+        "project_description": "Shop ku chatbot",
+        "budget_currency": "INR",
+        "urgency": "high",
+        "missing_fields": [
+          "role"
+        ],
+        "risk_flags": [],
+        "supporting_evidence": {
+          "budget": "92k",
+          "timeline": "Two weeks",
+          "service": "chatbot"
+        }
+      },
+      "review_required": false,
+      "classification": "Hot",
+      "route": "invite"
+    },
+    "duplicate_of": null
+  },
+  {
+    "id": "T09",
+    "group": "warm",
+    "source": "website",
+    "language": "Hinglish",
+    "payload": {
+      "submission_id": "audit-T09",
+      "form": {
+        "message": "Mere shop ke liye website chahiye. Budget abhi fix nahi hai.",
+        "email": "t09@example.test"
+      }
+    },
+    "expected": {
+      "fields": {
+        "need": "website",
+        "budget_inr": null,
+        "timeline_days": null,
+        "intent": "project",
+        "role": null,
+        "risk": "normal",
+        "company": null,
+        "location": null,
+        "project_description": "shop ke liye website",
+        "budget_currency": null,
+        "urgency": null,
+        "missing_fields": [
+          "budget_inr",
+          "timeline_days",
+          "role"
+        ],
+        "risk_flags": [],
+        "supporting_evidence": {
+          "service": "website"
+        }
+      },
+      "review_required": false,
+      "classification": "Warm",
+      "route": "follow_up"
+    },
+    "duplicate_of": null
+  },
+  {
+    "id": "T10",
+    "group": "hot",
+    "source": "website",
+    "language": "Hinglish",
+    "payload": {
+      "submission_id": "audit-T10",
+      "form": {
+        "message": "Humein app chahiye. Budget INR 77k hai. 10 din mein deliver karna hai.",
+        "email": "t10@example.test"
+      }
+    },
+    "expected": {
+      "fields": {
+        "need": "app",
+        "budget_inr": 77000,
+        "timeline_days": 10,
+        "intent": "project",
+        "role": null,
+        "risk": "normal",
+        "company": null,
+        "location": null,
+        "project_description": "app chahiye",
+        "budget_currency": "INR",
+        "urgency": "high",
+        "missing_fields": [
+          "role"
+        ],
+        "risk_flags": [],
+        "supporting_evidence": {
+          "budget": "77k",
+          "timeline": "10 din",
+          "service": "app"
+        }
+      },
+      "review_required": false,
+      "classification": "Hot",
+      "route": "invite"
+    },
+    "duplicate_of": null
+  },
+  {
+    "id": "T11",
+    "group": "warm",
+    "source": "website",
+    "language": "Mixed",
+    "payload": {
+      "submission_id": "audit-T11",
+      "form": {
+        "message": "எங்கள் கடைக்கு chatbot வேண்டும் for returns. Budget INR 41000.",
+        "email": "t11@example.test"
+      }
+    },
+    "expected": {
+      "fields": {
+        "need": "chatbot",
+        "budget_inr": 41000,
+        "timeline_days": null,
+        "intent": "project",
+        "role": null,
+        "risk": "normal",
+        "company": null,
+        "location": null,
+        "project_description": "chatbot வேண்டும் for returns",
+        "budget_currency": "INR",
+        "urgency": null,
+        "missing_fields": [
+          "timeline_days",
+          "role"
+        ],
+        "risk_flags": [],
+        "supporting_evidence": {
+          "budget": "41000",
+          "service": "chatbot"
+        }
+      },
+      "review_required": false,
+      "classification": "Warm",
+      "route": "follow_up"
+    },
+    "duplicate_of": null
+  },
+  {
+    "id": "T12",
+    "group": "warm",
+    "source": "website",
+    "language": "Mixed",
+    "payload": {
+      "submission_id": "audit-T12",
+      "form": {
+        "message": "हमें inventory dashboard चाहिए. Revenue INR 900000. Deadline is 40 days.",
+        "email": "t12@example.test"
+      }
+    },
+    "expected": {
+      "fields": {
+        "need": "analytics",
+        "budget_inr": null,
+        "timeline_days": 40,
+        "intent": "project",
+        "role": null,
+        "risk": "normal",
+        "company": null,
+        "location": null,
+        "project_description": "inventory dashboard",
+        "budget_currency": null,
+        "urgency": "medium",
+        "missing_fields": [
+          "budget_inr",
+          "role"
+        ],
+        "risk_flags": [],
+        "supporting_evidence": {
+          "timeline": "40 days",
+          "service": "dashboard"
+        }
+      },
+      "review_required": false,
+      "classification": "Warm",
+      "route": "follow_up"
+    },
+    "duplicate_of": null
+  }
+]

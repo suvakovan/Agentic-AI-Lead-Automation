@@ -1,0 +1,17 @@
+{
+  "submission_id": "web_consult_002",
+  "form": {
+    "name": "Demo Owner",
+    "company": "Synthetic Works",
+    "location": "Chennai",
+    "service": "Analytics",
+    "timeline": "next quarter",
+    "email": "consult@example.test",
+    "message": "Can we discuss an analytics dashboard?"
+  },
+  "message_type": "consultation_request",
+  "timestamp": "2026-10-01T09:00:00Z",
+  "metadata": {
+    "campaign_id": "demo-autumn"
+  }
+}

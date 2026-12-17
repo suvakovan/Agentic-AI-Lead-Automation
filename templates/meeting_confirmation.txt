@@ -1,0 +1,3 @@
+Your consultation for {service} is confirmed for {slot_display} ({timezone}).
+Reference: {booking_ref}. {meeting_note}
+Reply STOP to opt out.

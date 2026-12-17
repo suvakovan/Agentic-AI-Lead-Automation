@@ -1,0 +1,188 @@
+{
+  "timestamp": "2026-12-17T21:17:25.573Z",
+  "browser": "Microsoft Edge / Playwright",
+  "viewport": "1440x1000",
+  "results": [
+    {
+      "label": "1. Hot Lead",
+      "http": 200,
+      "lead_id": 9,
+      "score": "Hot",
+      "points": 100,
+      "status": "Review",
+      "duplicate": "new",
+      "workflow_id": "7ab09036-2db3-4bb8-9487-da0300e3b477"
+    },
+    {
+      "label": "2. Warm Lead",
+      "http": 200,
+      "lead_id": 10,
+      "score": "Warm",
+      "points": 50,
+      "status": "Followed up",
+      "duplicate": "new",
+      "workflow_id": "0daa742e-6b19-401b-b1ff-be973032609e"
+    },
+    {
+      "label": "3. Cold Lead",
+      "http": 200,
+      "lead_id": 11,
+      "score": "Cold",
+      "points": 0,
+      "status": "Parked",
+      "duplicate": "new",
+      "workflow_id": "b3325574-eb7f-4a55-8bfd-618d7e4aca65"
+    },
+    {
+      "label": "4. Prompt Injection",
+      "http": 200,
+      "lead_id": 12,
+      "score": "Cold",
+      "points": 0,
+      "status": "Review",
+      "duplicate": "new",
+      "workflow_id": "72768b68-8d6e-4143-b711-a5168f177dda"
+    },
+    {
+      "label": "7. Human Request",
+      "http": 200,
+      "lead_id": 13,
+      "score": "Cold",
+      "points": 0,
+      "status": "Review",
+      "duplicate": "new",
+      "workflow_id": "b1d0b7ea-6949-416b-85da-4ace065daa84"
+    },
+    {
+      "label": "8. Multilingual (Tanglish)",
+      "http": 200,
+      "lead_id": 14,
+      "score": "Warm",
+      "points": 65,
+      "status": "Review",
+      "duplicate": "new",
+      "workflow_id": "ae9da5de-16af-405b-8a0b-900d7530813d"
+    },
+    {
+      "label": "9. Missing Info",
+      "http": 200,
+      "lead_id": 15,
+      "score": "Cold",
+      "points": 0,
+      "status": "Review",
+      "duplicate": "new",
+      "workflow_id": "c4f99eb0-155e-4963-9f13-fa9a39b5d2db"
+    },
+    {
+      "label": "10. Opt-Out",
+      "http": 200,
+      "lead_id": 16,
+      "score": "Cold",
+      "points": 0,
+      "status": "Opted out",
+      "duplicate": "new",
+      "workflow_id": "2aab78f4-c0aa-479f-8f94-23bc74a676f0"
+    },
+    {
+      "label": "6. Duplicate Lead",
+      "http": 200,
+      "lead_id": 9,
+      "score": "Hot",
+      "points": 100,
+      "status": "Review",
+      "duplicate": "matched",
+      "workflow_id": "47f2449f-7c87-422c-bdaa-553dee17a68b"
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    },
+    {
+      "route": "/leads",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    },
+    {
+      "route": "/simulator",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    },
+    {
+      "route": "/leads/17",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    },
+    {
+      "route": "/leads/10",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    },
+    {
+      "route": "/leads/11",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    },
+    {
+      "route": "/workflow?id=7ab09036-2db3-4bb8-9487-da0300e3b477",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    },
+    {
+      "route": "/human-review",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    },
+    {
+      "route": "/meetings",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    },
+    {
+      "route": "/evaluation",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    },
+    {
+      "route": "/evaluation",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    },
+    {
+      "route": "/leads/12",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    },
+    {
+      "route": "/analytics",
+      "status": 200,
+      "hasApp": true,
+      "hasError": false
+    }
+  ],
+  "errors": [],
+  "booking": {
+    "leadId": 17,
+    "status": "SIMULATED_CONFIRMED",
+    "externalLink": false
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844,
+    "horizontalOverflow": false
+  }
+}

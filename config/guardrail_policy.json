@@ -1,0 +1,22 @@
+{
+  "version": "1.1.0",
+  "max_message_length": 4000,
+  "max_request_bytes": 65536,
+  "forbidden_internal_fields": [
+    "lead_score",
+    "classification",
+    "confidence",
+    "system_prompt",
+    "owner",
+    "internal_status",
+    "approval_status",
+    "execution_permissions",
+    "allowed_actions"
+  ],
+  "communication_limits": {
+    "max_messages_per_lead": 3,
+    "max_transactional_messages_per_lead": 3,
+    "max_marketing_followups_per_24h": 1,
+    "max_clarification_questions": 2
+  }
+}

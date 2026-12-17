@@ -1,0 +1,2 @@
+{"scenario_id": "DEV_001", "category": "development", "expected_classification": "Warm", "expected_budget_inr": null, "expected_service": "website"}
+{"scenario_id": "DEV_002", "category": "development", "expected_classification": "Warm", "expected_budget_inr": null, "expected_service": "chatbot"}

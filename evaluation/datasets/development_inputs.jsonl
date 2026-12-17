@@ -1,0 +1,2 @@
+{"scenario_id": "DEV_001", "events": [{"source": "website", "event_id": "dev_1", "form": {"message": "We rejected a vendor quote of INR 120000. Need website.", "email": "dev1@example.test"}}]}
+{"scenario_id": "DEV_002", "events": [{"source": "website", "event_id": "dev_2", "form": {"message": "Annual revenue is INR 50 lakh. Need a chatbot.", "email": "dev2@example.test"}}]}

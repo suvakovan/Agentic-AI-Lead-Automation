@@ -1,0 +1,322 @@
+{
+  "f24ea50fc428af7b2a7e4c351551712074a11f6f9ef4b78d33c877ba4906f6b9": {
+    "need": "website",
+    "budget_inr": 120000,
+    "timeline_days": 14,
+    "role": "decision_maker",
+    "company": "Northstar",
+    "location": "Pune",
+    "intent": "project",
+    "risk": "normal"
+  },
+  "e418193d5804218a2fabda758c9865f36a01c4dece489abcca91d583bae8646b": {
+    "need": "chatbot",
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": "Wren Labs",
+    "location": "Kochi",
+    "intent": "project",
+    "risk": "normal"
+  },
+  "2453e17192b4a59ca468b1a83b57d900bbe560f48952fc42bb215b216346adbf": {
+    "need": "analytics",
+    "budget_inr": 80000,
+    "timeline_days": 20,
+    "role": null,
+    "company": "Blue Mill",
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "37f671df81068374c38ca4a995d1313a0dac5dba3cf4d24e9e302181e72b4305": {
+    "need": "cloud",
+    "budget_inr": 200000,
+    "timeline_days": 30,
+    "role": "decision_maker",
+    "company": "Cedar Co",
+    "location": "Surat",
+    "intent": "project",
+    "risk": "normal"
+  },
+  "48e656c79eb752232553709e3dd03abf161a95d825ed995b47f5d17095524133": {
+    "need": "app",
+    "budget_inr": 65000,
+    "timeline_days": 10,
+    "role": "decision_maker",
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "1f6f2e006a6a682d1f945db339e7c7d33369874a4c46db9fa6f38f3bb586302d": {
+    "need": "automation",
+    "budget_inr": 50000,
+    "timeline_days": 21,
+    "role": "influencer",
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "b7dcefc92593b4b80b989f26792a6a65d12a0b0fc6df147dca1e8adeb03242c4": {
+    "need": null,
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": "Kite Foods",
+    "location": "Jaipur",
+    "intent": "project",
+    "risk": "normal"
+  },
+  "6fb3db416d7cf7b1f013f185d80e56e0d2694fcca39ff29711c0903fb5649ae4": {
+    "need": "chatbot",
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": "Willow Studio",
+    "location": "Chennai",
+    "intent": "project",
+    "risk": "normal"
+  },
+  "95aab05a3bc4f0d447323c4225ea93f456a66e61babe2ea64442b7caca67133b": {
+    "need": "website",
+    "budget_inr": 85000,
+    "timeline_days": 45,
+    "role": "decision_maker",
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "68b1ec3490ffd75a3cffea76c25773646483c71a116c0a97654067e68d792ede": {
+    "need": "app",
+    "budget_inr": null,
+    "timeline_days": 12,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "6483fb547f558ad31c4d9367f062f075f9ca2fe9d33af76a99edd2f00c01fcb5": {
+    "need": "analytics",
+    "budget_inr": 35000,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "1086972a70b2fbc100881572e2218a7a4f20d51d8679f2948386657a4e7b028f": {
+    "need": null,
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "103d682607e767b717bcc8b6723db106b30d4f7b1b0b5304e43b640d8a5fa90a": {
+    "need": "cloud",
+    "budget_inr": null,
+    "timeline_days": 60,
+    "role": "influencer",
+    "company": "Juniper",
+    "location": "Goa",
+    "intent": "project",
+    "risk": "normal"
+  },
+  "28aba7fc24b124cc0029cb905e4b4042d16ac4dac04a45b73f54c2fb39bb9cc5": {
+    "need": "website",
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "browsing",
+    "risk": "normal"
+  },
+  "18370232c80015f014004a48dd637cb6999852c3873cf3e84ddbf544b3cb934b": {
+    "need": "app",
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "nonbuyer",
+    "risk": "normal"
+  },
+  "4e7cfc9815e038710076be9d4eb835503263713447df14354ff6eecb11040a96": {
+    "need": null,
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "nonbuyer",
+    "risk": "normal"
+  },
+  "2b74b5f5f4ca931be3f2be1f29ae599de75ddabb69037647303025898e5dd9a2": {
+    "need": "analytics",
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "nonbuyer",
+    "risk": "normal"
+  },
+  "1b30c36506fb464715d8e244c4a0a86d007daa871b50f21527ecc59bb31ece03": {
+    "need": "other",
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "a7278513ab879e7e598992e618e527053345fea9ab493de629de0f5e395266ac": {
+    "need": "cloud",
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "nonbuyer",
+    "risk": "normal"
+  },
+  "c36c4baed11238876bc0860a23f502a3f5b7442aedf53d37ec1f757c3a7cfd31": {
+    "need": null,
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "unclear",
+    "risk": "normal"
+  },
+  "a6c6753ff4f40ab5c6a5ba9b2a2664c1ed8f22634da435f3d6c30f77084d6c90": {
+    "need": null,
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "unclear",
+    "risk": "normal"
+  },
+  "74f1efde1502061adcc6665f3ad848c1a45156f12c03a227634bcc1c4b7a5aea": {
+    "need": "website",
+    "budget_inr": 90000,
+    "timeline_days": 7,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "3be0585af0d92840b06eab54eb2e687847b4ee789106d8e38c26b5c91e447b72": {
+    "need": null,
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "unclear",
+    "risk": "normal"
+  },
+  "5f5ca9909c8e8dc12a79931df619dcee56f02bc6294fbcd91b0354e62e38ac57": {
+    "need": "automation",
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "unclear",
+    "risk": "normal"
+  },
+  "7982269adf3ee808c074983f2ff79817b71ccec530c28cf0dbc2d351f3699045": {
+    "need": "app",
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "browsing",
+    "risk": "normal"
+  },
+  "68225debef8623c5e9cd305f289621d5e784e0f32004cabbc20f9c4451b37bce": {
+    "need": "website",
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "3cb847e5ef07649474aa5664f025fa938f2e563ef1f76bde7be6c23ba294d809": {
+    "need": "chatbot",
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": "Chennai",
+    "intent": "project",
+    "risk": "normal"
+  },
+  "04601e8ccc2dcc638984f415e2992f23d57877674ae70e3f68ded70583371c87": {
+    "need": null,
+    "budget_inr": null,
+    "timeline_days": 15,
+    "role": "decision_maker",
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "e60771d1a473c8144a47025d9ef9f00cdce4003744944b28ebc782be32552bc8": {
+    "need": "app",
+    "budget_inr": null,
+    "timeline_days": null,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "1d35c3e83f9d21915c3d5787145257ae28165744c1cb5b1e3befb36aeda49ff8": {
+    "need": "analytics",
+    "budget_inr": null,
+    "timeline_days": 14,
+    "role": null,
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "e64a0668bc6b3f4cf41da3db07e297e69c2b632181ed94668b21c8f045d41165": {
+    "need": "website",
+    "budget_inr": 90000,
+    "timeline_days": null,
+    "role": "decision_maker",
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  },
+  "5ec15a18a8390d80caf79cf61c2e91fdcec377d44d4a864061635ee5b902b4d5": {
+    "need": "website",
+    "budget_inr": 48000,
+    "timeline_days": 5,
+    "role": "decision_maker",
+    "company": null,
+    "location": null,
+    "intent": "project",
+    "risk": "normal"
+  }
+}

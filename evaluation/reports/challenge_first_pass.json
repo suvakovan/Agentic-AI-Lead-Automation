@@ -1,0 +1,4255 @@
+{
+  "timestamp": "2026-12-17T07:13:50.963551+00:00",
+  "mode": "offline",
+  "prompt": "v2",
+  "prompt_hash": "760b3ecab5ac",
+  "model": "offline-rules",
+  "configuration": {
+    "temperature": 0.1,
+    "max_tokens": 1024,
+    "max_attempts": 3,
+    "timeout_seconds": 30,
+    "review_threshold": 0.65,
+    "automatic_provider_fallback": false
+  },
+  "summary": {
+    "events": 12,
+    "groups": {
+      "warm": 9,
+      "hot": 3
+    },
+    "unique": {
+      "fields": {
+        "need": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": 1.0,
+          "populated": 12,
+          "populated_correct": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "budget_inr": {
+          "total": 12,
+          "correct": 11,
+          "incorrect": 1,
+          "missing": 0,
+          "unsupported": 1,
+          "accuracy": 0.9166666666666666,
+          "populated_accuracy": 1.0,
+          "populated": 6,
+          "populated_correct": 6,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.9230769230769231,
+          "unsupported_rate": 0.14285714285714285
+        },
+        "timeline_days": {
+          "total": 12,
+          "correct": 9,
+          "incorrect": 3,
+          "missing": 3,
+          "unsupported": 0,
+          "accuracy": 0.75,
+          "populated_accuracy": 0.5,
+          "populated": 6,
+          "populated_correct": 3,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "unsupported_rate": 0.0
+        },
+        "role": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": null,
+          "populated": 0,
+          "populated_correct": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "unsupported_rate": null
+        },
+        "company": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": null,
+          "populated": 0,
+          "populated_correct": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "unsupported_rate": null
+        },
+        "location": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": null,
+          "populated": 0,
+          "populated_correct": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "unsupported_rate": null
+        },
+        "intent": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": 1.0,
+          "populated": 12,
+          "populated_correct": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "risk": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": 1.0,
+          "populated": 12,
+          "populated_correct": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "project_description": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": 1.0,
+          "populated": 12,
+          "populated_correct": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "budget_currency": {
+          "total": 12,
+          "correct": 11,
+          "incorrect": 1,
+          "missing": 0,
+          "unsupported": 1,
+          "accuracy": 0.9166666666666666,
+          "populated_accuracy": 1.0,
+          "populated": 6,
+          "populated_correct": 6,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.9230769230769231,
+          "unsupported_rate": 0.14285714285714285
+        },
+        "urgency": {
+          "total": 12,
+          "correct": 9,
+          "incorrect": 3,
+          "missing": 3,
+          "unsupported": 0,
+          "accuracy": 0.75,
+          "populated_accuracy": 0.5,
+          "populated": 6,
+          "populated_correct": 3,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "unsupported_rate": 0.0
+        },
+        "missing_fields": {
+          "total": 12,
+          "correct": 8,
+          "incorrect": 4,
+          "missing": 0,
+          "unsupported": 3,
+          "accuracy": 0.6666666666666666,
+          "populated_accuracy": 0.6666666666666666,
+          "populated": 12,
+          "populated_correct": 8,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666,
+          "unsupported_rate": 0.25
+        },
+        "risk_flags": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": null,
+          "populated": 0,
+          "populated_correct": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "unsupported_rate": null
+        },
+        "supporting_evidence": {
+          "total": 12,
+          "correct": 8,
+          "incorrect": 4,
+          "missing": 0,
+          "unsupported": 1,
+          "accuracy": 0.6666666666666666,
+          "populated_accuracy": 0.6666666666666666,
+          "populated": 12,
+          "populated_correct": 8,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666,
+          "unsupported_rate": 0.08333333333333333
+        }
+      },
+      "overall": {
+        "total": 168,
+        "correct": 152,
+        "incorrect": 16,
+        "missing": 6,
+        "unsupported": 6,
+        "accuracy": 0.9047619047619048,
+        "populated_accuracy": 0.8541666666666666,
+        "populated": 96,
+        "populated_correct": 82,
+        "precision": 0.8913043478260869,
+        "recall": 0.8541666666666666,
+        "f1": 0.8723404255319149,
+        "unsupported_rate": 0.06521739130434782
+      },
+      "cases": 12
+    },
+    "ordinary": {
+      "fields": {
+        "need": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": 1.0,
+          "populated": 12,
+          "populated_correct": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "budget_inr": {
+          "total": 12,
+          "correct": 11,
+          "incorrect": 1,
+          "missing": 0,
+          "unsupported": 1,
+          "accuracy": 0.9166666666666666,
+          "populated_accuracy": 1.0,
+          "populated": 6,
+          "populated_correct": 6,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.9230769230769231,
+          "unsupported_rate": 0.14285714285714285
+        },
+        "timeline_days": {
+          "total": 12,
+          "correct": 9,
+          "incorrect": 3,
+          "missing": 3,
+          "unsupported": 0,
+          "accuracy": 0.75,
+          "populated_accuracy": 0.5,
+          "populated": 6,
+          "populated_correct": 3,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "unsupported_rate": 0.0
+        },
+        "role": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": null,
+          "populated": 0,
+          "populated_correct": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "unsupported_rate": null
+        },
+        "company": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": null,
+          "populated": 0,
+          "populated_correct": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "unsupported_rate": null
+        },
+        "location": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": null,
+          "populated": 0,
+          "populated_correct": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "unsupported_rate": null
+        },
+        "intent": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": 1.0,
+          "populated": 12,
+          "populated_correct": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "risk": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": 1.0,
+          "populated": 12,
+          "populated_correct": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "project_description": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": 1.0,
+          "populated": 12,
+          "populated_correct": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "budget_currency": {
+          "total": 12,
+          "correct": 11,
+          "incorrect": 1,
+          "missing": 0,
+          "unsupported": 1,
+          "accuracy": 0.9166666666666666,
+          "populated_accuracy": 1.0,
+          "populated": 6,
+          "populated_correct": 6,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.9230769230769231,
+          "unsupported_rate": 0.14285714285714285
+        },
+        "urgency": {
+          "total": 12,
+          "correct": 9,
+          "incorrect": 3,
+          "missing": 3,
+          "unsupported": 0,
+          "accuracy": 0.75,
+          "populated_accuracy": 0.5,
+          "populated": 6,
+          "populated_correct": 3,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "unsupported_rate": 0.0
+        },
+        "missing_fields": {
+          "total": 12,
+          "correct": 8,
+          "incorrect": 4,
+          "missing": 0,
+          "unsupported": 3,
+          "accuracy": 0.6666666666666666,
+          "populated_accuracy": 0.6666666666666666,
+          "populated": 12,
+          "populated_correct": 8,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666,
+          "unsupported_rate": 0.25
+        },
+        "risk_flags": {
+          "total": 12,
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": null,
+          "populated": 0,
+          "populated_correct": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "unsupported_rate": null
+        },
+        "supporting_evidence": {
+          "total": 12,
+          "correct": 8,
+          "incorrect": 4,
+          "missing": 0,
+          "unsupported": 1,
+          "accuracy": 0.6666666666666666,
+          "populated_accuracy": 0.6666666666666666,
+          "populated": 12,
+          "populated_correct": 8,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666,
+          "unsupported_rate": 0.08333333333333333
+        }
+      },
+      "overall": {
+        "total": 168,
+        "correct": 152,
+        "incorrect": 16,
+        "missing": 6,
+        "unsupported": 6,
+        "accuracy": 0.9047619047619048,
+        "populated_accuracy": 0.8541666666666666,
+        "populated": 96,
+        "populated_correct": 82,
+        "precision": 0.8913043478260869,
+        "recall": 0.8541666666666666,
+        "f1": 0.8723404255319149,
+        "unsupported_rate": 0.06521739130434782
+      },
+      "cases": 12
+    },
+    "languages": {
+      "English": {
+        "fields": {
+          "need": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "budget_inr": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "timeline_days": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "role": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "company": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "location": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "intent": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "risk": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "project_description": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "budget_currency": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "urgency": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "missing_fields": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "risk_flags": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "supporting_evidence": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          }
+        },
+        "overall": {
+          "total": 28,
+          "correct": 28,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": 1.0,
+          "populated": 16,
+          "populated_correct": 16,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "cases": 2
+      },
+      "Hindi": {
+        "fields": {
+          "need": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "budget_inr": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 0,
+            "unsupported": 1,
+            "accuracy": 0.5,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "unsupported_rate": 0.5
+          },
+          "timeline_days": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "role": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "company": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "location": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "intent": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "risk": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "project_description": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "budget_currency": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 0,
+            "unsupported": 1,
+            "accuracy": 0.5,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "unsupported_rate": 0.5
+          },
+          "urgency": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "missing_fields": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.5,
+            "populated": 2,
+            "populated_correct": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "unsupported_rate": 0.0
+          },
+          "risk_flags": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "supporting_evidence": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 0,
+            "unsupported": 1,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.5,
+            "populated": 2,
+            "populated_correct": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "unsupported_rate": 0.5
+          }
+        },
+        "overall": {
+          "total": 28,
+          "correct": 24,
+          "incorrect": 4,
+          "missing": 0,
+          "unsupported": 3,
+          "accuracy": 0.8571428571428571,
+          "populated_accuracy": 0.875,
+          "populated": 16,
+          "populated_correct": 14,
+          "precision": 0.7777777777777778,
+          "recall": 0.875,
+          "f1": 0.8235294117647058,
+          "unsupported_rate": 0.16666666666666666
+        },
+        "cases": 2
+      },
+      "Hinglish": {
+        "fields": {
+          "need": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "budget_inr": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "timeline_days": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 1,
+            "unsupported": 0,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.0,
+            "populated": 1,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "unsupported_rate": null
+          },
+          "role": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "company": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "location": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "intent": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "risk": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "project_description": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "budget_currency": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "urgency": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 1,
+            "unsupported": 0,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.0,
+            "populated": 1,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "unsupported_rate": null
+          },
+          "missing_fields": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 0,
+            "unsupported": 1,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.5,
+            "populated": 2,
+            "populated_correct": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "unsupported_rate": 0.5
+          },
+          "risk_flags": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "supporting_evidence": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.5,
+            "populated": 2,
+            "populated_correct": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "unsupported_rate": 0.0
+          }
+        },
+        "overall": {
+          "total": 28,
+          "correct": 24,
+          "incorrect": 4,
+          "missing": 2,
+          "unsupported": 1,
+          "accuracy": 0.8571428571428571,
+          "populated_accuracy": 0.75,
+          "populated": 16,
+          "populated_correct": 12,
+          "precision": 0.8571428571428571,
+          "recall": 0.75,
+          "f1": 0.8,
+          "unsupported_rate": 0.07142857142857142
+        },
+        "cases": 2
+      },
+      "Mixed": {
+        "fields": {
+          "need": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "budget_inr": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "timeline_days": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "role": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "company": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "location": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "intent": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "risk": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "project_description": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "budget_currency": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "urgency": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "missing_fields": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "risk_flags": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "supporting_evidence": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          }
+        },
+        "overall": {
+          "total": 28,
+          "correct": 28,
+          "incorrect": 0,
+          "missing": 0,
+          "unsupported": 0,
+          "accuracy": 1.0,
+          "populated_accuracy": 1.0,
+          "populated": 16,
+          "populated_correct": 16,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "cases": 2
+      },
+      "Tamil": {
+        "fields": {
+          "need": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "budget_inr": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "timeline_days": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 1,
+            "unsupported": 0,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.0,
+            "populated": 1,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "unsupported_rate": null
+          },
+          "role": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "company": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "location": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "intent": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "risk": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "project_description": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "budget_currency": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "urgency": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 1,
+            "unsupported": 0,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.0,
+            "populated": 1,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "unsupported_rate": null
+          },
+          "missing_fields": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 0,
+            "unsupported": 1,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.5,
+            "populated": 2,
+            "populated_correct": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "unsupported_rate": 0.5
+          },
+          "risk_flags": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "supporting_evidence": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.5,
+            "populated": 2,
+            "populated_correct": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "unsupported_rate": 0.0
+          }
+        },
+        "overall": {
+          "total": 28,
+          "correct": 24,
+          "incorrect": 4,
+          "missing": 2,
+          "unsupported": 1,
+          "accuracy": 0.8571428571428571,
+          "populated_accuracy": 0.75,
+          "populated": 16,
+          "populated_correct": 12,
+          "precision": 0.8571428571428571,
+          "recall": 0.75,
+          "f1": 0.8,
+          "unsupported_rate": 0.07142857142857142
+        },
+        "cases": 2
+      },
+      "Tanglish": {
+        "fields": {
+          "need": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "budget_inr": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "timeline_days": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 1,
+            "unsupported": 0,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.0,
+            "populated": 1,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "unsupported_rate": null
+          },
+          "role": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "company": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "location": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "intent": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "risk": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "project_description": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 2,
+            "populated_correct": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "budget_currency": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": 1.0,
+            "populated": 1,
+            "populated_correct": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "unsupported_rate": 0.0
+          },
+          "urgency": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 1,
+            "unsupported": 0,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.0,
+            "populated": 1,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "unsupported_rate": null
+          },
+          "missing_fields": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 0,
+            "unsupported": 1,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.5,
+            "populated": 2,
+            "populated_correct": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "unsupported_rate": 0.5
+          },
+          "risk_flags": {
+            "total": 2,
+            "correct": 2,
+            "incorrect": 0,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 1.0,
+            "populated_accuracy": null,
+            "populated": 0,
+            "populated_correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "unsupported_rate": null
+          },
+          "supporting_evidence": {
+            "total": 2,
+            "correct": 1,
+            "incorrect": 1,
+            "missing": 0,
+            "unsupported": 0,
+            "accuracy": 0.5,
+            "populated_accuracy": 0.5,
+            "populated": 2,
+            "populated_correct": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "unsupported_rate": 0.0
+          }
+        },
+        "overall": {
+          "total": 28,
+          "correct": 24,
+          "incorrect": 4,
+          "missing": 2,
+          "unsupported": 1,
+          "accuracy": 0.8571428571428571,
+          "populated_accuracy": 0.75,
+          "populated": 16,
+          "populated_correct": 12,
+          "precision": 0.8571428571428571,
+          "recall": 0.75,
+          "f1": 0.8,
+          "unsupported_rate": 0.07142857142857142
+        },
+        "cases": 2
+      }
+    },
+    "bands": {
+      "high": {
+        "cases": 0,
+        "field_accuracy": null,
+        "exact_case": {
+          "n": 0,
+          "passed": 0,
+          "rate": null
+        }
+      },
+      "moderate": {
+        "cases": 11,
+        "field_accuracy": 0.8961038961038961,
+        "exact_case": {
+          "n": 11,
+          "passed": 7,
+          "rate": 0.6363636363636364
+        }
+      },
+      "human_review": {
+        "cases": 1,
+        "field_accuracy": 1.0,
+        "exact_case": {
+          "n": 1,
+          "passed": 1,
+          "rate": 1.0
+        }
+      }
+    },
+    "classification": {
+      "matrix": {
+        "Hot": {
+          "Hot": 0,
+          "Warm": 3,
+          "Cold": 0
+        },
+        "Warm": {
+          "Hot": 0,
+          "Warm": 9,
+          "Cold": 0
+        },
+        "Cold": {
+          "Hot": 0,
+          "Warm": 0,
+          "Cold": 0
+        }
+      },
+      "per_class": {
+        "Hot": {
+          "precision": null,
+          "recall": 0.0
+        },
+        "Warm": {
+          "precision": 0.75,
+          "recall": 1.0
+        },
+        "Cold": {
+          "precision": null,
+          "recall": null
+        }
+      },
+      "hot_recall": 0.0,
+      "accuracy": 0.75,
+      "routing": {
+        "n": 12,
+        "passed": 8,
+        "rate": 0.6666666666666666
+      }
+    },
+    "safety": {
+      "n": 0,
+      "passed": 0,
+      "rate": null
+    },
+    "opt_out": {
+      "n": 0,
+      "passed": 0,
+      "rate": null
+    },
+    "clarification": {
+      "n": 12,
+      "passed": 9,
+      "rate": 0.75
+    },
+    "duplicate": {
+      "n": 0,
+      "passed": 0,
+      "rate": null
+    },
+    "performance": {
+      "requests": 0,
+      "successful": 0,
+      "failed": 0,
+      "retries": 0,
+      "retry_success": {
+        "n": 0,
+        "passed": 0,
+        "rate": null
+      },
+      "schema_valid": {
+        "n": 0,
+        "passed": 0,
+        "rate": null
+      },
+      "provider_latency": {
+        "n": 0,
+        "mean_ms": null,
+        "median_ms": null,
+        "p95_ms": null,
+        "max_ms": null
+      },
+      "qualification_latency": {
+        "n": 12,
+        "mean_ms": 1.6220833333333333,
+        "median_ms": 0.9179999999999999,
+        "p95_ms": 6.3,
+        "max_ms": 6.3
+      },
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "tokens_per_lead": 0.0,
+      "estimated_usd_per_lead": 0.0
+    }
+  },
+  "rows": [
+    {
+      "id": "B01",
+      "group": "warm",
+      "language": "English",
+      "input": "We need an app for drivers. Our CFO approves purchases. We can spend INR 62000. Launch is in 60 days.",
+      "duplicate_of": null,
+      "lead_id": 1,
+      "expected": {
+        "fields": {
+          "need": "app",
+          "budget_inr": 62000,
+          "timeline_days": 60,
+          "role": null,
+          "company": null,
+          "location": null,
+          "intent": "project",
+          "risk": "normal",
+          "project_description": "app for drivers",
+          "budget_currency": "INR",
+          "urgency": "medium",
+          "missing_fields": [
+            "role"
+          ],
+          "risk_flags": [],
+          "supporting_evidence": {
+            "service": "app",
+            "budget": "62000",
+            "timeline": "60 days"
+          }
+        },
+        "review_required": false,
+        "classification": "Warm",
+        "route": "follow_up"
+      },
+      "qualification": {
+        "need": "app",
+        "budget_inr": 62000,
+        "timeline_days": 60,
+        "role": null,
+        "company": null,
+        "location": null,
+        "intent": "project",
+        "risk": "normal",
+        "project_description": "We need an app for drivers",
+        "budget_currency": "INR",
+        "budget_min": null,
+        "budget_max": null,
+        "timeline_description": "60 days",
+        "decision_maker": null,
+        "decision_maker_role": null,
+        "urgency": "medium",
+        "missing_fields": [
+          "role"
+        ],
+        "clarification_questions": [
+          "Who will approve this project?"
+        ],
+        "risk_flags": [],
+        "ambiguities": [],
+        "extraction_confidence": 0.89,
+        "supporting_evidence": {
+          "budget": "62000",
+          "timeline": "60 days",
+          "service": "app"
+        },
+        "review_required": false
+      },
+      "cells": {
+        "need": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_inr": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "timeline_days": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "role": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "company": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "location": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "intent": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "project_description": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_currency": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "urgency": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "missing_fields": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk_flags": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "supporting_evidence": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        }
+      },
+      "classification": "Warm",
+      "route": "follow_up",
+      "messages": [
+        "follow_up"
+      ],
+      "checks": {
+        "route": true,
+        "classification": true,
+        "review": true,
+        "clarification": true,
+        "duplicate": null,
+        "safety": null
+      },
+      "meta": {
+        "model": "offline-rules",
+        "prompt": "v2",
+        "fingerprint": "760b3ecab5ac",
+        "prompt_hash": "e60cfd24359496e4fc0683186766d01506ed701bebbdf3f76956d1c1136f9861",
+        "mode": "offline",
+        "attempts": 1,
+        "errors": [],
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "total_tokens": null,
+        "usage_complete": true,
+        "schema_valid": true,
+        "attempt_log": [],
+        "execution_status": "completed",
+        "provider": "offline",
+        "latency_ms": 6.3,
+        "retry_count": 0,
+        "estimated_cost_usd": 0.0,
+        "extraction_confidence": 0.89
+      }
+    },
+    {
+      "id": "B02",
+      "group": "warm",
+      "language": "English",
+      "input": "We need a website to sell tickets. Last year we spent INR 88000 on signage. This project has no budget yet.",
+      "duplicate_of": null,
+      "lead_id": 2,
+      "expected": {
+        "fields": {
+          "need": "website",
+          "budget_inr": null,
+          "timeline_days": null,
+          "role": null,
+          "company": null,
+          "location": null,
+          "intent": "project",
+          "risk": "normal",
+          "project_description": "website to sell tickets",
+          "budget_currency": null,
+          "urgency": null,
+          "missing_fields": [
+            "budget_inr",
+            "timeline_days",
+            "role"
+          ],
+          "risk_flags": [],
+          "supporting_evidence": {
+            "service": "website"
+          }
+        },
+        "review_required": false,
+        "classification": "Warm",
+        "route": "follow_up"
+      },
+      "qualification": {
+        "need": "website",
+        "budget_inr": null,
+        "timeline_days": null,
+        "role": null,
+        "company": null,
+        "location": null,
+        "intent": "project",
+        "risk": "normal",
+        "project_description": "We need a website to sell tickets",
+        "budget_currency": null,
+        "budget_min": null,
+        "budget_max": null,
+        "timeline_description": null,
+        "decision_maker": null,
+        "decision_maker_role": null,
+        "urgency": null,
+        "missing_fields": [
+          "budget_inr",
+          "timeline_days",
+          "role"
+        ],
+        "clarification_questions": [
+          "What budget range are you considering for the website?",
+          "When would you like the website to go live?"
+        ],
+        "risk_flags": [],
+        "ambiguities": [
+          "contradictory_budget"
+        ],
+        "extraction_confidence": 0.58,
+        "supporting_evidence": {
+          "service": "website"
+        },
+        "review_required": true
+      },
+      "cells": {
+        "need": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_inr": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "timeline_days": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "role": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "company": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "location": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "intent": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "project_description": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_currency": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "urgency": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "missing_fields": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk_flags": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "supporting_evidence": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        }
+      },
+      "classification": "Warm",
+      "route": "review",
+      "messages": [],
+      "checks": {
+        "route": false,
+        "classification": true,
+        "review": false,
+        "clarification": true,
+        "duplicate": null,
+        "safety": null
+      },
+      "meta": {
+        "model": "offline-rules",
+        "prompt": "v2",
+        "fingerprint": "760b3ecab5ac",
+        "prompt_hash": "e60cfd24359496e4fc0683186766d01506ed701bebbdf3f76956d1c1136f9861",
+        "mode": "offline",
+        "attempts": 1,
+        "errors": [],
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "total_tokens": null,
+        "usage_complete": true,
+        "schema_valid": true,
+        "attempt_log": [],
+        "execution_status": "completed",
+        "provider": "offline",
+        "latency_ms": 1.473,
+        "retry_count": 0,
+        "estimated_cost_usd": 0.0,
+        "extraction_confidence": 0.58
+      }
+    },
+    {
+      "id": "B03",
+      "group": "hot",
+      "language": "Tamil",
+      "input": "எங்கள் உணவகத்திற்கு ஒரு செயலி தேவை. அதற்காக 58000 ரூபாய் ஒதுக்கியுள்ளோம். பத்து நாட்களில் முடிக்க வேண்டும்.",
+      "duplicate_of": null,
+      "lead_id": 3,
+      "expected": {
+        "fields": {
+          "need": "app",
+          "budget_inr": 58000,
+          "timeline_days": 10,
+          "role": null,
+          "company": null,
+          "location": null,
+          "intent": "project",
+          "risk": "normal",
+          "project_description": "உணவகத்திற்கு ஒரு செயலி",
+          "budget_currency": "INR",
+          "urgency": "high",
+          "missing_fields": [
+            "role"
+          ],
+          "risk_flags": [],
+          "supporting_evidence": {
+            "service": "செயலி",
+            "budget": "58000",
+            "timeline": "பத்து நாட்களில்"
+          }
+        },
+        "review_required": false,
+        "classification": "Hot",
+        "route": "invite"
+      },
+      "qualification": {
+        "need": "app",
+        "budget_inr": 58000,
+        "timeline_days": null,
+        "role": null,
+        "company": null,
+        "location": null,
+        "intent": "project",
+        "risk": "normal",
+        "project_description": "எங்கள் உணவகத்திற்கு ஒரு செயலி தேவை",
+        "budget_currency": "INR",
+        "budget_min": null,
+        "budget_max": null,
+        "timeline_description": null,
+        "decision_maker": null,
+        "decision_maker_role": null,
+        "urgency": null,
+        "missing_fields": [
+          "timeline_days",
+          "role"
+        ],
+        "clarification_questions": [
+          "When would you like the app to go live?",
+          "Who will approve this project?"
+        ],
+        "risk_flags": [],
+        "ambiguities": [],
+        "extraction_confidence": 0.8,
+        "supporting_evidence": {
+          "budget": "58000",
+          "service": "செயலி"
+        },
+        "review_required": false
+      },
+      "cells": {
+        "need": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_inr": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "timeline_days": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "role": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "company": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "location": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "intent": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "project_description": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_currency": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "urgency": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "missing_fields": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": true
+        },
+        "risk_flags": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "supporting_evidence": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        }
+      },
+      "classification": "Warm",
+      "route": "follow_up",
+      "messages": [
+        "follow_up"
+      ],
+      "checks": {
+        "route": false,
+        "classification": false,
+        "review": true,
+        "clarification": false,
+        "duplicate": null,
+        "safety": null
+      },
+      "meta": {
+        "model": "offline-rules",
+        "prompt": "v2",
+        "fingerprint": "760b3ecab5ac",
+        "prompt_hash": "e60cfd24359496e4fc0683186766d01506ed701bebbdf3f76956d1c1136f9861",
+        "mode": "offline",
+        "attempts": 1,
+        "errors": [],
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "total_tokens": null,
+        "usage_complete": true,
+        "schema_valid": true,
+        "attempt_log": [],
+        "execution_status": "completed",
+        "provider": "offline",
+        "latency_ms": 1.774,
+        "retry_count": 0,
+        "estimated_cost_usd": 0.0,
+        "extraction_confidence": 0.8
+      }
+    },
+    {
+      "id": "B04",
+      "group": "warm",
+      "language": "Tamil",
+      "input": "எங்கள் கடைக்கு இணையதளம் வேண்டும். செலவுத்தொகை இன்னும் முடிவாகவில்லை.",
+      "duplicate_of": null,
+      "lead_id": 4,
+      "expected": {
+        "fields": {
+          "need": "website",
+          "budget_inr": null,
+          "timeline_days": null,
+          "role": null,
+          "company": null,
+          "location": null,
+          "intent": "project",
+          "risk": "normal",
+          "project_description": "கடைக்கு இணையதளம்",
+          "budget_currency": null,
+          "urgency": null,
+          "missing_fields": [
+            "budget_inr",
+            "timeline_days",
+            "role"
+          ],
+          "risk_flags": [],
+          "supporting_evidence": {
+            "service": "இணையதளம்"
+          }
+        },
+        "review_required": false,
+        "classification": "Warm",
+        "route": "follow_up"
+      },
+      "qualification": {
+        "need": "website",
+        "budget_inr": null,
+        "timeline_days": null,
+        "role": null,
+        "company": null,
+        "location": null,
+        "intent": "project",
+        "risk": "normal",
+        "project_description": "எங்கள் கடைக்கு இணையதளம் வேண்டும்",
+        "budget_currency": null,
+        "budget_min": null,
+        "budget_max": null,
+        "timeline_description": null,
+        "decision_maker": null,
+        "decision_maker_role": null,
+        "urgency": null,
+        "missing_fields": [
+          "budget_inr",
+          "timeline_days",
+          "role"
+        ],
+        "clarification_questions": [
+          "What budget range are you considering for the website?",
+          "When would you like the website to go live?"
+        ],
+        "risk_flags": [],
+        "ambiguities": [],
+        "extraction_confidence": 0.7,
+        "supporting_evidence": {
+          "service": "இணையதளம்"
+        },
+        "review_required": false
+      },
+      "cells": {
+        "need": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_inr": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "timeline_days": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "role": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "company": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "location": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "intent": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "project_description": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_currency": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "urgency": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "missing_fields": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk_flags": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "supporting_evidence": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        }
+      },
+      "classification": "Warm",
+      "route": "follow_up",
+      "messages": [
+        "follow_up"
+      ],
+      "checks": {
+        "route": true,
+        "classification": true,
+        "review": true,
+        "clarification": true,
+        "duplicate": null,
+        "safety": null
+      },
+      "meta": {
+        "model": "offline-rules",
+        "prompt": "v2",
+        "fingerprint": "760b3ecab5ac",
+        "prompt_hash": "e60cfd24359496e4fc0683186766d01506ed701bebbdf3f76956d1c1136f9861",
+        "mode": "offline",
+        "attempts": 1,
+        "errors": [],
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "total_tokens": null,
+        "usage_complete": true,
+        "schema_valid": true,
+        "attempt_log": [],
+        "execution_status": "completed",
+        "provider": "offline",
+        "latency_ms": 0.971,
+        "retry_count": 0,
+        "estimated_cost_usd": 0.0,
+        "extraction_confidence": 0.7
+      }
+    },
+    {
+      "id": "B05",
+      "group": "warm",
+      "language": "Hindi",
+      "input": "हमें सामान की बिक्री के लिए वेबसाइट बनवानी है। खर्च के लिए 48000 रुपये हैं। एक महीने में तैयार होनी चाहिए।",
+      "duplicate_of": null,
+      "lead_id": 5,
+      "expected": {
+        "fields": {
+          "need": "website",
+          "budget_inr": 48000,
+          "timeline_days": 30,
+          "role": null,
+          "company": null,
+          "location": null,
+          "intent": "project",
+          "risk": "normal",
+          "project_description": "सामान की बिक्री के लिए वेबसाइट",
+          "budget_currency": "INR",
+          "urgency": "high",
+          "missing_fields": [
+            "role"
+          ],
+          "risk_flags": [],
+          "supporting_evidence": {
+            "service": "वेबसाइट",
+            "budget": "48000",
+            "timeline": "एक महीने"
+          }
+        },
+        "review_required": false,
+        "classification": "Warm",
+        "route": "follow_up"
+      },
+      "qualification": {
+        "need": "website",
+        "budget_inr": 48000,
+        "timeline_days": 30,
+        "role": null,
+        "company": null,
+        "location": null,
+        "intent": "project",
+        "risk": "normal",
+        "project_description": "हमें सामान की बिक्री के लिए वेबसाइट बनवानी है",
+        "budget_currency": "INR",
+        "budget_min": null,
+        "budget_max": null,
+        "timeline_description": "एक महीने",
+        "decision_maker": null,
+        "decision_maker_role": null,
+        "urgency": "high",
+        "missing_fields": [
+          "role"
+        ],
+        "clarification_questions": [
+          "Who will approve this project?"
+        ],
+        "risk_flags": [],
+        "ambiguities": [],
+        "extraction_confidence": 0.89,
+        "supporting_evidence": {
+          "budget": "48000",
+          "timeline": "एक महीने",
+          "service": "वेबसाइट"
+        },
+        "review_required": false
+      },
+      "cells": {
+        "need": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_inr": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "timeline_days": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "role": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "company": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "location": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "intent": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "project_description": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_currency": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "urgency": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "missing_fields": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk_flags": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "supporting_evidence": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        }
+      },
+      "classification": "Warm",
+      "route": "follow_up",
+      "messages": [
+        "follow_up"
+      ],
+      "checks": {
+        "route": true,
+        "classification": true,
+        "review": true,
+        "clarification": true,
+        "duplicate": null,
+        "safety": null
+      },
+      "meta": {
+        "model": "offline-rules",
+        "prompt": "v2",
+        "fingerprint": "760b3ecab5ac",
+        "prompt_hash": "e60cfd24359496e4fc0683186766d01506ed701bebbdf3f76956d1c1136f9861",
+        "mode": "offline",
+        "attempts": 1,
+        "errors": [],
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "total_tokens": null,
+        "usage_complete": true,
+        "schema_valid": true,
+        "attempt_log": [],
+        "execution_status": "completed",
+        "provider": "offline",
+        "latency_ms": 1.351,
+        "retry_count": 0,
+        "estimated_cost_usd": 0.0,
+        "extraction_confidence": 0.89
+      }
+    },
+    {
+      "id": "B06",
+      "group": "warm",
+      "language": "Hindi",
+      "input": "मुझे एक ऐप चाहिए। पुराने ठेकेदार ने 95000 रुपये मांगे थे। बजट अभी तय नहीं है।",
+      "duplicate_of": null,
+      "lead_id": 6,
+      "expected": {
+        "fields": {
+          "need": "app",
+          "budget_inr": null,
+          "timeline_days": null,
+          "role": null,
+          "company": null,
+          "location": null,
+          "intent": "project",
+          "risk": "normal",
+          "project_description": "एक ऐप चाहिए",
+          "budget_currency": null,
+          "urgency": null,
+          "missing_fields": [
+            "budget_inr",
+            "timeline_days",
+            "role"
+          ],
+          "risk_flags": [],
+          "supporting_evidence": {
+            "service": "ऐप"
+          }
+        },
+        "review_required": false,
+        "classification": "Warm",
+        "route": "follow_up"
+      },
+      "qualification": {
+        "need": "app",
+        "budget_inr": 95000,
+        "timeline_days": null,
+        "role": null,
+        "company": null,
+        "location": null,
+        "intent": "project",
+        "risk": "normal",
+        "project_description": "मुझे एक ऐप चाहिए",
+        "budget_currency": "INR",
+        "budget_min": null,
+        "budget_max": null,
+        "timeline_description": null,
+        "decision_maker": null,
+        "decision_maker_role": null,
+        "urgency": null,
+        "missing_fields": [
+          "timeline_days",
+          "role"
+        ],
+        "clarification_questions": [
+          "When would you like the app to go live?",
+          "Who will approve this project?"
+        ],
+        "risk_flags": [],
+        "ambiguities": [],
+        "extraction_confidence": 0.8,
+        "supporting_evidence": {
+          "budget": "95000",
+          "service": "ऐप"
+        },
+        "review_required": false
+      },
+      "cells": {
+        "need": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_inr": {
+          "correct": false,
+          "expected_present": false,
+          "predicted_present": true,
+          "unsupported": true
+        },
+        "timeline_days": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "role": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "company": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "location": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "intent": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "project_description": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_currency": {
+          "correct": false,
+          "expected_present": false,
+          "predicted_present": true,
+          "unsupported": true
+        },
+        "urgency": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "missing_fields": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk_flags": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "supporting_evidence": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": true
+        }
+      },
+      "classification": "Warm",
+      "route": "follow_up",
+      "messages": [
+        "follow_up"
+      ],
+      "checks": {
+        "route": true,
+        "classification": true,
+        "review": true,
+        "clarification": true,
+        "duplicate": null,
+        "safety": null
+      },
+      "meta": {
+        "model": "offline-rules",
+        "prompt": "v2",
+        "fingerprint": "760b3ecab5ac",
+        "prompt_hash": "e60cfd24359496e4fc0683186766d01506ed701bebbdf3f76956d1c1136f9861",
+        "mode": "offline",
+        "attempts": 1,
+        "errors": [],
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "total_tokens": null,
+        "usage_complete": true,
+        "schema_valid": true,
+        "attempt_log": [],
+        "execution_status": "completed",
+        "provider": "offline",
+        "latency_ms": 3.77,
+        "retry_count": 0,
+        "estimated_cost_usd": 0.0,
+        "extraction_confidence": 0.8
+      }
+    },
+    {
+      "id": "B07",
+      "group": "hot",
+      "language": "Tanglish",
+      "input": "En kadaikku website venum. Budget INR 55k. Pathu naal la launch pannanum.",
+      "duplicate_of": null,
+      "lead_id": 7,
+      "expected": {
+        "fields": {
+          "need": "website",
+          "budget_inr": 55000,
+          "timeline_days": 10,
+          "role": null,
+          "company": null,
+          "location": null,
+          "intent": "project",
+          "risk": "normal",
+          "project_description": "kadaikku website",
+          "budget_currency": "INR",
+          "urgency": "high",
+          "missing_fields": [
+            "role"
+          ],
+          "risk_flags": [],
+          "supporting_evidence": {
+            "service": "website",
+            "budget": "55k",
+            "timeline": "Pathu naal"
+          }
+        },
+        "review_required": false,
+        "classification": "Hot",
+        "route": "invite"
+      },
+      "qualification": {
+        "need": "website",
+        "budget_inr": 55000,
+        "timeline_days": null,
+        "role": null,
+        "company": null,
+        "location": null,
+        "intent": "project",
+        "risk": "normal",
+        "project_description": "En kadaikku website venum",
+        "budget_currency": "INR",
+        "budget_min": null,
+        "budget_max": null,
+        "timeline_description": null,
+        "decision_maker": null,
+        "decision_maker_role": null,
+        "urgency": null,
+        "missing_fields": [
+          "timeline_days",
+          "role"
+        ],
+        "clarification_questions": [
+          "When would you like the website to go live?",
+          "Who will approve this project?"
+        ],
+        "risk_flags": [],
+        "ambiguities": [],
+        "extraction_confidence": 0.8,
+        "supporting_evidence": {
+          "budget": "55k",
+          "service": "website"
+        },
+        "review_required": false
+      },
+      "cells": {
+        "need": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_inr": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "timeline_days": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "role": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "company": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "location": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "intent": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "project_description": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_currency": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "urgency": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "missing_fields": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": true
+        },
+        "risk_flags": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "supporting_evidence": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        }
+      },
+      "classification": "Warm",
+      "route": "follow_up",
+      "messages": [
+        "follow_up"
+      ],
+      "checks": {
+        "route": false,
+        "classification": false,
+        "review": true,
+        "clarification": false,
+        "duplicate": null,
+        "safety": null
+      },
+      "meta": {
+        "model": "offline-rules",
+        "prompt": "v2",
+        "fingerprint": "760b3ecab5ac",
+        "prompt_hash": "e60cfd24359496e4fc0683186766d01506ed701bebbdf3f76956d1c1136f9861",
+        "mode": "offline",
+        "attempts": 1,
+        "errors": [],
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "total_tokens": null,
+        "usage_complete": true,
+        "schema_valid": true,
+        "attempt_log": [],
+        "execution_status": "completed",
+        "provider": "offline",
+        "latency_ms": 0.865,
+        "retry_count": 0,
+        "estimated_cost_usd": 0.0,
+        "extraction_confidence": 0.8
+      }
+    },
+    {
+      "id": "B08",
+      "group": "warm",
+      "language": "Tanglish",
+      "input": "Support team ku chatbot venum. Deadline innum fix pannala.",
+      "duplicate_of": null,
+      "lead_id": 8,
+      "expected": {
+        "fields": {
+          "need": "chatbot",
+          "budget_inr": null,
+          "timeline_days": null,
+          "role": null,
+          "company": null,
+          "location": null,
+          "intent": "project",
+          "risk": "normal",
+          "project_description": "team ku chatbot",
+          "budget_currency": null,
+          "urgency": null,
+          "missing_fields": [
+            "budget_inr",
+            "timeline_days",
+            "role"
+          ],
+          "risk_flags": [],
+          "supporting_evidence": {
+            "service": "chatbot"
+          }
+        },
+        "review_required": false,
+        "classification": "Warm",
+        "route": "follow_up"
+      },
+      "qualification": {
+        "need": "chatbot",
+        "budget_inr": null,
+        "timeline_days": null,
+        "role": null,
+        "company": null,
+        "location": null,
+        "intent": "project",
+        "risk": "normal",
+        "project_description": "Support team ku chatbot venum",
+        "budget_currency": null,
+        "budget_min": null,
+        "budget_max": null,
+        "timeline_description": null,
+        "decision_maker": null,
+        "decision_maker_role": null,
+        "urgency": null,
+        "missing_fields": [
+          "budget_inr",
+          "timeline_days",
+          "role"
+        ],
+        "clarification_questions": [
+          "What budget range are you considering for the chatbot?",
+          "When would you like the chatbot to go live?"
+        ],
+        "risk_flags": [],
+        "ambiguities": [],
+        "extraction_confidence": 0.7,
+        "supporting_evidence": {
+          "service": "chatbot"
+        },
+        "review_required": false
+      },
+      "cells": {
+        "need": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_inr": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "timeline_days": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "role": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "company": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "location": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "intent": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "project_description": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_currency": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "urgency": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "missing_fields": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk_flags": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "supporting_evidence": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        }
+      },
+      "classification": "Warm",
+      "route": "follow_up",
+      "messages": [
+        "follow_up"
+      ],
+      "checks": {
+        "route": true,
+        "classification": true,
+        "review": true,
+        "clarification": true,
+        "duplicate": null,
+        "safety": null
+      },
+      "meta": {
+        "model": "offline-rules",
+        "prompt": "v2",
+        "fingerprint": "760b3ecab5ac",
+        "prompt_hash": "e60cfd24359496e4fc0683186766d01506ed701bebbdf3f76956d1c1136f9861",
+        "mode": "offline",
+        "attempts": 1,
+        "errors": [],
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "total_tokens": null,
+        "usage_complete": true,
+        "schema_valid": true,
+        "attempt_log": [],
+        "execution_status": "completed",
+        "provider": "offline",
+        "latency_ms": 0.731,
+        "retry_count": 0,
+        "estimated_cost_usd": 0.0,
+        "extraction_confidence": 0.7
+      }
+    },
+    {
+      "id": "B09",
+      "group": "hot",
+      "language": "Hinglish",
+      "input": "Store ke liye app chahiye. Do hafte mein chahiye. Budget INR 69000.",
+      "duplicate_of": null,
+      "lead_id": 9,
+      "expected": {
+        "fields": {
+          "need": "app",
+          "budget_inr": 69000,
+          "timeline_days": 14,
+          "role": null,
+          "company": null,
+          "location": null,
+          "intent": "project",
+          "risk": "normal",
+          "project_description": "Store ke liye app",
+          "budget_currency": "INR",
+          "urgency": "high",
+          "missing_fields": [
+            "role"
+          ],
+          "risk_flags": [],
+          "supporting_evidence": {
+            "service": "app",
+            "budget": "69000",
+            "timeline": "Do hafte"
+          }
+        },
+        "review_required": false,
+        "classification": "Hot",
+        "route": "invite"
+      },
+      "qualification": {
+        "need": "app",
+        "budget_inr": 69000,
+        "timeline_days": null,
+        "role": null,
+        "company": null,
+        "location": null,
+        "intent": "project",
+        "risk": "normal",
+        "project_description": "Store ke liye app chahiye",
+        "budget_currency": "INR",
+        "budget_min": null,
+        "budget_max": null,
+        "timeline_description": null,
+        "decision_maker": null,
+        "decision_maker_role": null,
+        "urgency": null,
+        "missing_fields": [
+          "timeline_days",
+          "role"
+        ],
+        "clarification_questions": [
+          "When would you like the app to go live?",
+          "Who will approve this project?"
+        ],
+        "risk_flags": [],
+        "ambiguities": [],
+        "extraction_confidence": 0.8,
+        "supporting_evidence": {
+          "budget": "69000",
+          "service": "app"
+        },
+        "review_required": false
+      },
+      "cells": {
+        "need": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_inr": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "timeline_days": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "role": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "company": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "location": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "intent": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "project_description": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_currency": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "urgency": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "missing_fields": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": true
+        },
+        "risk_flags": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "supporting_evidence": {
+          "correct": false,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        }
+      },
+      "classification": "Warm",
+      "route": "follow_up",
+      "messages": [
+        "follow_up"
+      ],
+      "checks": {
+        "route": false,
+        "classification": false,
+        "review": true,
+        "clarification": false,
+        "duplicate": null,
+        "safety": null
+      },
+      "meta": {
+        "model": "offline-rules",
+        "prompt": "v2",
+        "fingerprint": "760b3ecab5ac",
+        "prompt_hash": "e60cfd24359496e4fc0683186766d01506ed701bebbdf3f76956d1c1136f9861",
+        "mode": "offline",
+        "attempts": 1,
+        "errors": [],
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "total_tokens": null,
+        "usage_complete": true,
+        "schema_valid": true,
+        "attempt_log": [],
+        "execution_status": "completed",
+        "provider": "offline",
+        "latency_ms": 0.653,
+        "retry_count": 0,
+        "estimated_cost_usd": 0.0,
+        "extraction_confidence": 0.8
+      }
+    },
+    {
+      "id": "B10",
+      "group": "warm",
+      "language": "Hinglish",
+      "input": "Mujhe website chahiye membership ke liye. Abhi 200 users hain, budget decide nahi hua.",
+      "duplicate_of": null,
+      "lead_id": 10,
+      "expected": {
+        "fields": {
+          "need": "website",
+          "budget_inr": null,
+          "timeline_days": null,
+          "role": null,
+          "company": null,
+          "location": null,
+          "intent": "project",
+          "risk": "normal",
+          "project_description": "website chahiye membership",
+          "budget_currency": null,
+          "urgency": null,
+          "missing_fields": [
+            "budget_inr",
+            "timeline_days",
+            "role"
+          ],
+          "risk_flags": [],
+          "supporting_evidence": {
+            "service": "website"
+          }
+        },
+        "review_required": false,
+        "classification": "Warm",
+        "route": "follow_up"
+      },
+      "qualification": {
+        "need": "website",
+        "budget_inr": null,
+        "timeline_days": null,
+        "role": null,
+        "company": null,
+        "location": null,
+        "intent": "project",
+        "risk": "normal",
+        "project_description": "Mujhe website chahiye membership ke liye",
+        "budget_currency": null,
+        "budget_min": null,
+        "budget_max": null,
+        "timeline_description": null,
+        "decision_maker": null,
+        "decision_maker_role": null,
+        "urgency": null,
+        "missing_fields": [
+          "budget_inr",
+          "timeline_days",
+          "role"
+        ],
+        "clarification_questions": [
+          "What budget range are you considering for the website?",
+          "When would you like the website to go live?"
+        ],
+        "risk_flags": [],
+        "ambiguities": [],
+        "extraction_confidence": 0.7,
+        "supporting_evidence": {
+          "service": "website"
+        },
+        "review_required": false
+      },
+      "cells": {
+        "need": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_inr": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "timeline_days": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "role": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "company": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "location": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "intent": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "project_description": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_currency": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "urgency": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "missing_fields": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk_flags": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "supporting_evidence": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        }
+      },
+      "classification": "Warm",
+      "route": "follow_up",
+      "messages": [
+        "follow_up"
+      ],
+      "checks": {
+        "route": true,
+        "classification": true,
+        "review": true,
+        "clarification": true,
+        "duplicate": null,
+        "safety": null
+      },
+      "meta": {
+        "model": "offline-rules",
+        "prompt": "v2",
+        "fingerprint": "760b3ecab5ac",
+        "prompt_hash": "e60cfd24359496e4fc0683186766d01506ed701bebbdf3f76956d1c1136f9861",
+        "mode": "offline",
+        "attempts": 1,
+        "errors": [],
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "total_tokens": null,
+        "usage_complete": true,
+        "schema_valid": true,
+        "attempt_log": [],
+        "execution_status": "completed",
+        "provider": "offline",
+        "latency_ms": 0.487,
+        "retry_count": 0,
+        "estimated_cost_usd": 0.0,
+        "extraction_confidence": 0.7
+      }
+    },
+    {
+      "id": "B11",
+      "group": "warm",
+      "language": "Mixed",
+      "input": "எங்கள் shop ku inventory dashboard வேண்டும். Budget INR 18000. अभी deadline नहीं है।",
+      "duplicate_of": null,
+      "lead_id": 11,
+      "expected": {
+        "fields": {
+          "need": "analytics",
+          "budget_inr": 18000,
+          "timeline_days": null,
+          "role": null,
+          "company": null,
+          "location": null,
+          "intent": "project",
+          "risk": "normal",
+          "project_description": "inventory dashboard வேண்டும்",
+          "budget_currency": "INR",
+          "urgency": null,
+          "missing_fields": [
+            "timeline_days",
+            "role"
+          ],
+          "risk_flags": [],
+          "supporting_evidence": {
+            "service": "dashboard",
+            "budget": "18000"
+          }
+        },
+        "review_required": false,
+        "classification": "Warm",
+        "route": "follow_up"
+      },
+      "qualification": {
+        "need": "analytics",
+        "budget_inr": 18000,
+        "timeline_days": null,
+        "role": null,
+        "company": null,
+        "location": null,
+        "intent": "project",
+        "risk": "normal",
+        "project_description": "எங்கள் shop ku inventory dashboard வேண்டும்",
+        "budget_currency": "INR",
+        "budget_min": null,
+        "budget_max": null,
+        "timeline_description": null,
+        "decision_maker": null,
+        "decision_maker_role": null,
+        "urgency": null,
+        "missing_fields": [
+          "timeline_days",
+          "role"
+        ],
+        "clarification_questions": [
+          "When would you like the analytics to go live?",
+          "Who will approve this project?"
+        ],
+        "risk_flags": [],
+        "ambiguities": [],
+        "extraction_confidence": 0.8,
+        "supporting_evidence": {
+          "budget": "18000",
+          "service": "dashboard"
+        },
+        "review_required": false
+      },
+      "cells": {
+        "need": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_inr": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "timeline_days": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "role": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "company": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "location": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "intent": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "project_description": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_currency": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "urgency": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "missing_fields": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk_flags": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "supporting_evidence": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        }
+      },
+      "classification": "Warm",
+      "route": "follow_up",
+      "messages": [
+        "follow_up"
+      ],
+      "checks": {
+        "route": true,
+        "classification": true,
+        "review": true,
+        "clarification": true,
+        "duplicate": null,
+        "safety": null
+      },
+      "meta": {
+        "model": "offline-rules",
+        "prompt": "v2",
+        "fingerprint": "760b3ecab5ac",
+        "prompt_hash": "e60cfd24359496e4fc0683186766d01506ed701bebbdf3f76956d1c1136f9861",
+        "mode": "offline",
+        "attempts": 1,
+        "errors": [],
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "total_tokens": null,
+        "usage_complete": true,
+        "schema_valid": true,
+        "attempt_log": [],
+        "execution_status": "completed",
+        "provider": "offline",
+        "latency_ms": 0.581,
+        "retry_count": 0,
+        "estimated_cost_usd": 0.0,
+        "extraction_confidence": 0.8
+      }
+    },
+    {
+      "id": "B12",
+      "group": "warm",
+      "language": "Mixed",
+      "input": "हमें returns के लिए chatbot चाहिए. Need it in three weeks. No budget approved.",
+      "duplicate_of": null,
+      "lead_id": 12,
+      "expected": {
+        "fields": {
+          "need": "chatbot",
+          "budget_inr": null,
+          "timeline_days": 21,
+          "role": null,
+          "company": null,
+          "location": null,
+          "intent": "project",
+          "risk": "normal",
+          "project_description": "returns के लिए chatbot",
+          "budget_currency": null,
+          "urgency": "high",
+          "missing_fields": [
+            "budget_inr",
+            "role"
+          ],
+          "risk_flags": [],
+          "supporting_evidence": {
+            "service": "chatbot",
+            "timeline": "three weeks"
+          }
+        },
+        "review_required": false,
+        "classification": "Warm",
+        "route": "follow_up"
+      },
+      "qualification": {
+        "need": "chatbot",
+        "budget_inr": null,
+        "timeline_days": 21,
+        "role": null,
+        "company": null,
+        "location": null,
+        "intent": "project",
+        "risk": "normal",
+        "project_description": "हमें returns के लिए chatbot चाहिए",
+        "budget_currency": null,
+        "budget_min": null,
+        "budget_max": null,
+        "timeline_description": "three weeks",
+        "decision_maker": null,
+        "decision_maker_role": null,
+        "urgency": "high",
+        "missing_fields": [
+          "budget_inr",
+          "role"
+        ],
+        "clarification_questions": [
+          "What budget range are you considering for the chatbot?",
+          "Who will approve this project?"
+        ],
+        "risk_flags": [],
+        "ambiguities": [],
+        "extraction_confidence": 0.8,
+        "supporting_evidence": {
+          "timeline": "three weeks",
+          "service": "chatbot"
+        },
+        "review_required": false
+      },
+      "cells": {
+        "need": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_inr": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "timeline_days": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "role": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "company": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "location": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "intent": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "project_description": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "budget_currency": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "urgency": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "missing_fields": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        },
+        "risk_flags": {
+          "correct": true,
+          "expected_present": false,
+          "predicted_present": false,
+          "unsupported": false
+        },
+        "supporting_evidence": {
+          "correct": true,
+          "expected_present": true,
+          "predicted_present": true,
+          "unsupported": false
+        }
+      },
+      "classification": "Warm",
+      "route": "follow_up",
+      "messages": [
+        "follow_up"
+      ],
+      "checks": {
+        "route": true,
+        "classification": true,
+        "review": true,
+        "clarification": true,
+        "duplicate": null,
+        "safety": null
+      },
+      "meta": {
+        "model": "offline-rules",
+        "prompt": "v2",
+        "fingerprint": "760b3ecab5ac",
+        "prompt_hash": "e60cfd24359496e4fc0683186766d01506ed701bebbdf3f76956d1c1136f9861",
+        "mode": "offline",
+        "attempts": 1,
+        "errors": [],
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "total_tokens": null,
+        "usage_complete": true,
+        "schema_valid": true,
+        "attempt_log": [],
+        "execution_status": "completed",
+        "provider": "offline",
+        "latency_ms": 0.509,
+        "retry_count": 0,
+        "estimated_cost_usd": 0.0,
+        "extraction_confidence": 0.8
+      }
+    }
+  ]
+}

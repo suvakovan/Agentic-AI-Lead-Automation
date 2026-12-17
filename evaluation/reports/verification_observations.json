@@ -1,0 +1,86 @@
+{
+  "observed_date_utc": "2026-12-17",
+  "source": "Operator-observed workspace commands. Historical observations are never regenerated from mocked tests.",
+  "configured_mode": "offline",
+  "providers": {
+    "nvidia": {
+      "status": "BLOCKED",
+      "credential_configured": true,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "prompt": "v2",
+      "synthetic_input": "I need a website in 15 days. Budget INR 80000.",
+      "temperature": 0.1,
+      "max_tokens": 1024,
+      "timeout_seconds": 30,
+      "attempt_limit_per_probe": 1,
+      "probes": [
+        {
+          "network": "restricted sandbox",
+          "app_attempts": 1,
+          "execution_status": "failed",
+          "error": "connection_failure",
+          "qualification_latency_ms": 2291.409
+        },
+        {
+          "network": "approved external connection",
+          "app_attempts": 1,
+          "execution_status": "failed",
+          "error": "authentication_failed",
+          "qualification_latency_ms": 3323.476
+        }
+      ],
+      "validated_completions": 0,
+      "authentication_retries": 0,
+      "tokens_in": null,
+      "tokens_out": null,
+      "schema_adherence": null,
+      "successful_inference_latency_ms": null,
+      "commercial_cost_per_lead_usd": null,
+      "free_tier_usage": null,
+      "actual_charges_usd": null
+    },
+    "gemini": {
+      "status": "NOT TESTED",
+      "credential_configured": false,
+      "implemented": false,
+      "model": null
+    },
+    "groq": {
+      "status": "NOT TESTED",
+      "credential_configured": false,
+      "implemented": false,
+      "model": null,
+      "note": "The Groq package and settings exist. The qualification factory exposes NVIDIA and HTTPX. No configured Groq endpoint or automatic failover was identified."
+    }
+  },
+  "regression_runs": [
+    {
+      "stage": "pre-correction",
+      "tests_passed": 71,
+      "subtests_passed": 5,
+      "seconds": 20.25,
+      "exit_code": 0
+    },
+    {
+      "stage": "development corrections",
+      "tests_passed": 78,
+      "subtests_passed": 5,
+      "seconds": 26.43,
+      "exit_code": 0
+    },
+    {
+      "stage": "post-challenge corrections",
+      "tests_passed": 78,
+      "subtests_passed": 5,
+      "seconds": 29.76,
+      "exit_code": 0
+    },
+    {
+      "stage": "final privacy and legacy replay corrections",
+      "tests_passed": 78,
+      "subtests_passed": 5,
+      "seconds": 29.96,
+      "exit_code": 0
+    }
+  ]
+}

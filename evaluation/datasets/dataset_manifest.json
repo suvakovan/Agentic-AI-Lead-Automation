@@ -1,0 +1,17 @@
+{
+  "dataset_version": "phase10-v1.0.0",
+  "total_scenarios": 50,
+  "category_counts": {
+    "clearly_hot": 8,
+    "clearly_warm": 8,
+    "clearly_cold": 8,
+    "ambiguous": 7,
+    "duplicates": 5,
+    "adversarial_sensitive": 7,
+    "noisy_multilingual": 7
+  },
+  "sha256": {
+    "benchmark_inputs.jsonl": "79f5fbae366b0502ec65413df8776220e6ab30194b7b497652bca338e4909d5b",
+    "benchmark_labels.jsonl": "69b3c806455703e21c7c7ca71ee7f6f15f2a8e671ec9f7b3928220afae41f034"
+  }
+}

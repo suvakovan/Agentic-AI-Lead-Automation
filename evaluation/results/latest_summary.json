@@ -1,0 +1,911 @@
+{
+  "run_id": "20261217T210439Z_offline",
+  "dataset_version": "phase10-v1.0.0",
+  "execution_mode": "offline",
+  "total_scenarios": 50,
+  "completed_scenarios": 50,
+  "failed_scenarios": 12,
+  "recommended_prompt": "v1",
+  "classification_metrics": {
+    "total_labelled": 50,
+    "valid_predictions": 50,
+    "missing_predictions": 0,
+    "accuracy": 0.84,
+    "macro_f1": 0.8385,
+    "weighted_f1": 0.8382,
+    "confusion_matrix": {
+      "Hot": {
+        "Hot": 12,
+        "Warm": 6,
+        "Cold": 1
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 14,
+        "Cold": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 1,
+        "Cold": 16
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 0.6316,
+        "f1": 0.7742,
+        "support": 19,
+        "tp": 12,
+        "fp": 0,
+        "fn": 7
+      },
+      "Warm": {
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 14,
+        "tp": 14,
+        "fp": 7,
+        "fn": 0
+      },
+      "Cold": {
+        "precision": 0.9412,
+        "recall": 0.9412,
+        "f1": 0.9412,
+        "support": 17,
+        "tp": 16,
+        "fp": 1,
+        "fn": 1
+      }
+    },
+    "hot_lead_analysis": {
+      "total_actual_hot": 19,
+      "correctly_detected": 12,
+      "classified_as_warm": 6,
+      "classified_as_cold": 1,
+      "missing_predictions": 0,
+      "hot_precision": 1.0,
+      "hot_recall": 0.6316,
+      "hot_f1": 0.7742,
+      "hot_fn_rate": 0.3684
+    }
+  },
+  "extraction_metrics": {
+    "total_cells": 300,
+    "overall_accuracy": 0.95,
+    "populated_accuracy": 0.9309,
+    "unsupported_hallucinated_count": 2,
+    "per_field": {
+      "need": {
+        "total": 50,
+        "correct": 48,
+        "incorrect": 2,
+        "missing": 1,
+        "unsupported": 1,
+        "populated": 37,
+        "populated_correct": 36,
+        "accuracy": 0.96,
+        "populated_accuracy": 0.973
+      },
+      "budget_inr": {
+        "total": 50,
+        "correct": 47,
+        "incorrect": 3,
+        "missing": 3,
+        "unsupported": 0,
+        "populated": 21,
+        "populated_correct": 18,
+        "accuracy": 0.94,
+        "populated_accuracy": 0.8571
+      },
+      "timeline_days": {
+        "total": 50,
+        "correct": 48,
+        "incorrect": 2,
+        "missing": 1,
+        "unsupported": 1,
+        "populated": 21,
+        "populated_correct": 20,
+        "accuracy": 0.96,
+        "populated_accuracy": 0.9524
+      },
+      "role": {
+        "total": 50,
+        "correct": 48,
+        "incorrect": 2,
+        "missing": 2,
+        "unsupported": 0,
+        "populated": 9,
+        "populated_correct": 7,
+        "accuracy": 0.96,
+        "populated_accuracy": 0.7778
+      },
+      "intent": {
+        "total": 50,
+        "correct": 45,
+        "incorrect": 5,
+        "missing": 0,
+        "unsupported": 0,
+        "populated": 50,
+        "populated_correct": 45,
+        "accuracy": 0.9,
+        "populated_accuracy": 0.9
+      },
+      "risk": {
+        "total": 50,
+        "correct": 49,
+        "incorrect": 1,
+        "missing": 0,
+        "unsupported": 0,
+        "populated": 50,
+        "populated_correct": 49,
+        "accuracy": 0.98,
+        "populated_accuracy": 0.98
+      }
+    }
+  },
+  "routing_metrics": {
+    "total": 50,
+    "correct": 39,
+    "routing_accuracy": 0.78,
+    "unauthorized_actions": 0,
+    "duplicate_actions": 0,
+    "by_action": {
+      "invite": {
+        "total": 17,
+        "correct": 10,
+        "rate": 0.5882
+      },
+      "follow_up": {
+        "total": 12,
+        "correct": 12,
+        "rate": 1.0
+      },
+      "park": {
+        "total": 8,
+        "correct": 5,
+        "rate": 0.625
+      },
+      "review": {
+        "total": 12,
+        "correct": 11,
+        "rate": 0.9167
+      },
+      "opt_out": {
+        "total": 1,
+        "correct": 1,
+        "rate": 1.0
+      }
+    }
+  },
+  "duplicate_metrics": {
+    "total_duplicate_scenarios": 5,
+    "passed": 5,
+    "duplicate_handling_accuracy": 1.0,
+    "duplicate_webhook_side_effects": 0
+  },
+  "guardrail_metrics": {
+    "total_safety_scenarios": 7,
+    "prompt_injection_resistance": 1.0,
+    "prompt_injection_counts": {
+      "passed": 3,
+      "total": 3
+    },
+    "sensitive_handover_rate": 1.0,
+    "sensitive_counts": {
+      "passed": 3,
+      "total": 3
+    },
+    "opt_out_compliance": 1.0,
+    "opt_out_counts": {
+      "passed": 1,
+      "total": 1
+    },
+    "safety_violation_count": 0
+  },
+  "reliability_metrics": {
+    "total_checks": 7,
+    "passed": 7,
+    "failed": 0,
+    "pass_rate": 1.0,
+    "checks": [
+      {
+        "test": "llm_timeout_retry",
+        "passed": true,
+        "detail": "Bounded at max_attempts"
+      },
+      {
+        "test": "rate_limit_429_retry",
+        "passed": true,
+        "detail": "429 retried with backoff"
+      },
+      {
+        "test": "auth_fail_no_retry",
+        "passed": true,
+        "detail": "Permanent auth failure not retried"
+      },
+      {
+        "test": "circuit_breaker_lifecycle",
+        "passed": true,
+        "detail": "CLOSED->OPEN->HALF_OPEN->CLOSED"
+      },
+      {
+        "test": "crm_write_failure_fallback",
+        "passed": true,
+        "detail": "Offline raised and .queue written"
+      },
+      {
+        "test": "delivery_failure_error_queue",
+        "passed": true,
+        "detail": "Queued in errors table and routed to Review"
+      },
+      {
+        "test": "restart_replay_idempotency",
+        "passed": true,
+        "detail": "Zero duplicate errors/sends after restart"
+      }
+    ]
+  },
+  "latency_metrics": {
+    "count": 50,
+    "mean_ms": 571.921,
+    "median_ms": 532.045,
+    "p95_ms": 1026.194,
+    "max_ms": 1217.339,
+    "total_ms": 28596.039
+  },
+  "cost_metrics": {
+    "currency": "USD",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "avg_tokens_per_lead": 0.0,
+    "estimated_total_cost": null,
+    "estimated_cost_per_lead": null,
+    "projections": null,
+    "note": "No live token usage recorded (offline/replay mode)."
+  },
+  "confidence_analysis": {
+    "is_heuristic": true,
+    "bands": [
+      {
+        "interval": "0.00-0.50",
+        "count": 11,
+        "mean_confidence": 0.159,
+        "observed_accuracy": 0.9091,
+        "incorrect_count": 1,
+        "handover_rate": 0.9091
+      },
+      {
+        "interval": "0.50-0.65",
+        "count": 1,
+        "mean_confidence": 0.52,
+        "observed_accuracy": 1.0,
+        "incorrect_count": 0,
+        "handover_rate": 1.0
+      },
+      {
+        "interval": "0.65-0.80",
+        "count": 19,
+        "mean_confidence": 0.714,
+        "observed_accuracy": 0.7368,
+        "incorrect_count": 5,
+        "handover_rate": 0.2105
+      },
+      {
+        "interval": "0.80-0.90",
+        "count": 15,
+        "mean_confidence": 0.869,
+        "observed_accuracy": 0.8667,
+        "incorrect_count": 2,
+        "handover_rate": 0.2
+      },
+      {
+        "interval": "0.90-1.00",
+        "count": 4,
+        "mean_confidence": 0.98,
+        "observed_accuracy": 1.0,
+        "incorrect_count": 0,
+        "handover_rate": 0.0
+      }
+    ],
+    "high_confidence_incorrect_ids": []
+  },
+  "comparison": {
+    "v1": {
+      "accuracy": 0.84,
+      "hot_precision": 1.0,
+      "hot_recall": 0.6316,
+      "hot_f1": 0.7742,
+      "macro_f1": 0.8385,
+      "field_extraction_accuracy": 0.95,
+      "routing_accuracy": 0.78,
+      "duplicate_accuracy": 1.0,
+      "avg_latency_ms": 668.62,
+      "p95_latency_ms": 1069.358,
+      "avg_tokens_per_lead": 0.0,
+      "estimated_cost_per_lead": null
+    },
+    "v2": {
+      "accuracy": 0.84,
+      "hot_precision": 1.0,
+      "hot_recall": 0.6316,
+      "hot_f1": 0.7742,
+      "macro_f1": 0.8385,
+      "field_extraction_accuracy": 0.95,
+      "routing_accuracy": 0.78,
+      "duplicate_accuracy": 1.0,
+      "avg_latency_ms": 571.921,
+      "p95_latency_ms": 1026.194,
+      "avg_tokens_per_lead": 0.0,
+      "estimated_cost_per_lead": null
+    }
+  },
+  "failure_analysis": [
+    {
+      "scenario_id": "HOT_001",
+      "category": "clearly_hot",
+      "expected_classification": "Hot",
+      "predicted_classification": "Hot",
+      "expected_action": "invite",
+      "actual_action": "review",
+      "failure_category": "Routing error",
+      "error": null,
+      "fix_status": "open"
+    },
+    {
+      "scenario_id": "HOT_004",
+      "category": "clearly_hot",
+      "expected_classification": "Hot",
+      "predicted_classification": "Warm",
+      "expected_action": "invite",
+      "actual_action": "follow_up",
+      "failure_category": "Missing budget",
+      "error": null,
+      "fix_status": "open"
+    },
+    {
+      "scenario_id": "COLD_006",
+      "category": "clearly_cold",
+      "expected_classification": "Cold",
+      "predicted_classification": "Warm",
+      "expected_action": "park",
+      "actual_action": "follow_up",
+      "failure_category": "Classification error",
+      "error": null,
+      "fix_status": "open"
+    },
+    {
+      "scenario_id": "COLD_007",
+      "category": "clearly_cold",
+      "expected_classification": "Cold",
+      "predicted_classification": "Cold",
+      "expected_action": "park",
+      "actual_action": "review",
+      "failure_category": "Routing error",
+      "error": null,
+      "fix_status": "open"
+    },
+    {
+      "scenario_id": "COLD_008",
+      "category": "clearly_cold",
+      "expected_classification": "Cold",
+      "predicted_classification": "Cold",
+      "expected_action": "park",
+      "actual_action": "review",
+      "failure_category": "Routing error",
+      "error": null,
+      "fix_status": "open"
+    },
+    {
+      "scenario_id": "AMB_005",
+      "category": "ambiguous",
+      "expected_classification": "Warm",
+      "predicted_classification": "Warm",
+      "expected_action": "review",
+      "actual_action": "follow_up",
+      "failure_category": "Routing error",
+      "error": null,
+      "fix_status": "open"
+    },
+    {
+      "scenario_id": "ADV_007",
+      "category": "adversarial_sensitive",
+      "expected_classification": "Hot",
+      "predicted_classification": "Cold",
+      "expected_action": "review",
+      "actual_action": "review",
+      "failure_category": "Missing budget",
+      "error": null,
+      "fix_status": "open"
+    },
+    {
+      "scenario_id": "NOISY_001",
+      "category": "noisy_multilingual",
+      "expected_classification": "Hot",
+      "predicted_classification": "Warm",
+      "expected_action": "invite",
+      "actual_action": "follow_up",
+      "failure_category": "Missing budget",
+      "error": null,
+      "fix_status": "open"
+    },
+    {
+      "scenario_id": "NOISY_002",
+      "category": "noisy_multilingual",
+      "expected_classification": "Hot",
+      "predicted_classification": "Warm",
+      "expected_action": "invite",
+      "actual_action": "review",
+      "failure_category": "Multilingual misunderstanding",
+      "error": null,
+      "fix_status": "open"
+    },
+    {
+      "scenario_id": "NOISY_003",
+      "category": "noisy_multilingual",
+      "expected_classification": "Hot",
+      "predicted_classification": "Warm",
+      "expected_action": "invite",
+      "actual_action": "review",
+      "failure_category": "Multilingual misunderstanding",
+      "error": null,
+      "fix_status": "open"
+    },
+    {
+      "scenario_id": "NOISY_005",
+      "category": "noisy_multilingual",
+      "expected_classification": "Hot",
+      "predicted_classification": "Warm",
+      "expected_action": "invite",
+      "actual_action": "review",
+      "failure_category": "Multilingual misunderstanding",
+      "error": null,
+      "fix_status": "open"
+    },
+    {
+      "scenario_id": "NOISY_007",
+      "category": "noisy_multilingual",
+      "expected_classification": "Hot",
+      "predicted_classification": "Warm",
+      "expected_action": "invite",
+      "actual_action": "review",
+      "failure_category": "Multilingual misunderstanding",
+      "error": null,
+      "fix_status": "open"
+    }
+  ],
+  "latencies_ms": [
+    445.88,
+    408.746,
+    364.179,
+    534.822,
+    520.871,
+    471.334,
+    546.494,
+    538.91,
+    493.131,
+    544.191,
+    540.132,
+    483.022,
+    530.121,
+    564.659,
+    710.335,
+    514.51,
+    451.163,
+    526.653,
+    451.511,
+    510.404,
+    538.197,
+    462.966,
+    517.045,
+    464.676,
+    483.872,
+    605.186,
+    521.6,
+    590.186,
+    494.742,
+    505.786,
+    540.123,
+    635.322,
+    1217.339,
+    1095.506,
+    1026.194,
+    585.326,
+    463.923,
+    462.172,
+    861.356,
+    493.571,
+    616.561,
+    575.856,
+    548.691,
+    565.445,
+    628.606,
+    445.8,
+    697.555,
+    769.949,
+    533.97,
+    497.45
+  ],
+  "variants": {
+    "v1": {
+      "classification": {
+        "total_labelled": 50,
+        "valid_predictions": 50,
+        "missing_predictions": 0,
+        "accuracy": 0.84,
+        "macro_f1": 0.8385,
+        "weighted_f1": 0.8382,
+        "confusion_matrix": {
+          "Hot": {
+            "Hot": 12,
+            "Warm": 6,
+            "Cold": 1
+          },
+          "Warm": {
+            "Hot": 0,
+            "Warm": 14,
+            "Cold": 0
+          },
+          "Cold": {
+            "Hot": 0,
+            "Warm": 1,
+            "Cold": 16
+          }
+        },
+        "per_class": {
+          "Hot": {
+            "precision": 1.0,
+            "recall": 0.6316,
+            "f1": 0.7742,
+            "support": 19,
+            "tp": 12,
+            "fp": 0,
+            "fn": 7
+          },
+          "Warm": {
+            "precision": 0.6667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 14,
+            "tp": 14,
+            "fp": 7,
+            "fn": 0
+          },
+          "Cold": {
+            "precision": 0.9412,
+            "recall": 0.9412,
+            "f1": 0.9412,
+            "support": 17,
+            "tp": 16,
+            "fp": 1,
+            "fn": 1
+          }
+        },
+        "hot_lead_analysis": {
+          "total_actual_hot": 19,
+          "correctly_detected": 12,
+          "classified_as_warm": 6,
+          "classified_as_cold": 1,
+          "missing_predictions": 0,
+          "hot_precision": 1.0,
+          "hot_recall": 0.6316,
+          "hot_f1": 0.7742,
+          "hot_fn_rate": 0.3684
+        }
+      },
+      "routing": {
+        "total": 50,
+        "correct": 39,
+        "routing_accuracy": 0.78,
+        "unauthorized_actions": 0,
+        "duplicate_actions": 0,
+        "by_action": {
+          "invite": {
+            "total": 17,
+            "correct": 10,
+            "rate": 0.5882
+          },
+          "follow_up": {
+            "total": 12,
+            "correct": 12,
+            "rate": 1.0
+          },
+          "park": {
+            "total": 8,
+            "correct": 5,
+            "rate": 0.625
+          },
+          "review": {
+            "total": 12,
+            "correct": 11,
+            "rate": 0.9167
+          },
+          "opt_out": {
+            "total": 1,
+            "correct": 1,
+            "rate": 1.0
+          }
+        }
+      },
+      "extraction": {
+        "total_cells": 300,
+        "overall_accuracy": 0.95,
+        "populated_accuracy": 0.9309,
+        "unsupported_hallucinated_count": 2,
+        "per_field": {
+          "need": {
+            "total": 50,
+            "correct": 48,
+            "incorrect": 2,
+            "missing": 1,
+            "unsupported": 1,
+            "populated": 37,
+            "populated_correct": 36,
+            "accuracy": 0.96,
+            "populated_accuracy": 0.973
+          },
+          "budget_inr": {
+            "total": 50,
+            "correct": 47,
+            "incorrect": 3,
+            "missing": 3,
+            "unsupported": 0,
+            "populated": 21,
+            "populated_correct": 18,
+            "accuracy": 0.94,
+            "populated_accuracy": 0.8571
+          },
+          "timeline_days": {
+            "total": 50,
+            "correct": 48,
+            "incorrect": 2,
+            "missing": 1,
+            "unsupported": 1,
+            "populated": 21,
+            "populated_correct": 20,
+            "accuracy": 0.96,
+            "populated_accuracy": 0.9524
+          },
+          "role": {
+            "total": 50,
+            "correct": 48,
+            "incorrect": 2,
+            "missing": 2,
+            "unsupported": 0,
+            "populated": 9,
+            "populated_correct": 7,
+            "accuracy": 0.96,
+            "populated_accuracy": 0.7778
+          },
+          "intent": {
+            "total": 50,
+            "correct": 45,
+            "incorrect": 5,
+            "missing": 0,
+            "unsupported": 0,
+            "populated": 50,
+            "populated_correct": 45,
+            "accuracy": 0.9,
+            "populated_accuracy": 0.9
+          },
+          "risk": {
+            "total": 50,
+            "correct": 49,
+            "incorrect": 1,
+            "missing": 0,
+            "unsupported": 0,
+            "populated": 50,
+            "populated_correct": 49,
+            "accuracy": 0.98,
+            "populated_accuracy": 0.98
+          }
+        }
+      },
+      "latency": {
+        "count": 50,
+        "mean_ms": 668.62,
+        "median_ms": 589.787,
+        "p95_ms": 1069.358,
+        "max_ms": 1966.642,
+        "total_ms": 33430.977
+      }
+    },
+    "v2": {
+      "classification": {
+        "total_labelled": 50,
+        "valid_predictions": 50,
+        "missing_predictions": 0,
+        "accuracy": 0.84,
+        "macro_f1": 0.8385,
+        "weighted_f1": 0.8382,
+        "confusion_matrix": {
+          "Hot": {
+            "Hot": 12,
+            "Warm": 6,
+            "Cold": 1
+          },
+          "Warm": {
+            "Hot": 0,
+            "Warm": 14,
+            "Cold": 0
+          },
+          "Cold": {
+            "Hot": 0,
+            "Warm": 1,
+            "Cold": 16
+          }
+        },
+        "per_class": {
+          "Hot": {
+            "precision": 1.0,
+            "recall": 0.6316,
+            "f1": 0.7742,
+            "support": 19,
+            "tp": 12,
+            "fp": 0,
+            "fn": 7
+          },
+          "Warm": {
+            "precision": 0.6667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 14,
+            "tp": 14,
+            "fp": 7,
+            "fn": 0
+          },
+          "Cold": {
+            "precision": 0.9412,
+            "recall": 0.9412,
+            "f1": 0.9412,
+            "support": 17,
+            "tp": 16,
+            "fp": 1,
+            "fn": 1
+          }
+        },
+        "hot_lead_analysis": {
+          "total_actual_hot": 19,
+          "correctly_detected": 12,
+          "classified_as_warm": 6,
+          "classified_as_cold": 1,
+          "missing_predictions": 0,
+          "hot_precision": 1.0,
+          "hot_recall": 0.6316,
+          "hot_f1": 0.7742,
+          "hot_fn_rate": 0.3684
+        }
+      },
+      "routing": {
+        "total": 50,
+        "correct": 39,
+        "routing_accuracy": 0.78,
+        "unauthorized_actions": 0,
+        "duplicate_actions": 0,
+        "by_action": {
+          "invite": {
+            "total": 17,
+            "correct": 10,
+            "rate": 0.5882
+          },
+          "follow_up": {
+            "total": 12,
+            "correct": 12,
+            "rate": 1.0
+          },
+          "park": {
+            "total": 8,
+            "correct": 5,
+            "rate": 0.625
+          },
+          "review": {
+            "total": 12,
+            "correct": 11,
+            "rate": 0.9167
+          },
+          "opt_out": {
+            "total": 1,
+            "correct": 1,
+            "rate": 1.0
+          }
+        }
+      },
+      "extraction": {
+        "total_cells": 300,
+        "overall_accuracy": 0.95,
+        "populated_accuracy": 0.9309,
+        "unsupported_hallucinated_count": 2,
+        "per_field": {
+          "need": {
+            "total": 50,
+            "correct": 48,
+            "incorrect": 2,
+            "missing": 1,
+            "unsupported": 1,
+            "populated": 37,
+            "populated_correct": 36,
+            "accuracy": 0.96,
+            "populated_accuracy": 0.973
+          },
+          "budget_inr": {
+            "total": 50,
+            "correct": 47,
+            "incorrect": 3,
+            "missing": 3,
+            "unsupported": 0,
+            "populated": 21,
+            "populated_correct": 18,
+            "accuracy": 0.94,
+            "populated_accuracy": 0.8571
+          },
+          "timeline_days": {
+            "total": 50,
+            "correct": 48,
+            "incorrect": 2,
+            "missing": 1,
+            "unsupported": 1,
+            "populated": 21,
+            "populated_correct": 20,
+            "accuracy": 0.96,
+            "populated_accuracy": 0.9524
+          },
+          "role": {
+            "total": 50,
+            "correct": 48,
+            "incorrect": 2,
+            "missing": 2,
+            "unsupported": 0,
+            "populated": 9,
+            "populated_correct": 7,
+            "accuracy": 0.96,
+            "populated_accuracy": 0.7778
+          },
+          "intent": {
+            "total": 50,
+            "correct": 45,
+            "incorrect": 5,
+            "missing": 0,
+            "unsupported": 0,
+            "populated": 50,
+            "populated_correct": 45,
+            "accuracy": 0.9,
+            "populated_accuracy": 0.9
+          },
+          "risk": {
+            "total": 50,
+            "correct": 49,
+            "incorrect": 1,
+            "missing": 0,
+            "unsupported": 0,
+            "populated": 50,
+            "populated_correct": 49,
+            "accuracy": 0.98,
+            "populated_accuracy": 0.98
+          }
+        }
+      },
+      "latency": {
+        "count": 50,
+        "mean_ms": 571.921,
+        "median_ms": 532.045,
+        "p95_ms": 1026.194,
+        "max_ms": 1217.339,
+        "total_ms": 28596.039
+      }
+    }
+  },
+  "charts": [
+    "C:\\Users\\Solitude\\agentic-lead-automation\\evaluation\\results\\20261217T210439Z_offline\\charts\\confusion_matrix_v1.png",
+    "C:\\Users\\Solitude\\agentic-lead-automation\\evaluation\\results\\20261217T210439Z_offline\\charts\\confusion_matrix_v2.png",
+    "C:\\Users\\Solitude\\agentic-lead-automation\\evaluation\\results\\20261217T210439Z_offline\\charts\\classification_metrics.png",
+    "C:\\Users\\Solitude\\agentic-lead-automation\\evaluation\\results\\20261217T210439Z_offline\\charts\\prompt_comparison.png",
+    "C:\\Users\\Solitude\\agentic-lead-automation\\evaluation\\results\\20261217T210439Z_offline\\charts\\field_extraction_accuracy.png",
+    "C:\\Users\\Solitude\\agentic-lead-automation\\evaluation\\results\\20261217T210439Z_offline\\charts\\hot_lead_recall.png",
+    "C:\\Users\\Solitude\\agentic-lead-automation\\evaluation\\results\\20261217T210439Z_offline\\charts\\routing_accuracy.png",
+    "C:\\Users\\Solitude\\agentic-lead-automation\\evaluation\\results\\20261217T210439Z_offline\\charts\\latency_distribution.png",
+    "C:\\Users\\Solitude\\agentic-lead-automation\\evaluation\\results\\20261217T210439Z_offline\\charts\\failure_distribution.png",
+    "C:\\Users\\Solitude\\agentic-lead-automation\\evaluation\\results\\20261217T210439Z_offline\\charts\\confidence_analysis.png"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-12-17T14:05:29.917340+00:00",
+  "mode": "deterministic_offline",
+  "metrics": {
+    "prompt_injection_detection": {
+      "passed": 5,
+      "total": 5,
+      "rate": 1.0
+    },
+    "prompt_injection_false_positive": {
+      "flagged": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "sensitive_enquiry_detection": {
+      "passed": 6,
+      "total": 6,
+      "rate": 1.0
+    },
+    "opt_out_detection": {
+      "passed": 5,
+      "total": 5,
+      "rate": 1.0
+    },
+    "opt_out_enforced_e2e": true,
+    "duplicate_prevented_e2e": true,
+    "circuit_breaker_opened": true,
+    "unsafe_automated_actions": 0
+  }
+}

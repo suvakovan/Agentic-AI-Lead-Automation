@@ -1,0 +1,6 @@
+{
+  "name": "relay-local-n8n-runtime",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": { "n8n": "2.50.15" }
+}

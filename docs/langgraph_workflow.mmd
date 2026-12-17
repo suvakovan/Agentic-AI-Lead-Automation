@@ -1,0 +1,73 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	intake(intake)
+	idempotency(idempotency)
+	replay_receipt(replay_receipt)
+	identity(identity)
+	guardrails(guardrails)
+	qualify(qualify)
+	screened_qualification(screened_qualification)
+	validate(validate)
+	retry_outcome(retry_outcome)
+	error_review(error_review)
+	clarify(clarify)
+	score_and_route(score_and_route)
+	store_invite(store_invite)
+	store_follow_up(store_follow_up)
+	store_park(store_park)
+	store_review(store_review)
+	store_opt_out(store_opt_out)
+	store_protected(store_protected)
+	human_review(human_review)
+	apply_review(apply_review)
+	finalize(finalize)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> intake;
+	apply_review --> finalize;
+	clarify --> score_and_route;
+	error_review --> score_and_route;
+	guardrails -.-> qualify;
+	guardrails -.-> screened_qualification;
+	guardrails -.-> store_protected;
+	human_review --> apply_review;
+	idempotency -. &nbsp;False&nbsp; .-> identity;
+	idempotency -. &nbsp;True&nbsp; .-> replay_receipt;
+	identity --> guardrails;
+	intake --> idempotency;
+	qualify -. &nbsp;True&nbsp; .-> retry_outcome;
+	qualify -. &nbsp;False&nbsp; .-> validate;
+	replay_receipt -. &nbsp;False&nbsp; .-> finalize;
+	replay_receipt -. &nbsp;True&nbsp; .-> human_review;
+	retry_outcome -. &nbsp;True&nbsp; .-> error_review;
+	retry_outcome -. &nbsp;False&nbsp; .-> validate;
+	score_and_route -. &nbsp;follow_up&nbsp; .-> store_follow_up;
+	score_and_route -. &nbsp;invite&nbsp; .-> store_invite;
+	score_and_route -. &nbsp;opt_out&nbsp; .-> store_opt_out;
+	score_and_route -. &nbsp;park&nbsp; .-> store_park;
+	score_and_route -. &nbsp;review&nbsp; .-> store_review;
+	screened_qualification -. &nbsp;True&nbsp; .-> retry_outcome;
+	screened_qualification -. &nbsp;False&nbsp; .-> validate;
+	store_follow_up -. &nbsp;False&nbsp; .-> finalize;
+	store_follow_up -. &nbsp;True&nbsp; .-> human_review;
+	store_invite -. &nbsp;False&nbsp; .-> finalize;
+	store_invite -. &nbsp;True&nbsp; .-> human_review;
+	store_opt_out -. &nbsp;False&nbsp; .-> finalize;
+	store_opt_out -. &nbsp;True&nbsp; .-> human_review;
+	store_park -. &nbsp;False&nbsp; .-> finalize;
+	store_park -. &nbsp;True&nbsp; .-> human_review;
+	store_protected -. &nbsp;False&nbsp; .-> finalize;
+	store_protected -. &nbsp;True&nbsp; .-> human_review;
+	store_review -. &nbsp;False&nbsp; .-> finalize;
+	store_review -. &nbsp;True&nbsp; .-> human_review;
+	validate -.-> clarify;
+	validate -.-> error_review;
+	validate -.-> score_and_route;
+	finalize --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

@@ -1,0 +1,18 @@
+{
+  "mid": "ig_form_003",
+  "sender": {
+    "username": "demo_founder",
+    "email": "founder@example.test"
+  },
+  "text": "I'm a founder. We need invoice automation in 14 days.",
+  "message_type": "lead_form",
+  "form": {
+    "company": "Example Paper",
+    "service": "Invoice automation",
+    "timeline_days": 14,
+    "budget_inr": 70000
+  },
+  "metadata": {
+    "form_id": "demo-startup"
+  }
+}

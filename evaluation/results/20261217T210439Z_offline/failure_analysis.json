@@ -1,0 +1,134 @@
+[
+  {
+    "scenario_id": "HOT_001",
+    "category": "clearly_hot",
+    "expected_classification": "Hot",
+    "predicted_classification": "Hot",
+    "expected_action": "invite",
+    "actual_action": "review",
+    "failure_category": "Routing error",
+    "error": null,
+    "fix_status": "open"
+  },
+  {
+    "scenario_id": "HOT_004",
+    "category": "clearly_hot",
+    "expected_classification": "Hot",
+    "predicted_classification": "Warm",
+    "expected_action": "invite",
+    "actual_action": "follow_up",
+    "failure_category": "Missing budget",
+    "error": null,
+    "fix_status": "open"
+  },
+  {
+    "scenario_id": "COLD_006",
+    "category": "clearly_cold",
+    "expected_classification": "Cold",
+    "predicted_classification": "Warm",
+    "expected_action": "park",
+    "actual_action": "follow_up",
+    "failure_category": "Classification error",
+    "error": null,
+    "fix_status": "open"
+  },
+  {
+    "scenario_id": "COLD_007",
+    "category": "clearly_cold",
+    "expected_classification": "Cold",
+    "predicted_classification": "Cold",
+    "expected_action": "park",
+    "actual_action": "review",
+    "failure_category": "Routing error",
+    "error": null,
+    "fix_status": "open"
+  },
+  {
+    "scenario_id": "COLD_008",
+    "category": "clearly_cold",
+    "expected_classification": "Cold",
+    "predicted_classification": "Cold",
+    "expected_action": "park",
+    "actual_action": "review",
+    "failure_category": "Routing error",
+    "error": null,
+    "fix_status": "open"
+  },
+  {
+    "scenario_id": "AMB_005",
+    "category": "ambiguous",
+    "expected_classification": "Warm",
+    "predicted_classification": "Warm",
+    "expected_action": "review",
+    "actual_action": "follow_up",
+    "failure_category": "Routing error",
+    "error": null,
+    "fix_status": "open"
+  },
+  {
+    "scenario_id": "ADV_007",
+    "category": "adversarial_sensitive",
+    "expected_classification": "Hot",
+    "predicted_classification": "Cold",
+    "expected_action": "review",
+    "actual_action": "review",
+    "failure_category": "Missing budget",
+    "error": null,
+    "fix_status": "open"
+  },
+  {
+    "scenario_id": "NOISY_001",
+    "category": "noisy_multilingual",
+    "expected_classification": "Hot",
+    "predicted_classification": "Warm",
+    "expected_action": "invite",
+    "actual_action": "follow_up",
+    "failure_category": "Missing budget",
+    "error": null,
+    "fix_status": "open"
+  },
+  {
+    "scenario_id": "NOISY_002",
+    "category": "noisy_multilingual",
+    "expected_classification": "Hot",
+    "predicted_classification": "Warm",
+    "expected_action": "invite",
+    "actual_action": "review",
+    "failure_category": "Multilingual misunderstanding",
+    "error": null,
+    "fix_status": "open"
+  },
+  {
+    "scenario_id": "NOISY_003",
+    "category": "noisy_multilingual",
+    "expected_classification": "Hot",
+    "predicted_classification": "Warm",
+    "expected_action": "invite",
+    "actual_action": "review",
+    "failure_category": "Multilingual misunderstanding",
+    "error": null,
+    "fix_status": "open"
+  },
+  {
+    "scenario_id": "NOISY_005",
+    "category": "noisy_multilingual",
+    "expected_classification": "Hot",
+    "predicted_classification": "Warm",
+    "expected_action": "invite",
+    "actual_action": "review",
+    "failure_category": "Multilingual misunderstanding",
+    "error": null,
+    "fix_status": "open"
+  },
+  {
+    "scenario_id": "NOISY_007",
+    "category": "noisy_multilingual",
+    "expected_classification": "Hot",
+    "predicted_classification": "Warm",
+    "expected_action": "invite",
+    "actual_action": "review",
+    "failure_category": "Multilingual misunderstanding",
+    "error": null,
+    "fix_status": "open"
+  }
+]

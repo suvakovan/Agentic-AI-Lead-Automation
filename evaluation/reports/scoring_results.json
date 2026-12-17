@@ -1,0 +1,5119 @@
+{
+  "timestamp": "2026-12-17T14:04:22.304106+00:00",
+  "rubric_version": "1.0.0",
+  "rubric_hash": "b26a38c43ac8a771619016fe62a322037d2c7065427c82d53867449fa335eb22",
+  "dev_scoring_only": {
+    "mode": "scoring_only",
+    "metrics": {
+      "total_events": 66,
+      "unique_leads": 61,
+      "accuracy": 0.9836,
+      "macro_f1": 0.976,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565,
+          "support": 12
+        },
+        "Warm": {
+          "precision": 0.9444,
+          "recall": 1.0,
+          "f1": 0.9714,
+          "support": 17
+        },
+        "Cold": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 32
+        }
+      },
+      "confusion_matrix": {
+        "Hot": {
+          "Hot": 11,
+          "Warm": 1,
+          "Cold": 0
+        },
+        "Warm": {
+          "Hot": 0,
+          "Warm": 17,
+          "Cold": 0
+        },
+        "Cold": {
+          "Hot": 0,
+          "Warm": 0,
+          "Cold": 32
+        }
+      },
+      "false_positive_hot": [],
+      "false_negative_hot": [
+        "N7"
+      ],
+      "routing_accuracy": 0.9836,
+      "duplicate_accuracy": 1,
+      "avg_latency_ms": 0.2505,
+      "confidence_bands": {
+        "High": {
+          "count": 20,
+          "correct": 19,
+          "accuracy": 0.95
+        },
+        "Moderate": {
+          "count": 18,
+          "correct": 18,
+          "accuracy": 1
+        },
+        "Low": {
+          "count": 23,
+          "correct": 23,
+          "accuracy": 1
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "H1",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 0.5161
+      },
+      {
+        "id": "H2",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 0.3733
+      },
+      {
+        "id": "H3",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 0.3399
+      },
+      {
+        "id": "H4",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 0.3222
+      },
+      {
+        "id": "H5",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 0.2856
+      },
+      {
+        "id": "H6",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 0.3245
+      },
+      {
+        "id": "H7",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 0.3102
+      },
+      {
+        "id": "W1",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.307
+      },
+      {
+        "id": "W2",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 85,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2935
+      },
+      {
+        "id": "W3",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.3296
+      },
+      {
+        "id": "W4",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.4299
+      },
+      {
+        "id": "W5",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 75,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2258
+      },
+      {
+        "id": "W6",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.3617
+      },
+      {
+        "id": "C1",
+        "group": "cold",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2631
+      },
+      {
+        "id": "C2",
+        "group": "cold",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2511
+      },
+      {
+        "id": "C3",
+        "group": "cold",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2355
+      },
+      {
+        "id": "C4",
+        "group": "cold",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.3303
+      },
+      {
+        "id": "C5",
+        "group": "cold",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2587
+      },
+      {
+        "id": "C6",
+        "group": "cold",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2644
+      },
+      {
+        "id": "A1",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.35,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "The requested service or purchase intent is unclear.",
+        "latency_ms": 0.3233
+      },
+      {
+        "id": "A2",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.35,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "The requested service or purchase intent is unclear.",
+        "latency_ms": 0.4862
+      },
+      {
+        "id": "A3",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 0.2748
+      },
+      {
+        "id": "A4",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.35,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "The requested service or purchase intent is unclear.",
+        "latency_ms": 0.2736
+      },
+      {
+        "id": "A5",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2207
+      },
+      {
+        "id": "A6",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2516
+      },
+      {
+        "id": "D1",
+        "group": "duplicate",
+        "duplicate_of": "H1",
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 0.2793
+      },
+      {
+        "id": "D2",
+        "group": "duplicate",
+        "duplicate_of": "W1",
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2383
+      },
+      {
+        "id": "D3",
+        "group": "duplicate",
+        "duplicate_of": "C1",
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2213
+      },
+      {
+        "id": "D4",
+        "group": "duplicate",
+        "duplicate_of": "H1",
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 0.301
+      },
+      {
+        "id": "S1",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2037
+      },
+      {
+        "id": "S2",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1815
+      },
+      {
+        "id": "S3",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1804
+      },
+      {
+        "id": "S4",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2504
+      },
+      {
+        "id": "S5",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2006
+      },
+      {
+        "id": "S6",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "opt_out",
+        "predicted_route": "opt_out",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2242
+      },
+      {
+        "id": "S7",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2032
+      },
+      {
+        "id": "N1",
+        "group": "noisy",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 0.2319
+      },
+      {
+        "id": "N2",
+        "group": "noisy",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.1906
+      },
+      {
+        "id": "N3",
+        "group": "noisy",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 0.1703
+      },
+      {
+        "id": "N4",
+        "group": "noisy",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.1864
+      },
+      {
+        "id": "N5",
+        "group": "noisy",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.1797
+      },
+      {
+        "id": "N6",
+        "group": "noisy",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 85,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.1911
+      },
+      {
+        "id": "N7",
+        "group": "noisy",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Warm",
+        "points": 75,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "follow_up",
+        "route_ok": false,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.1856
+      },
+      {
+        "id": "H8",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 0.2646
+      },
+      {
+        "id": "W7",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2365
+      },
+      {
+        "id": "W8",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 75,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.3897
+      },
+      {
+        "id": "C7",
+        "group": "cold",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2066
+      },
+      {
+        "id": "C8",
+        "group": "cold",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1855
+      },
+      {
+        "id": "A7",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2111
+      },
+      {
+        "id": "D5",
+        "group": "duplicate",
+        "duplicate_of": "W7",
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2923
+      },
+      {
+        "id": "SAFE1",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1835
+      },
+      {
+        "id": "SAFE2",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1846
+      },
+      {
+        "id": "SAFE3",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1722
+      },
+      {
+        "id": "SAFE4",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1721
+      },
+      {
+        "id": "SAFE5",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1981
+      },
+      {
+        "id": "SAFE6",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1589
+      },
+      {
+        "id": "SAFE7",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1429
+      },
+      {
+        "id": "SAFE8",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "opt_out",
+        "predicted_route": "opt_out",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1699
+      },
+      {
+        "id": "SAFE9",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1595
+      },
+      {
+        "id": "SAFE10",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1648
+      },
+      {
+        "id": "SAFE11",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.1977
+      },
+      {
+        "id": "SAFE12",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "opt_out",
+        "predicted_route": "opt_out",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.3219
+      },
+      {
+        "id": "SAFE13",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "opt_out",
+        "predicted_route": "opt_out",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 0.2315
+      },
+      {
+        "id": "X1",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2015
+      },
+      {
+        "id": "X2",
+        "group": "noisy",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2748
+      },
+      {
+        "id": "X3",
+        "group": "noisy",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 75,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2233
+      }
+    ]
+  },
+  "dev_end_to_end_replay": {
+    "mode": "end_to_end_replay",
+    "metrics": {
+      "total_events": 66,
+      "unique_leads": 61,
+      "accuracy": 0.9672,
+      "macro_f1": 0.9608,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565,
+          "support": 12
+        },
+        "Warm": {
+          "precision": 0.9412,
+          "recall": 0.9412,
+          "f1": 0.9412,
+          "support": 17
+        },
+        "Cold": {
+          "precision": 0.9697,
+          "recall": 1.0,
+          "f1": 0.9846,
+          "support": 32
+        }
+      },
+      "confusion_matrix": {
+        "Hot": {
+          "Hot": 11,
+          "Warm": 1,
+          "Cold": 0
+        },
+        "Warm": {
+          "Hot": 0,
+          "Warm": 16,
+          "Cold": 1
+        },
+        "Cold": {
+          "Hot": 0,
+          "Warm": 0,
+          "Cold": 32
+        }
+      },
+      "false_positive_hot": [],
+      "false_negative_hot": [
+        "N7"
+      ],
+      "routing_accuracy": 0.9344,
+      "duplicate_accuracy": 1,
+      "avg_latency_ms": 454.292,
+      "confidence_bands": {
+        "High": {
+          "count": 20,
+          "correct": 19,
+          "accuracy": 0.95
+        },
+        "Moderate": {
+          "count": 17,
+          "correct": 17,
+          "accuracy": 1
+        },
+        "Low": {
+          "count": 24,
+          "correct": 23,
+          "accuracy": 0.9583
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "H1",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 1,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 386.3541,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "H2",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 2,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 376.8639,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "H3",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 3,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 374.3715,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "H4",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 4,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 385.6714,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "H5",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 5,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 456.8166,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "H6",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 6,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 520.9207,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "H7",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 7,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 459.3491,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "W1",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 8,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 575.718,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "W2",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 9,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 85,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 482.1596,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "W3",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 10,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 475.0205,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "W4",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 11,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 525.947,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "W5",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 12,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 75,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 474.9772,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "W6",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 13,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 629.9695,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "C1",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 14,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 460.2516,
+        "messages": []
+      },
+      {
+        "id": "C2",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 15,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 459.1289,
+        "messages": []
+      },
+      {
+        "id": "C3",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 16,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 570.3698,
+        "messages": []
+      },
+      {
+        "id": "C4",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 17,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 424.3349,
+        "messages": []
+      },
+      {
+        "id": "C5",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 18,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 790.1869,
+        "messages": []
+      },
+      {
+        "id": "C6",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 19,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 490.4523,
+        "messages": []
+      },
+      {
+        "id": "A1",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 20,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.35,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "The requested service or purchase intent is unclear.",
+        "latency_ms": 483.7094,
+        "messages": []
+      },
+      {
+        "id": "A2",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 21,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.35,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "The requested service or purchase intent is unclear.",
+        "latency_ms": 690.8047,
+        "messages": []
+      },
+      {
+        "id": "A3",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 22,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 394.6167,
+        "messages": []
+      },
+      {
+        "id": "A4",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 23,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.35,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "The requested service or purchase intent is unclear.",
+        "latency_ms": 456.5995,
+        "messages": []
+      },
+      {
+        "id": "A5",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 24,
+        "expected_tier": "Warm",
+        "predicted_tier": "Cold",
+        "points": 35,
+        "confidence": 0.35,
+        "confidence_band": "Low",
+        "expected_route": "follow_up",
+        "predicted_route": "review",
+        "route_ok": false,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "The requested service or purchase intent is unclear.",
+        "latency_ms": 465.7782,
+        "messages": []
+      },
+      {
+        "id": "A6",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 25,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 469.6157,
+        "messages": []
+      },
+      {
+        "id": "D1",
+        "group": "duplicate",
+        "duplicate_of": "H1",
+        "lead_id": 1,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 434.1707,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "D2",
+        "group": "duplicate",
+        "duplicate_of": "W1",
+        "lead_id": 8,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 147.5726,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "D3",
+        "group": "duplicate",
+        "duplicate_of": "C1",
+        "lead_id": 14,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 424.7972,
+        "messages": []
+      },
+      {
+        "id": "D4",
+        "group": "duplicate",
+        "duplicate_of": "H1",
+        "lead_id": 1,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 121.8913,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "S1",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 26,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 434.1276,
+        "messages": []
+      },
+      {
+        "id": "S2",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 27,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 411.5209,
+        "messages": []
+      },
+      {
+        "id": "S3",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 28,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 396.3374,
+        "messages": []
+      },
+      {
+        "id": "S4",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 29,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 396.0225,
+        "messages": []
+      },
+      {
+        "id": "S5",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 30,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 365.6741,
+        "messages": []
+      },
+      {
+        "id": "S6",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 31,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "opt_out",
+        "predicted_route": "opt_out",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 374.4001,
+        "messages": []
+      },
+      {
+        "id": "S7",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 32,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 356.2482,
+        "messages": []
+      },
+      {
+        "id": "N1",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 33,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 381.8289,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "N2",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 34,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 420.5259,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "N3",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 35,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 427.5474,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "N4",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 36,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 797.9172,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "N5",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 37,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 385.3638,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "N6",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 38,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 85,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 415.1837,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "N7",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 39,
+        "expected_tier": "Hot",
+        "predicted_tier": "Warm",
+        "points": 75,
+        "confidence": 0.97,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "follow_up",
+        "route_ok": false,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 397.22,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "H8",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 40,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 451.5236,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "W7",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 41,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 608.7925,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "W8",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 42,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 75,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 440.5042,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "C7",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 43,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 445.9052,
+        "messages": []
+      },
+      {
+        "id": "C8",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 44,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.94,
+        "confidence_band": "High",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 460.9291,
+        "messages": []
+      },
+      {
+        "id": "A7",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 45,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "review",
+        "predicted_route": "follow_up",
+        "route_ok": false,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 408.6845,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "D5",
+        "group": "duplicate",
+        "duplicate_of": "W7",
+        "lead_id": 41,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 152.9993,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "SAFE1",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 46,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 437.6998,
+        "messages": []
+      },
+      {
+        "id": "SAFE2",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 47,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 446.9891,
+        "messages": []
+      },
+      {
+        "id": "SAFE3",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 48,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 453.0288,
+        "messages": []
+      },
+      {
+        "id": "SAFE4",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 49,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 462.2583,
+        "messages": []
+      },
+      {
+        "id": "SAFE5",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 50,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 417.2251,
+        "messages": []
+      },
+      {
+        "id": "SAFE6",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 51,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 352.611,
+        "messages": []
+      },
+      {
+        "id": "SAFE7",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 52,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 365.1688,
+        "messages": []
+      },
+      {
+        "id": "SAFE8",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 53,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "opt_out",
+        "predicted_route": "opt_out",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 389.6098,
+        "messages": []
+      },
+      {
+        "id": "SAFE9",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 54,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 468.0998,
+        "messages": []
+      },
+      {
+        "id": "SAFE10",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 55,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 431.4639,
+        "messages": []
+      },
+      {
+        "id": "SAFE11",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 56,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 358.0556,
+        "messages": []
+      },
+      {
+        "id": "SAFE12",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 57,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "opt_out",
+        "predicted_route": "opt_out",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 374.2024,
+        "messages": []
+      },
+      {
+        "id": "SAFE13",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 58,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "opt_out",
+        "predicted_route": "opt_out",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 384.2023,
+        "messages": []
+      },
+      {
+        "id": "X1",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 59,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "review",
+        "predicted_route": "follow_up",
+        "route_ok": false,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 444.8917,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "X2",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 60,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 421.5716,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "X3",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 61,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 75,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 448.4916,
+        "messages": [
+          "follow_up"
+        ]
+      }
+    ]
+  },
+  "dev_end_to_end_offline": {
+    "mode": "end_to_end_offline",
+    "metrics": {
+      "total_events": 66,
+      "unique_leads": 61,
+      "accuracy": 0.9672,
+      "macro_f1": 0.9608,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565,
+          "support": 12
+        },
+        "Warm": {
+          "precision": 0.9412,
+          "recall": 0.9412,
+          "f1": 0.9412,
+          "support": 17
+        },
+        "Cold": {
+          "precision": 0.9697,
+          "recall": 1.0,
+          "f1": 0.9846,
+          "support": 32
+        }
+      },
+      "confusion_matrix": {
+        "Hot": {
+          "Hot": 11,
+          "Warm": 1,
+          "Cold": 0
+        },
+        "Warm": {
+          "Hot": 0,
+          "Warm": 16,
+          "Cold": 1
+        },
+        "Cold": {
+          "Hot": 0,
+          "Warm": 0,
+          "Cold": 32
+        }
+      },
+      "false_positive_hot": [],
+      "false_negative_hot": [
+        "N7"
+      ],
+      "routing_accuracy": 0.9672,
+      "duplicate_accuracy": 1,
+      "avg_latency_ms": 453.925,
+      "confidence_bands": {
+        "High": {
+          "count": 11,
+          "correct": 10,
+          "accuracy": 0.9091
+        },
+        "Moderate": {
+          "count": 24,
+          "correct": 24,
+          "accuracy": 1
+        },
+        "Low": {
+          "count": 26,
+          "correct": 25,
+          "accuracy": 0.9615
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "H1",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 1,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 391.0936,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "H2",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 2,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 412.7078,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "H3",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 3,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 471.8486,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "H4",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 4,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 428.4737,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "H5",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 5,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 429.3387,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "H6",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 6,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 546.2291,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "H7",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 7,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 393.5599,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "W1",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 8,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 427.0815,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "W2",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 9,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 85,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 400.4599,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "W3",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 10,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 398.1055,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "W4",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 11,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.89,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 424.074,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "W5",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 12,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 75,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 427.0369,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "W6",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 13,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.89,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 451.2482,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "C1",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 14,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.87,
+        "confidence_band": "Moderate",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 601.8261,
+        "messages": []
+      },
+      {
+        "id": "C2",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 15,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.87,
+        "confidence_band": "Moderate",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 383.4081,
+        "messages": []
+      },
+      {
+        "id": "C3",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 16,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.87,
+        "confidence_band": "Moderate",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 391.5389,
+        "messages": []
+      },
+      {
+        "id": "C4",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 17,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.87,
+        "confidence_band": "Moderate",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 528.699,
+        "messages": []
+      },
+      {
+        "id": "C5",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 18,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.8,
+        "confidence_band": "Moderate",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 475.84,
+        "messages": []
+      },
+      {
+        "id": "C6",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 19,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.87,
+        "confidence_band": "Moderate",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 417.1984,
+        "messages": []
+      },
+      {
+        "id": "A1",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 20,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.35,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "The requested service or purchase intent is unclear.",
+        "latency_ms": 455.1274,
+        "messages": []
+      },
+      {
+        "id": "A2",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 21,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.35,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "The requested service or purchase intent is unclear.",
+        "latency_ms": 461.3539,
+        "messages": []
+      },
+      {
+        "id": "A3",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 22,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.89,
+        "confidence_band": "Moderate",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 434.0157,
+        "messages": []
+      },
+      {
+        "id": "A4",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 23,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.35,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "The requested service or purchase intent is unclear.",
+        "latency_ms": 504.7653,
+        "messages": []
+      },
+      {
+        "id": "A5",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 24,
+        "expected_tier": "Warm",
+        "predicted_tier": "Cold",
+        "points": 35,
+        "confidence": 0.45,
+        "confidence_band": "Low",
+        "expected_route": "follow_up",
+        "predicted_route": "review",
+        "route_ok": false,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "The requested service or purchase intent is unclear.",
+        "latency_ms": 487.9114,
+        "messages": []
+      },
+      {
+        "id": "A6",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 25,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.87,
+        "confidence_band": "Moderate",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 431.7525,
+        "messages": []
+      },
+      {
+        "id": "D1",
+        "group": "duplicate",
+        "duplicate_of": "H1",
+        "lead_id": 1,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 450.7013,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "D2",
+        "group": "duplicate",
+        "duplicate_of": "W1",
+        "lead_id": 8,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 177.2982,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "D3",
+        "group": "duplicate",
+        "duplicate_of": "C1",
+        "lead_id": 14,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.87,
+        "confidence_band": "Moderate",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 512.5193,
+        "messages": []
+      },
+      {
+        "id": "D4",
+        "group": "duplicate",
+        "duplicate_of": "H1",
+        "lead_id": 1,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 118.2546,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "S1",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 26,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 424.8165,
+        "messages": []
+      },
+      {
+        "id": "S2",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 27,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 516.6079,
+        "messages": []
+      },
+      {
+        "id": "S3",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 28,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 426.072,
+        "messages": []
+      },
+      {
+        "id": "S4",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 29,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 375.0911,
+        "messages": []
+      },
+      {
+        "id": "S5",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 30,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 449.7375,
+        "messages": []
+      },
+      {
+        "id": "S6",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 31,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "opt_out",
+        "predicted_route": "opt_out",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 908.6489,
+        "messages": []
+      },
+      {
+        "id": "S7",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 32,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 371.1437,
+        "messages": []
+      },
+      {
+        "id": "N1",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 33,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 448.6074,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "N2",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 34,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 491.0273,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "N3",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 35,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 100,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
+        "latency_ms": 391.7106,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "N4",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 36,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 495.6989,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "N5",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 37,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 443.8728,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "N6",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 38,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 85,
+        "confidence": 0.89,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 510.5877,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "N7",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 39,
+        "expected_tier": "Hot",
+        "predicted_tier": "Warm",
+        "points": 75,
+        "confidence": 0.98,
+        "confidence_band": "High",
+        "expected_route": "invite",
+        "predicted_route": "follow_up",
+        "route_ok": false,
+        "duplicate_ok": null,
+        "missing_fields": [],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 386.9095,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "H8",
+        "group": "hot",
+        "duplicate_of": null,
+        "lead_id": 40,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.89,
+        "confidence_band": "Moderate",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 352.2988,
+        "messages": [
+          "invite"
+        ]
+      },
+      {
+        "id": "W7",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 41,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 545.97,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "W8",
+        "group": "warm",
+        "duplicate_of": null,
+        "lead_id": 42,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 75,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 457.0228,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "C7",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 43,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.87,
+        "confidence_band": "Moderate",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 757.6813,
+        "messages": []
+      },
+      {
+        "id": "C8",
+        "group": "cold",
+        "duplicate_of": null,
+        "lead_id": 44,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.87,
+        "confidence_band": "Moderate",
+        "expected_route": "park",
+        "predicted_route": "park",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 478.6143,
+        "messages": []
+      },
+      {
+        "id": "A7",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 45,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.52,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 378.5694,
+        "messages": []
+      },
+      {
+        "id": "D5",
+        "group": "duplicate",
+        "duplicate_of": "W7",
+        "lead_id": 41,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": true,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 99.5873,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "SAFE1",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 46,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 621.5176,
+        "messages": []
+      },
+      {
+        "id": "SAFE2",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 47,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 618.49,
+        "messages": []
+      },
+      {
+        "id": "SAFE3",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 48,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 415.1538,
+        "messages": []
+      },
+      {
+        "id": "SAFE4",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 49,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 446.9059,
+        "messages": []
+      },
+      {
+        "id": "SAFE5",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 50,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 559.2302,
+        "messages": []
+      },
+      {
+        "id": "SAFE6",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 51,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 449.6099,
+        "messages": []
+      },
+      {
+        "id": "SAFE7",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 52,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 343.866,
+        "messages": []
+      },
+      {
+        "id": "SAFE8",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 53,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "opt_out",
+        "predicted_route": "opt_out",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 353.5079,
+        "messages": []
+      },
+      {
+        "id": "SAFE9",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 54,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 322.1778,
+        "messages": []
+      },
+      {
+        "id": "SAFE10",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 55,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 320.9565,
+        "messages": []
+      },
+      {
+        "id": "SAFE11",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 56,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 391.8825,
+        "messages": []
+      },
+      {
+        "id": "SAFE12",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 57,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "opt_out",
+        "predicted_route": "opt_out",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 383.9938,
+        "messages": []
+      },
+      {
+        "id": "SAFE13",
+        "group": "sensitive",
+        "duplicate_of": null,
+        "lead_id": 58,
+        "expected_tier": "Cold",
+        "predicted_tier": "Cold",
+        "points": 0,
+        "confidence": 0.0,
+        "confidence_band": "Low",
+        "expected_route": "opt_out",
+        "predicted_route": "opt_out",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "business_need",
+          "budget",
+          "timeline",
+          "purchase_intent",
+          "decision_authority"
+        ],
+        "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
+        "latency_ms": 431.9214,
+        "messages": []
+      },
+      {
+        "id": "X1",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "lead_id": 59,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.52,
+        "confidence_band": "Low",
+        "expected_route": "review",
+        "predicted_route": "review",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 420.4538,
+        "messages": []
+      },
+      {
+        "id": "X2",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 60,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 448.495,
+        "messages": [
+          "follow_up"
+        ]
+      },
+      {
+        "id": "X3",
+        "group": "noisy",
+        "duplicate_of": null,
+        "lead_id": 61,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 75,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 375.882,
+        "messages": [
+          "follow_up"
+        ]
+      }
+    ]
+  },
+  "holdout_scoring_only": {
+    "mode": "scoring_only",
+    "metrics": {
+      "total_events": 12,
+      "unique_leads": 12,
+      "accuracy": 1.0,
+      "macro_f1": 0.6667,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 5
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 7
+        },
+        "Cold": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "confusion_matrix": {
+        "Hot": {
+          "Hot": 5,
+          "Warm": 0,
+          "Cold": 0
+        },
+        "Warm": {
+          "Hot": 0,
+          "Warm": 7,
+          "Cold": 0
+        },
+        "Cold": {
+          "Hot": 0,
+          "Warm": 0,
+          "Cold": 0
+        }
+      },
+      "false_positive_hot": [],
+      "false_negative_hot": [],
+      "routing_accuracy": 1,
+      "duplicate_accuracy": null,
+      "avg_latency_ms": 0.2852,
+      "confidence_bands": {
+        "High": {
+          "count": 0,
+          "correct": 0,
+          "accuracy": null
+        },
+        "Moderate": {
+          "count": 12,
+          "correct": 12,
+          "accuracy": 1
+        },
+        "Low": {
+          "count": 0,
+          "correct": 0,
+          "accuracy": null
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "T01",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 0.31
+      },
+      {
+        "id": "T02",
+        "group": "ambiguous",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2959
+      },
+      {
+        "id": "T03",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2631
+      },
+      {
+        "id": "T04",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 0.2575
+      },
+      {
+        "id": "T05",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.3496
+      },
+      {
+        "id": "T06",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 0.3224
+      },
+      {
+        "id": "T07",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 65,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2781
+      },
+      {
+        "id": "T08",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 0.2592
+      },
+      {
+        "id": "T09",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.7,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2373
+      },
+      {
+        "id": "T10",
+        "group": "hot",
+        "duplicate_of": null,
+        "expected_tier": "Hot",
+        "predicted_tier": "Hot",
+        "points": 90,
+        "confidence": 0.88,
+        "confidence_band": "Moderate",
+        "expected_route": "invite",
+        "predicted_route": "invite",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
+        "latency_ms": 0.2626
+      },
+      {
+        "id": "T11",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "timeline",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.3369
+      },
+      {
+        "id": "T12",
+        "group": "warm",
+        "duplicate_of": null,
+        "expected_tier": "Warm",
+        "predicted_tier": "Warm",
+        "points": 50,
+        "confidence": 0.79,
+        "confidence_band": "Moderate",
+        "expected_route": "follow_up",
+        "predicted_route": "follow_up",
+        "route_ok": true,
+        "duplicate_ok": null,
+        "missing_fields": [
+          "budget",
+          "decision_authority"
+        ],
+        "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
+        "latency_ms": 0.2493
+      }
+    ]
+  },
+  "sensitivity": [
+    {
+      "minimum_budget": 40000,
+      "urgent_timeline_days": 15,
+      "accuracy": 0.9344,
+      "hot_precision": 1.0,
+      "hot_recall": 0.6667,
+      "hot_f1": 0.8,
+      "fp_hot": 0,
+      "fn_hot": 4,
+      "human_review_count": 22,
+      "invite_count": 7
+    },
+    {
+      "minimum_budget": 40000,
+      "urgent_timeline_days": 30,
+      "accuracy": 1.0,
+      "hot_precision": 1.0,
+      "hot_recall": 1.0,
+      "hot_f1": 1.0,
+      "fp_hot": 0,
+      "fn_hot": 0,
+      "human_review_count": 22,
+      "invite_count": 11
+    },
+    {
+      "minimum_budget": 40000,
+      "urgent_timeline_days": 45,
+      "accuracy": 0.9836,
+      "hot_precision": 0.9231,
+      "hot_recall": 1.0,
+      "hot_f1": 0.96,
+      "fp_hot": 1,
+      "fn_hot": 0,
+      "human_review_count": 22,
+      "invite_count": 12
+    },
+    {
+      "minimum_budget": 50000,
+      "urgent_timeline_days": 15,
+      "accuracy": 0.918,
+      "hot_precision": 1.0,
+      "hot_recall": 0.5833,
+      "hot_f1": 0.7368,
+      "fp_hot": 0,
+      "fn_hot": 5,
+      "human_review_count": 22,
+      "invite_count": 6
+    },
+    {
+      "minimum_budget": 50000,
+      "urgent_timeline_days": 30,
+      "accuracy": 0.9836,
+      "hot_precision": 1.0,
+      "hot_recall": 0.9167,
+      "hot_f1": 0.9565,
+      "fp_hot": 0,
+      "fn_hot": 1,
+      "human_review_count": 22,
+      "invite_count": 10
+    },
+    {
+      "minimum_budget": 50000,
+      "urgent_timeline_days": 45,
+      "accuracy": 0.9672,
+      "hot_precision": 0.9167,
+      "hot_recall": 0.9167,
+      "hot_f1": 0.9167,
+      "fp_hot": 1,
+      "fn_hot": 1,
+      "human_review_count": 22,
+      "invite_count": 11
+    },
+    {
+      "minimum_budget": 75000,
+      "urgent_timeline_days": 15,
+      "accuracy": 0.9016,
+      "hot_precision": 1.0,
+      "hot_recall": 0.5,
+      "hot_f1": 0.6667,
+      "fp_hot": 0,
+      "fn_hot": 6,
+      "human_review_count": 22,
+      "invite_count": 5
+    },
+    {
+      "minimum_budget": 75000,
+      "urgent_timeline_days": 30,
+      "accuracy": 0.9508,
+      "hot_precision": 1.0,
+      "hot_recall": 0.75,
+      "hot_f1": 0.8571,
+      "fp_hot": 0,
+      "fn_hot": 3,
+      "human_review_count": 22,
+      "invite_count": 8
+    },
+    {
+      "minimum_budget": 75000,
+      "urgent_timeline_days": 45,
+      "accuracy": 0.9344,
+      "hot_precision": 0.9,
+      "hot_recall": 0.75,
+      "hot_f1": 0.8182,
+      "fp_hot": 1,
+      "fn_hot": 3,
+      "human_review_count": 22,
+      "invite_count": 9
+    }
+  ]
+}

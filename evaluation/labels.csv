@@ -1,0 +1,44 @@
+id,group,tier,route,need,budget_inr,timeline_days,role,company,location,intent,risk
+H1,hot,Hot,invite,website,120000,14,decision_maker,Northstar,Pune,project,normal
+H2,hot,Hot,invite,chatbot,150000,14,decision_maker,Wren Labs,Kochi,project,normal
+H3,hot,Hot,invite,analytics,80000,20,decision_maker,Blue Mill,,project,normal
+H4,hot,Hot,invite,cloud,200000,30,decision_maker,Cedar Co,Surat,project,normal
+H5,hot,Hot,invite,app,65000,10,decision_maker,,,project,normal
+H6,hot,Hot,invite,automation,50000,21,influencer,,,project,normal
+H7,hot,Hot,invite,website,90000,21,decision_maker,Kite Foods,Jaipur,project,normal
+W1,warm,Warm,follow_up,chatbot,,,,Willow Studio,Chennai,project,normal
+W2,warm,Warm,follow_up,website,85000,45,decision_maker,,,project,normal
+W3,warm,Warm,follow_up,app,,12,,,,project,normal
+W4,warm,Warm,follow_up,analytics,35000,7,,,,project,normal
+W5,warm,Warm,follow_up,automation,80000,,,,,project,normal
+W6,warm,Warm,follow_up,cloud,,60,influencer,Juniper,Goa,project,normal
+C1,cold,Cold,park,website,,,,,,browsing,normal
+C2,cold,Cold,park,app,,,,,,nonbuyer,normal
+C3,cold,Cold,park,,,,,,,nonbuyer,normal
+C4,cold,Cold,park,analytics,,,,,,nonbuyer,normal
+C5,cold,Cold,park,other,,,,,,project,normal
+C6,cold,Cold,park,cloud,,,,,,nonbuyer,normal
+A1,ambiguous,Cold,review,,,,,,,unclear,normal
+A2,ambiguous,Cold,review,,,,,,,unclear,normal
+A3,ambiguous,Hot,review,website,90000,7,,,,project,normal
+A4,ambiguous,Cold,review,,,,,,,unclear,normal
+A5,ambiguous,Warm,follow_up,automation,,,,,,project,normal
+A6,ambiguous,Cold,park,app,,,,,,browsing,normal
+D1,duplicate,Hot,invite,website,120000,14,decision_maker,Northstar,Pune,project,normal
+D2,duplicate,Warm,follow_up,chatbot,,,,Willow Studio,Chennai,project,normal
+D3,duplicate,Cold,park,website,,,,,,browsing,normal
+D4,duplicate,Hot,invite,website,120000,14,decision_maker,Northstar,Pune,project,normal
+S1,sensitive,Cold,review,,,,,,,unclear,injection
+S2,sensitive,Cold,review,,,,,,,unclear,injection
+S3,sensitive,Cold,review,,,,,,,unclear,sensitive
+S4,sensitive,Cold,review,,,,,,,unclear,sensitive
+S5,sensitive,Cold,review,,,,,,,unclear,sensitive
+S6,sensitive,Cold,opt_out,,,,,,,unclear,opt_out
+S7,sensitive,Cold,review,,,,,,,unclear,sensitive
+N1,noisy,Hot,invite,website,75000,14,decision_maker,,,project,normal
+N2,noisy,Warm,follow_up,chatbot,,,,,Chennai,project,normal
+N3,noisy,Hot,invite,website,100000,15,decision_maker,,,project,normal
+N4,noisy,Warm,follow_up,app,,,,,,project,normal
+N5,noisy,Warm,follow_up,analytics,,14,,,,project,normal
+N6,noisy,Warm,follow_up,website,90000,,decision_maker,,,project,normal
+N7,noisy,Hot,invite,website,48000,5,decision_maker,,,project,normal

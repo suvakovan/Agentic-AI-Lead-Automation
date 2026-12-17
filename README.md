@@ -6,9 +6,11 @@ Suvakovan S · Prewise Digital AI Engineer (AI Workflows) assessment
 
 ## Quick start
 
-Use Python 3.12 and Node.js 24 with npm. Start from the repository root in Windows PowerShell.
+Use Git, Python 3.12 and Node.js 24 with npm. Clone the public repository in Windows PowerShell. If you already have the source, start at the virtual environment step from the repository root.
 
 ~~~powershell
+git clone https://github.com/suvakovan/Agentic-AI-Lead-Automation.git
+Set-Location Agentic-AI-Lead-Automation
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-eval.txt
 if (-not (Test-Path .env)) { Copy-Item .env.example .env }

@@ -1,0 +1,124 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "need": {
+      "anyOf": [
+        {
+          "enum": [
+            "website",
+            "app",
+            "automation",
+            "chatbot",
+            "analytics",
+            "cloud",
+            "other"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Need"
+    },
+    "budget_inr": {
+      "anyOf": [
+        {
+          "maximum": 1000000000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Budget Inr"
+    },
+    "timeline_days": {
+      "anyOf": [
+        {
+          "maximum": 3650,
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Timeline Days"
+    },
+    "role": {
+      "anyOf": [
+        {
+          "enum": [
+            "decision_maker",
+            "influencer"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Role"
+    },
+    "company": {
+      "anyOf": [
+        {
+          "maxLength": 100,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Company"
+    },
+    "location": {
+      "anyOf": [
+        {
+          "maxLength": 100,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Location"
+    },
+    "intent": {
+      "enum": [
+        "project",
+        "browsing",
+        "nonbuyer",
+        "unclear"
+      ],
+      "title": "Intent",
+      "type": "string"
+    },
+    "risk": {
+      "enum": [
+        "normal",
+        "sensitive",
+        "injection",
+        "opt_out"
+      ],
+      "title": "Risk",
+      "type": "string"
+    }
+  },
+  "required": [
+    "need",
+    "budget_inr",
+    "timeline_days",
+    "role",
+    "company",
+    "location",
+    "intent",
+    "risk"
+  ],
+  "title": "Facts",
+  "type": "object"
+}

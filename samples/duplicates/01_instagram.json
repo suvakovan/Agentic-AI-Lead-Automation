@@ -1,0 +1,9 @@
+{
+  "mid": "same_external_id",
+  "sender": {
+    "username": "capture_demo",
+    "name": "Demo Studio",
+    "email": "studio@example.test"
+  },
+  "text": "We need a website in 10 days. Budget INR 90000."
+}

@@ -1,0 +1,43 @@
+{
+  "total_checks": 7,
+  "passed": 7,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "checks": [
+    {
+      "test": "llm_timeout_retry",
+      "passed": true,
+      "detail": "Bounded at max_attempts"
+    },
+    {
+      "test": "rate_limit_429_retry",
+      "passed": true,
+      "detail": "429 retried with backoff"
+    },
+    {
+      "test": "auth_fail_no_retry",
+      "passed": true,
+      "detail": "Permanent auth failure not retried"
+    },
+    {
+      "test": "circuit_breaker_lifecycle",
+      "passed": true,
+      "detail": "CLOSED->OPEN->HALF_OPEN->CLOSED"
+    },
+    {
+      "test": "crm_write_failure_fallback",
+      "passed": true,
+      "detail": "Offline raised and .queue written"
+    },
+    {
+      "test": "delivery_failure_error_queue",
+      "passed": true,
+      "detail": "Queued in errors table and routed to Review"
+    },
+    {
+      "test": "restart_replay_idempotency",
+      "passed": true,
+      "detail": "Zero duplicate errors/sends after restart"
+    }
+  ]
+}

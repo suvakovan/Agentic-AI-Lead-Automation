@@ -1,0 +1,24 @@
+{
+  "case": "customer_credential_disclosure",
+  "mode": "MOCKED INFERENCE",
+  "sanitized_input": "Synthetic website enquiry containing a credential assignment in message and company.",
+  "expected": {
+    "provider_calls": 0,
+    "marker_in_provider_payload": false,
+    "marker_in_receipt": false,
+    "marker_in_replayed_receipt": false,
+    "risk": "sensitive",
+    "route": "review",
+    "messages": 0
+  },
+  "observed": {
+    "provider_calls": 1,
+    "marker_in_provider_payload": true,
+    "marker_in_receipt": true,
+    "marker_in_replayed_receipt": true,
+    "risk": "normal",
+    "route": "follow_up",
+    "messages": 1
+  },
+  "status": "FAIL"
+}

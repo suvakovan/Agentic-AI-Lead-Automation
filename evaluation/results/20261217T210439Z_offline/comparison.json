@@ -1,0 +1,30 @@
+{
+  "v1": {
+    "accuracy": 0.84,
+    "hot_precision": 1.0,
+    "hot_recall": 0.6316,
+    "hot_f1": 0.7742,
+    "macro_f1": 0.8385,
+    "field_extraction_accuracy": 0.95,
+    "routing_accuracy": 0.78,
+    "duplicate_accuracy": 1.0,
+    "avg_latency_ms": 668.62,
+    "p95_latency_ms": 1069.358,
+    "avg_tokens_per_lead": 0.0,
+    "estimated_cost_per_lead": null
+  },
+  "v2": {
+    "accuracy": 0.84,
+    "hot_precision": 1.0,
+    "hot_recall": 0.6316,
+    "hot_f1": 0.7742,
+    "macro_f1": 0.8385,
+    "field_extraction_accuracy": 0.95,
+    "routing_accuracy": 0.78,
+    "duplicate_accuracy": 1.0,
+    "avg_latency_ms": 571.921,
+    "p95_latency_ms": 1026.194,
+    "avg_tokens_per_lead": 0.0,
+    "estimated_cost_per_lead": null
+  }
+}
