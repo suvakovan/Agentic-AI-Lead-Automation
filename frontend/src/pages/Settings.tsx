@@ -28,6 +28,17 @@ export function Settings() {
     <div className="space-y-6">
       <PageHeader title="Settings" subtitle="Staff session authentication and read-only backend runtime configuration." />
 
+      {runtime?.app_env === "demo" ? (
+        <div className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+          <div>
+            <h2 className="font-semibold">Demo staff session</h2>
+            <p className="mt-1 text-sm text-slate-500">Use synthetic contacts. Messages and calendar bookings are simulated.</p>
+          </div>
+          <form method="post" action="/session/logout">
+            <button className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white" type="submit">Sign out</button>
+          </form>
+        </div>
+      ) : (
       <form onSubmit={saveAuth} className="rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
         <div className="mb-3 flex items-center justify-between">
           <div className="flex items-center gap-2 text-sm font-semibold">
@@ -58,6 +69,7 @@ export function Settings() {
           </button>
         </div>
       </form>
+      )}
 
       {runtime && (
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2">

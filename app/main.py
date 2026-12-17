@@ -132,7 +132,9 @@ def create(
                 pass
         status = 500
         try:
-            if not local_request(request):
+            # Only the authenticated ASGI host can set this in-process scope key.
+            # It is never read from HTTP headers, query parameters or client data.
+            if request.scope.get("relay.staff_session") is not True and not local_request(request):
                 status = 403
                 response = failure(request, "Local access only.", status)
             elif (request.headers.get("content-length")

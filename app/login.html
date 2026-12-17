@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sign in · Relay AI</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;background:#f4f5fa;font:1rem/1.55 system-ui,sans-serif;color:#151b32;padding:1.2rem}
+main{width:min(100%,27rem);padding:clamp(1.5rem,5vw,2.5rem);background:white;border:1px solid #dfe2ee;border-radius:1.4rem;box-shadow:0 15px 45px #191b430c}
+header{display:flex;align-items:center;gap:.65rem;font-size:1.16rem;letter-spacing:-.04em;font-weight:700}
+svg{width:2.1rem;height:2.1rem}h1{font-size:1.8rem;letter-spacing:-.045em;margin:2rem 0 .3rem;line-height:1.24}
+p{margin:0 0 1.7rem;color:#505a74}label{font-weight:600;font-size:.94rem}input,button{display:block;width:100%;border:1px solid #b7bfd6;border-radius:.65rem;padding:.75rem .9rem;font:inherit;margin-top:.45rem}
+button{border:0;background:#4f46df;color:white;font-weight:600;cursor:pointer;margin-top:1.2rem}button:hover{background:#4338ca}
+:focus-visible{outline:3px solid #a6abff;outline-offset:3px}footer{color:#5a6378;font-size:.89rem;border-top:1px solid #e4e7ef;padding-top:1.1rem;margin-top:1.6rem}
+[role=alert]:not(:empty){margin-top:.6rem;color:#ae2417;font-size:.92rem}
+</style>
+</head>
+<body><main>
+<header><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#4f46df"/><path d="M10 13h13a7 7 0 0 1 0 14h-2m-5 0h-6m12-7H10" stroke="white" stroke-width="3.5" stroke-linecap="round" fill="none"/></svg>Relay AI</header>
+<h1>Sign in to your dashboard</h1><p>Review leads, test the workflow and manage handovers.</p>
+<form method="post" action="/session/login"><label for="password">Demo password</label><input id="password" name="password" type="password" autocomplete="current-password" required maxlength="128"><div role="alert"><!--error--></div><button type="submit">Sign in</button></form>
+<footer>Assessment demo. Use synthetic leads only. Messages and bookings are simulated.</footer>
+</main></body></html>
