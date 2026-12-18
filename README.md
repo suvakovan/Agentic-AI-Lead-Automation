@@ -55,7 +55,7 @@ One canonical intake contract feeds a checkpointed workflow. Confirmed facts and
 
 ![Relay AI synthetic pipeline overview](docs/screenshots/01-overview.png)
 
-![Offline evaluation dashboard](docs/screenshots/10-evaluation-dashboard.png)
+![Offline evaluation dashboard showing 98.0% accuracy on 50 scenarios](docs/screenshots/evaluation-20261218T002122Z-offline.png)
 
 The capture index includes lead details, meetings, guardrails and a mobile viewport. [Screenshots](docs/screenshots/README.md)
 
