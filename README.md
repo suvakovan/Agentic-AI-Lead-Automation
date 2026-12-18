@@ -6,6 +6,8 @@ Suvakovan S · Prewise Digital AI Engineer (AI Workflows) assessment
 
 **Live Demo:** [https://relay-ai-production-c0abff27.up.railway.app/](https://relay-ai-production-c0abff27.up.railway.app/) *(use synthetic contacts and enter a distinct email or phone for each standalone scenario test in Lead Simulator)*
 
+[Watch the demo video on Google Drive](https://drive.google.com/file/d/1pmubMLbaWnZwQyehvMTiXtxuTxtIU05d/view?usp=sharing)
+
 ## Quick start
 
 Use Git, Python 3.12 and Node.js 24 with npm. Clone the public repository in Windows PowerShell. If you already have the source, start at the virtual environment step from the repository root.
