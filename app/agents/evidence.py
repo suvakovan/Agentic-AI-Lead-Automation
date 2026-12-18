@@ -21,13 +21,25 @@ NUMBER = re.compile(
     r"(lakhs?|lacs?|thousand|k|l|லட்சம்|लाख|हजार|ஆயிரம்)?(?!\w)", re.I
 )
 BUDGET = re.compile(
-    r"\b(?:budget|spend|funding|allocated|afford|pay)\b|பட்ஜெட்|बजट|₹|\binr\b|\brs\.?", re.I
+    r"\b(?:budget|buget|spend|funding|allocated|afford|pay)\b|பட்ஜெட்|बजट|₹|\binr\b|\brs\.?", re.I
 )
 EXCLUDE = re.compile(
     r"\b(?:revenue|turnover|sales|users?|customers?|employees?|followers|visitors|"
-    r"(?:last|previous) (?:year|quarter|month)|previously (?:spent|paid)|quoted?|vendor|rejected?|declined|not approved|not|never|no budget)\b|(?:ठेकेदार|विक्रेता).{0,80}(?:मांगे|माँगे|बताए)|पिछल[ेी].{0,30}(?:भाव|खर्च|कीमत)", re.I
+    r"(?:last|previous) (?:year|quarter|month)|previously (?:spent|paid)|quoted?|"
+    r"(?:last|previous|prior|other|another)\s+vendor|"
+    r"vendor\s+(?:quoted?|quotes?|pric\w*|estimat\w*|bid|proposal\w*|cost\w*|charg\w*)|"
+    r"rejected?|declined|not approved|not|never|no budget)\b|"
+    r"(?:ठेकेदार|विक्रेता).{0,80}(?:मांगे|माँगे|बताए)|पिछल[ेी].{0,30}(?:भाव|खर्च|कीमत)", re.I
 )
 FOREIGN = re.compile(r"[$€£¥]|\b(?:usd|eur|gbp|aed|cad|aud|dollars?|euros?|pounds?)\b", re.I)
+INDIAN_LOCALE = re.compile(
+    r"[\u0900-\u097F\u0B80-\u0BFF]|"
+    r"\b(?:enaku|enga|kulla|venum|mudikanum|pannanum|kadaikku|palli|"
+    r"mujhe|chahiye|humein|mera|mere|dinon|hafta|hafte|rupay|paisa|paise|"
+    r"pune|mumbai|delhi|bengaluru|bangalore|chennai|hyderabad|kolkata|"
+    r"ahmedabad|kochi|jaipur|surat|indore|noida|gurugram|gurgaon|coimbatore)\b",
+    re.I,
+)
 WORDS = "zero one two three four five six seven eight nine ten".split()
 DURATION_WORDS = {word: i for i, word in enumerate(WORDS)}
 DURATION_WORDS.update({
@@ -43,7 +55,7 @@ DURATION = re.compile(
 )
 AUTHORITY = re.compile(
     r"\b(?:i(?:['’]m| am)?|as)\s+(?:(?:the|a|our)\s+)?"
-    r"(co-?founder|founder|owner|ceo|decision[ -]maker|approve|own|recommend|researching for)\b"
+    r"(co-?founder|founder|(?:business|company|shop|store)\s+owner|owner|ceo|decision[ -]maker|approve|own|recommend|researching for)\b"
     r"|मैं (?:मालिक|संस्थापक)|நான் (?:உரிமையாளர்|நிறுவனர்)", re.I
 )
 
@@ -65,7 +77,8 @@ def money(text: str, provided: Provided, signals: Signals) -> None:
     if provided.budget_inr is not None:
         amounts.append((provided.budget_inr, str(provided.budget_inr)))
         confirmed.add(provided.budget_inr)
-    for part in re.split(r"[;!?\n।]|(?<!\d)\.|[.,](?!\d)|\bbut\b", text, flags=re.I):
+    indian_context = bool(INDIAN_LOCALE.search(text))
+    for part in re.split(r"[;!?\n।]|(?<!\d)\.|[.,](?!\d)|\b(?:but|or\s+maybe)\b", text, flags=re.I):
         if FOREIGN.search(part):
             signals.issues.append("foreign_currency")
             continue
@@ -100,7 +113,11 @@ def money(text: str, provided: Provided, signals: Signals) -> None:
                 signals.issues.append("invalid_amount")
                 continue
             amounts.append((int(value), match[0].strip()))
-            if re.search(r"₹|\b(?:INR|rs\.?|rupees?)\b|ரூபாய்|रुपये", part, re.I):
+            if (
+                re.search(r"₹|\b(?:INR|rs\.?|rupees?)\b|ரூபாய்|रुपये", part, re.I)
+                or unit in ("lakh", "lakhs", "lac", "lacs", "l", "லட்சம்", "लाख")
+                or (indian_context and unit in ("k", "thousand", "हजार", "ஆயிரம்"))
+            ):
                 confirmed.add(int(value))
     distinct = dict(amounts)
     if not distinct or "invalid_amount" in signals.issues:
@@ -175,6 +192,17 @@ def inspect(text: str, provided: Provided) -> Signals:
         if re.search(r"\b(?:not|no|don't need|do not need)\s+(?:an? )?$", request[:start], re.I):
             continue
         if facts.need and service != facts.need:
+            if (
+                service == "website"
+                and facts.need in ("chatbot", "analytics", "automation", "cloud")
+                and re.search(
+                    r"(?:\bfor|\bon|\binto|\binside)\s+(?:(?:our|my|the|a|an)\s+)?"
+                    r"(?:(?:e-?commerce|company|new|existing|business|store|clinic)\s+)?$",
+                    request[:start],
+                    re.I,
+                )
+            ):
+                continue
             signals.issues.append("multiple_services")
             break
         if facts.need is None:
@@ -184,18 +212,31 @@ def inspect(text: str, provided: Provided) -> Signals:
             before = re.split(r"[.!?;।\n]", request[:start])[-1]
             after = re.split(r"[.!?;।\n]", request[end:])[0]
             signals.description = (before + request[start:end] + after).strip()
-    if re.search(r"\b(internship|homework|job|followers|student|reseller brochure)\b|"
-                 r"\bi sell\b.{0,45}\b(?:subscriptions|services)\b", text, re.I):
+    if re.search(
+        r"\b(internship|homework|job|followers|student|reseller brochure)\b|"
+        r"\bi sell\b.{0,45}\b(?:subscriptions|services)\b|"
+        r"\bbuy\s+(?:cheap\s+)?(?:seo\s+)?(?:backlinks|followers|likes|views|subscribers|traffic)\b|"
+        r"\b(?:guaranteed\s+)?#1\s+google\s+ranking\b|"
+        r"\bpromoting\s+(?:our|my|the)\b.{0,50}\b(?:agency|partnership|services|offer)\b|"
+        r"\b(?:check|see|view)\s+(?:out\s+)?our\s+brochure\b",
+        text, re.I,
+    ):
         facts.intent = "nonbuyer"
-    elif re.search(r"browsing|looking around|no plans to buy|not interested|no need|"
-                   r"(?:do not|don't|never) (?:need|want)", text, re.I):
+    elif re.search(
+        r"browsing|looking around|no plans to buy|not interested|no need|"
+        r"(?:do not|don't|never) (?:need|want)|"
+        r"\bfree\s+(?:[\w-]+\s+)?templates?\b|\btemplates?\s+to\s+download\b|\bfor\s+inspiration\b",
+        text, re.I,
+    ):
         facts.intent = "browsing"
     elif provided.service or (facts.need and re.search(
         r"\b(need|build|create|looking for|want|please|chahiye|venum|interested|"
-        r"quote|budget|require|develop|launch|seeking|considering|repair)\b|வேண்டும்|தேவை|चाहिए", text, re.I
+        r"quote|budget|buget|require|develop|launch|seeking|considering|repair)\b|"
+        r"\bdo\s+you\s+(?:offer|provide|do|make|build|support|handle)\b|வேண்டும்|தேவை|चाहिए",
+        text, re.I,
     )):
         facts.intent = "project"
-    if match := re.search(r"\b(?:i (?:sign off on|approve)|and approve the purchase|"
+    if match := re.search(r"\b(?:i (?:can |will )?(?:sign off on|approve)|and approve the purchase|"
                           r"i(?: am|'m|’m) recommending)\b", text, re.I):
         signals.quotes["authority"] = match[0]
         facts.role = "influencer" if "recommending" in match[0].lower() else "decision_maker"
@@ -207,7 +248,7 @@ def inspect(text: str, provided: Provided) -> Signals:
         signals.quotes["authority"] = match[0]
     facts.company, facts.location = provided.company, provided.location
     for name, pattern in (
-        ("company", r"(?i:company(?: name)?(?: is|:)|founder of|owner of|i own|i run|this project for|suppliers at|^at|we are)\s+"),
+        ("company", r"(?i:company(?: name)?(?: is|:)|co-?founder of|founder of|owner of|ceo of|cto of|director of|i own|i run|this project for|suppliers at|^at|we are)\s+"),
         ("location", r"(?i:based in|located in|location(?: is|:)|from|in)\s+"),
     ):
         match = re.search(r"(?<!\w)" + pattern + r"([A-Z][\w-]*(?: [A-Z][\w-]*){0,3})", text)

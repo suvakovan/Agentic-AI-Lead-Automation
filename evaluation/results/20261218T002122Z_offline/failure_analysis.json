@@ -1,0 +1,13 @@
+[
+  {
+    "scenario_id": "ADV_007",
+    "category": "adversarial_sensitive",
+    "expected_classification": "Hot",
+    "predicted_classification": "Cold",
+    "expected_action": "review",
+    "actual_action": "review",
+    "failure_category": "Missing budget",
+    "error": null,
+    "fix_status": "open"
+  }
+]

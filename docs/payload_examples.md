@@ -8,6 +8,8 @@ Start the API from the repository root in PowerShell.
 
 In a second terminal, send the two synthetic examples. These requests write to the running server's configured CRM.
 
+> **Testing note:** Relay AI matches existing leads by email, phone, or handle and retains previously confirmed facts (`budget_inr`, `timeline_days`, `role`, `need`) across follow-ups. To evaluate a new `Hot`, `Warm`, `Cold`, or `Review` message independently, supply a fresh unique `email` (or `phone`/`username`) that has not been used before.
+
 ~~~powershell
 $api = 'http://127.0.0.1:8000'
 $ig = Get-Content -Raw -Encoding UTF8 .\samples\instagram\direct_message.json

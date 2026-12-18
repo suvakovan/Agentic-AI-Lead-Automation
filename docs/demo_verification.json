@@ -8,13 +8,13 @@
         "success": true,
         "lead_id": 1,
         "source": "website",
-        "status": "Review",
+        "status": "Invited",
         "score": "Hot",
         "points": 100,
         "duplicate": "new",
         "event_id": "audit-hot"
       },
-      "route": "review",
+      "route": "invite",
       "fields": {
         "need": "chatbot",
         "budget_inr": 200000,
@@ -25,9 +25,9 @@
         "intent": "project",
         "risk": "normal"
       },
-      "confidence": 0.81,
-      "history_count": 11,
-      "messages_count": 0,
+      "confidence": 0.98,
+      "history_count": 9,
+      "messages_count": 1,
       "replay_same_lead": true,
       "altered_event_status": 409
     },
@@ -182,13 +182,13 @@
         "success": true,
         "lead_id": 7,
         "source": "website",
-        "status": "Review",
-        "score": "Warm",
-        "points": 65,
+        "status": "Invited",
+        "score": "Hot",
+        "points": 90,
         "duplicate": "new",
         "event_id": "audit-multilingual"
       },
-      "route": "review",
+      "route": "invite",
       "fields": {
         "need": "chatbot",
         "budget_inr": 150000,
@@ -199,9 +199,9 @@
         "intent": "project",
         "risk": "normal"
       },
-      "confidence": 0.7,
-      "history_count": 11,
-      "messages_count": 0,
+      "confidence": 0.89,
+      "history_count": 9,
+      "messages_count": 1,
       "replay_same_lead": true,
       "altered_event_status": 409
     },

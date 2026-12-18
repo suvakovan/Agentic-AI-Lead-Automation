@@ -6,10 +6,10 @@
     "challenge_cases": "86572ca2270a7418838b9ba45559a01d0885b6630711982a4d05ec9e93710864"
   },
   "development": {
-    "timestamp": "2026-12-17T21:02:06.690801+00:00",
+    "timestamp": "2026-12-18T00:24:58.650977+00:00",
     "mode": "offline",
     "prompt": "v2",
-    "prompt_hash": "356836be4f5a",
+    "prompt_hash": "5e6b980068ab",
     "model": "offline-rules",
     "configuration": {
       "temperature": 0.1,
@@ -2215,10 +2215,10 @@
         },
         "qualification_latency": {
           "n": 63,
-          "mean_ms": 1.6658095238095239,
-          "median_ms": 0.972,
-          "p95_ms": 6.975,
-          "max_ms": 10.443
+          "mean_ms": 1.2461904761904763,
+          "median_ms": 0.773,
+          "p95_ms": 2.085,
+          "max_ms": 15.175
         },
         "tokens_in": 0,
         "tokens_out": 0,
@@ -2396,8 +2396,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -2409,7 +2409,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 10.443,
+          "latency_ms": 15.175,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -2584,8 +2584,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -2597,7 +2597,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.99,
+          "latency_ms": 1.173,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -2770,8 +2770,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -2783,7 +2783,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.133,
+          "latency_ms": 0.695,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -2958,8 +2958,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -2971,7 +2971,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.226,
+          "latency_ms": 1.393,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -3142,8 +3142,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -3155,7 +3155,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.869,
+          "latency_ms": 2.085,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -3326,8 +3326,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -3339,7 +3339,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.527,
+          "latency_ms": 2.74,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -3514,8 +3514,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -3527,7 +3527,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.755,
+          "latency_ms": 0.714,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -3707,8 +3707,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -3720,7 +3720,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 2.029,
+          "latency_ms": 0.795,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -3891,8 +3891,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -3904,7 +3904,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 2.634,
+          "latency_ms": 1.037,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -4080,8 +4080,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -4093,7 +4093,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.74,
+          "latency_ms": 0.521,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -4268,8 +4268,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -4281,7 +4281,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.23,
+          "latency_ms": 0.748,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -4457,8 +4457,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -4470,7 +4470,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.626,
+          "latency_ms": 0.639,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -4649,8 +4649,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -4662,7 +4662,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.772,
+          "latency_ms": 1.509,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -4833,8 +4833,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -4846,7 +4846,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.049,
+          "latency_ms": 0.835,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -5017,8 +5017,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -5030,7 +5030,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 4.313,
+          "latency_ms": 1.025,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -5199,8 +5199,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -5212,7 +5212,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.647,
+          "latency_ms": 1.015,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -5383,8 +5383,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -5396,7 +5396,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 2.419,
+          "latency_ms": 1.054,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -5567,8 +5567,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -5580,7 +5580,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 8.95,
+          "latency_ms": 0.571,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -5751,8 +5751,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -5764,7 +5764,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.096,
+          "latency_ms": 1.069,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -5938,8 +5938,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -5951,7 +5951,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 4.278,
+          "latency_ms": 1.066,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.35
@@ -6125,8 +6125,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -6138,7 +6138,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.031,
+          "latency_ms": 0.327,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.35
@@ -6311,8 +6311,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -6324,7 +6324,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 6.223,
+          "latency_ms": 0.654,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -6498,8 +6498,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -6511,7 +6511,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.381,
+          "latency_ms": 0.291,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.35
@@ -6686,8 +6686,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -6699,7 +6699,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.44,
+          "latency_ms": 0.264,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.55
@@ -6870,8 +6870,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -6883,7 +6883,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.628,
+          "latency_ms": 1.415,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -7058,8 +7058,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -7071,7 +7071,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.232,
+          "latency_ms": 1.623,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -7415,8 +7415,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -7428,7 +7428,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.769,
+          "latency_ms": 0.842,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -7771,8 +7771,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -7784,7 +7784,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.294,
+          "latency_ms": 0.915,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -7959,8 +7959,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -7972,7 +7972,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.438,
+          "latency_ms": 0.361,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -8147,8 +8147,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -8160,7 +8160,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.273,
+          "latency_ms": 0.336,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -8335,8 +8335,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -8348,7 +8348,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.268,
+          "latency_ms": 0.275,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -8523,8 +8523,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -8536,7 +8536,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.283,
+          "latency_ms": 0.291,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -8711,8 +8711,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -8724,7 +8724,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.269,
+          "latency_ms": 0.306,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -8899,8 +8899,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -8912,7 +8912,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.252,
+          "latency_ms": 0.268,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -9083,8 +9083,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -9096,7 +9096,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 3.154,
+          "latency_ms": 1.276,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -9273,8 +9273,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -9286,7 +9286,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.037,
+          "latency_ms": 0.763,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -9457,8 +9457,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -9470,7 +9470,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 3.043,
+          "latency_ms": 0.918,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -9646,8 +9646,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -9659,7 +9659,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 6.975,
+          "latency_ms": 1.063,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -9835,8 +9835,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -9848,7 +9848,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.519,
+          "latency_ms": 1.238,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -10023,8 +10023,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -10036,7 +10036,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.196,
+          "latency_ms": 1.21,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -10207,8 +10207,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -10220,7 +10220,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.764,
+          "latency_ms": 1.912,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -10395,8 +10395,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -10408,7 +10408,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.603,
+          "latency_ms": 1.452,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -10584,8 +10584,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -10597,7 +10597,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.907,
+          "latency_ms": 0.867,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -10773,8 +10773,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -10786,7 +10786,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.848,
+          "latency_ms": 1.363,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -10955,8 +10955,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -10968,7 +10968,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.508,
+          "latency_ms": 0.81,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -11137,8 +11137,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -11150,7 +11150,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.935,
+          "latency_ms": 0.773,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -11326,8 +11326,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -11339,7 +11339,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.747,
+          "latency_ms": 1.712,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.58
@@ -11683,8 +11683,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -11696,7 +11696,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.351,
+          "latency_ms": 0.316,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -11871,8 +11871,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -11884,7 +11884,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.376,
+          "latency_ms": 0.417,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -12059,8 +12059,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -12072,7 +12072,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.531,
+          "latency_ms": 0.282,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -12247,8 +12247,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -12260,7 +12260,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.311,
+          "latency_ms": 0.314,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -12435,8 +12435,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -12448,7 +12448,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 1.291,
+          "latency_ms": 0.523,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -12623,8 +12623,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -12636,7 +12636,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.179,
+          "latency_ms": 0.28,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -12811,8 +12811,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -12824,7 +12824,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.224,
+          "latency_ms": 0.266,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -12999,8 +12999,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -13012,7 +13012,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.176,
+          "latency_ms": 0.548,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -13187,8 +13187,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -13200,7 +13200,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.403,
+          "latency_ms": 0.338,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -13375,8 +13375,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -13388,7 +13388,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.305,
+          "latency_ms": 0.412,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -13563,8 +13563,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -13576,7 +13576,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.23,
+          "latency_ms": 0.294,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -13751,8 +13751,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -13764,7 +13764,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.27,
+          "latency_ms": 0.293,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -13939,8 +13939,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 0,
           "errors": [],
@@ -13952,7 +13952,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.219,
+          "latency_ms": 0.349,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -14128,8 +14128,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -14141,7 +14141,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.718,
+          "latency_ms": 0.528,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.58
@@ -14317,8 +14317,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -14330,7 +14330,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 8.647,
+          "latency_ms": 12.623,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -14506,8 +14506,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -14519,7 +14519,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.972,
+          "latency_ms": 1.343,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -14528,10 +14528,10 @@
     ]
   },
   "holdout": {
-    "timestamp": "2026-12-17T21:02:15.891860+00:00",
+    "timestamp": "2026-12-18T00:25:04.964286+00:00",
     "mode": "offline",
     "prompt": "v2",
-    "prompt_hash": "356836be4f5a",
+    "prompt_hash": "5e6b980068ab",
     "model": "offline-rules",
     "configuration": {
       "temperature": 0.1,
@@ -16503,10 +16503,10 @@
         },
         "qualification_latency": {
           "n": 12,
-          "mean_ms": 1.1126666666666667,
-          "median_ms": 0.962,
-          "p95_ms": 1.952,
-          "max_ms": 1.952
+          "mean_ms": 1.1585833333333333,
+          "median_ms": 1.121,
+          "p95_ms": 1.796,
+          "max_ms": 1.796
         },
         "tokens_in": 0,
         "tokens_out": 0,
@@ -16684,8 +16684,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -16697,7 +16697,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.448,
+          "latency_ms": 1.27,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -16873,8 +16873,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -16886,7 +16886,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.565,
+          "latency_ms": 1.711,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -17062,8 +17062,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -17075,7 +17075,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.193,
+          "latency_ms": 1.65,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -17250,8 +17250,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -17263,7 +17263,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.952,
+          "latency_ms": 1.796,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -17439,8 +17439,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -17452,7 +17452,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.729,
+          "latency_ms": 1.039,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -17627,8 +17627,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -17640,7 +17640,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.697,
+          "latency_ms": 0.935,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -17815,8 +17815,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -17828,7 +17828,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.683,
+          "latency_ms": 1.203,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -18003,8 +18003,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -18016,7 +18016,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.871,
+          "latency_ms": 0.925,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -18192,8 +18192,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -18205,7 +18205,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.934,
+          "latency_ms": 0.608,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -18380,8 +18380,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -18393,7 +18393,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.726,
+          "latency_ms": 1.344,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -18569,8 +18569,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -18582,7 +18582,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.99,
+          "latency_ms": 0.781,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -18758,8 +18758,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -18771,7 +18771,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.564,
+          "latency_ms": 0.641,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -18780,10 +18780,10 @@
     ]
   },
   "challenge_retest": {
-    "timestamp": "2026-12-17T21:02:25.941377+00:00",
+    "timestamp": "2026-12-18T00:25:10.949519+00:00",
     "mode": "offline",
     "prompt": "v2",
-    "prompt_hash": "356836be4f5a",
+    "prompt_hash": "5e6b980068ab",
     "model": "offline-rules",
     "configuration": {
       "temperature": 0.1,
@@ -20754,10 +20754,10 @@
         },
         "qualification_latency": {
           "n": 12,
-          "mean_ms": 1.2805,
-          "median_ms": 1.2545000000000002,
-          "p95_ms": 1.938,
-          "max_ms": 1.938
+          "mean_ms": 1.251,
+          "median_ms": 1.1455,
+          "p95_ms": 1.89,
+          "max_ms": 1.89
         },
         "tokens_in": 0,
         "tokens_out": 0,
@@ -20935,8 +20935,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -20948,7 +20948,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.635,
+          "latency_ms": 0.773,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -21124,8 +21124,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -21137,7 +21137,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.164,
+          "latency_ms": 0.887,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -21312,8 +21312,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -21325,7 +21325,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.562,
+          "latency_ms": 1.123,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -21501,8 +21501,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -21514,7 +21514,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.876,
+          "latency_ms": 1.808,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -21689,8 +21689,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -21702,7 +21702,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.561,
+          "latency_ms": 1.066,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -21878,8 +21878,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -21891,7 +21891,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.837,
+          "latency_ms": 1.498,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -22066,8 +22066,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -22079,7 +22079,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.912,
+          "latency_ms": 0.882,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -22255,8 +22255,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -22268,7 +22268,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 0.614,
+          "latency_ms": 1.202,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -22443,8 +22443,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -22456,7 +22456,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.938,
+          "latency_ms": 1.89,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -22632,8 +22632,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -22645,7 +22645,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.294,
+          "latency_ms": 1.168,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -22821,8 +22821,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -22834,7 +22834,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.758,
+          "latency_ms": 1.674,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -23010,8 +23010,8 @@
         "meta": {
           "model": "offline-rules",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "offline",
           "attempts": 1,
           "errors": [],
@@ -23023,7 +23023,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "offline",
-          "latency_ms": 1.215,
+          "latency_ms": 1.041,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -23597,17 +23597,17 @@
       },
       "provider_latency": {
         "n": 46,
-        "mean_ms": 2.9574565217391307,
-        "median_ms": 1.4649999999999999,
-        "p95_ms": 8.569,
-        "max_ms": 41.104
+        "mean_ms": 1.3662608695652174,
+        "median_ms": 1.181,
+        "p95_ms": 2.085,
+        "max_ms": 6.103
       },
       "qualification_latency": {
         "n": 19,
-        "mean_ms": 48.555263157894736,
-        "median_ms": 39.258,
-        "p95_ms": 188.47,
-        "max_ms": 188.47
+        "mean_ms": 23.335631578947368,
+        "median_ms": 23.869,
+        "p95_ms": 45.496,
+        "max_ms": 45.496
       },
       "tokens_in": null,
       "tokens_out": null,
@@ -23616,7 +23616,7 @@
     }
   },
   "replay_v1": {
-    "timestamp": "2026-12-17T21:03:41.326726+00:00",
+    "timestamp": "2026-12-18T00:25:48.124124+00:00",
     "mode": "replay",
     "prompt": "v1",
     "prompt_hash": "4982165ed0f6",
@@ -25135,10 +25135,10 @@
         },
         "qualification_latency": {
           "n": 41,
-          "mean_ms": 2.002048780487805,
-          "median_ms": 1.221,
-          "p95_ms": 5.076,
-          "max_ms": 14.785
+          "mean_ms": 1.0743414634146342,
+          "median_ms": 0.97,
+          "p95_ms": 1.761,
+          "max_ms": 4.587
         },
         "tokens_in": 0,
         "tokens_out": 0,
@@ -25329,7 +25329,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 6.303,
+          "latency_ms": 4.587,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -25521,7 +25521,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 4.331,
+          "latency_ms": 1.576,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -25710,7 +25710,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 2.186,
+          "latency_ms": 1.697,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -25898,7 +25898,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 4.32,
+          "latency_ms": 1.722,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -26082,7 +26082,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.021,
+          "latency_ms": 1.455,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -26266,7 +26266,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.386,
+          "latency_ms": 1.761,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -26456,7 +26456,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 2.228,
+          "latency_ms": 1.452,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.5
@@ -26649,7 +26649,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.991,
+          "latency_ms": 1.394,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -26833,7 +26833,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 2.17,
+          "latency_ms": 1.337,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -27022,7 +27022,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 2.199,
+          "latency_ms": 1.401,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -27211,7 +27211,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.918,
+          "latency_ms": 1.455,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -27397,7 +27397,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.228,
+          "latency_ms": 1.264,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.5
@@ -27589,7 +27589,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.637,
+          "latency_ms": 1.238,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -27773,7 +27773,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.627,
+          "latency_ms": 0.968,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -27957,7 +27957,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.735,
+          "latency_ms": 0.42,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -28139,7 +28139,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 2.068,
+          "latency_ms": 0.97,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -28323,7 +28323,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 4.14,
+          "latency_ms": 0.941,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -28507,7 +28507,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 5.076,
+          "latency_ms": 0.781,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -28691,7 +28691,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.684,
+          "latency_ms": 1.409,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -28878,7 +28878,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.221,
+          "latency_ms": 0.476,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.35
@@ -29065,7 +29065,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.662,
+          "latency_ms": 0.79,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.35
@@ -29251,7 +29251,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.008,
+          "latency_ms": 1.24,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -29438,7 +29438,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.509,
+          "latency_ms": 0.336,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.35
@@ -29626,7 +29626,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.691,
+          "latency_ms": 0.425,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.55
@@ -29810,7 +29810,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.673,
+          "latency_ms": 0.506,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -29998,7 +29998,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.218,
+          "latency_ms": 0.975,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -30355,7 +30355,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.503,
+          "latency_ms": 0.822,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -30711,7 +30711,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.416,
+          "latency_ms": 0.341,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -30899,7 +30899,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.264,
+          "latency_ms": 0.198,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -31087,7 +31087,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.237,
+          "latency_ms": 0.351,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -31275,7 +31275,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.258,
+          "latency_ms": 0.287,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -31463,7 +31463,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.367,
+          "latency_ms": 0.325,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -31651,7 +31651,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.63,
+          "latency_ms": 0.392,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -31839,7 +31839,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.372,
+          "latency_ms": 0.189,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -32027,7 +32027,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.226,
+          "latency_ms": 0.984,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -32218,7 +32218,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 2.354,
+          "latency_ms": 0.518,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -32404,7 +32404,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 14.785,
+          "latency_ms": 0.68,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -32593,7 +32593,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 3.992,
+          "latency_ms": 3.218,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -32782,7 +32782,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 2.337,
+          "latency_ms": 0.64,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -32970,7 +32970,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.097,
+          "latency_ms": 1.462,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -33154,7 +33154,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 2.016,
+          "latency_ms": 1.065,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -33163,10 +33163,10 @@
     ]
   },
   "replay_v2": {
-    "timestamp": "2026-12-17T21:04:16.720515+00:00",
+    "timestamp": "2026-12-18T00:26:08.362967+00:00",
     "mode": "replay",
     "prompt": "v2",
-    "prompt_hash": "356836be4f5a",
+    "prompt_hash": "5e6b980068ab",
     "model": "frozen-examples",
     "configuration": {
       "temperature": 0.1,
@@ -34682,10 +34682,10 @@
         },
         "qualification_latency": {
           "n": 41,
-          "mean_ms": 1.296048780487805,
-          "median_ms": 1.099,
-          "p95_ms": 2.264,
-          "max_ms": 7.266
+          "mean_ms": 1.221609756097561,
+          "median_ms": 1.199,
+          "p95_ms": 2.274,
+          "max_ms": 2.642
         },
         "tokens_in": 0,
         "tokens_out": 0,
@@ -34863,8 +34863,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -34876,7 +34876,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.364,
+          "latency_ms": 1.116,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -35051,8 +35051,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -35064,7 +35064,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 7.266,
+          "latency_ms": 2.352,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -35237,8 +35237,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -35250,7 +35250,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.261,
+          "latency_ms": 1.41,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -35425,8 +35425,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -35438,7 +35438,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.994,
+          "latency_ms": 2.213,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -35609,8 +35609,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -35622,7 +35622,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.087,
+          "latency_ms": 1.546,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -35793,8 +35793,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -35806,7 +35806,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.299,
+          "latency_ms": 1.601,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -35981,8 +35981,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -35994,7 +35994,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.9,
+          "latency_ms": 1.601,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -36174,8 +36174,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -36187,7 +36187,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 2.264,
+          "latency_ms": 1.208,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -36358,8 +36358,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -36371,7 +36371,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.967,
+          "latency_ms": 1.99,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -36547,8 +36547,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -36560,7 +36560,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.002,
+          "latency_ms": 1.18,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -36735,8 +36735,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -36748,7 +36748,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.345,
+          "latency_ms": 2.642,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -36924,8 +36924,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -36937,7 +36937,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.897,
+          "latency_ms": 1.121,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -37116,8 +37116,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -37129,7 +37129,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 3.357,
+          "latency_ms": 1.364,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -37300,8 +37300,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -37313,7 +37313,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.171,
+          "latency_ms": 0.808,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -37484,8 +37484,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -37497,7 +37497,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.797,
+          "latency_ms": 0.876,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -37666,8 +37666,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -37679,7 +37679,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.75,
+          "latency_ms": 0.611,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -37850,8 +37850,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -37863,7 +37863,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.495,
+          "latency_ms": 0.829,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -38034,8 +38034,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -38047,7 +38047,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 2.001,
+          "latency_ms": 1.714,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -38218,8 +38218,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -38231,7 +38231,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.195,
+          "latency_ms": 0.999,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -38405,8 +38405,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -38418,7 +38418,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.542,
+          "latency_ms": 1.425,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.35
@@ -38592,8 +38592,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -38605,7 +38605,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.575,
+          "latency_ms": 1.181,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.35
@@ -38778,8 +38778,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -38791,7 +38791,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.596,
+          "latency_ms": 0.923,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -38965,8 +38965,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -38978,7 +38978,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.7,
+          "latency_ms": 0.595,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.35
@@ -39153,8 +39153,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -39166,7 +39166,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.901,
+          "latency_ms": 0.542,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.55
@@ -39337,8 +39337,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -39350,7 +39350,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.391,
+          "latency_ms": 1.199,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -39525,8 +39525,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -39538,7 +39538,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.168,
+          "latency_ms": 1.835,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -39882,8 +39882,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -39895,7 +39895,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.692,
+          "latency_ms": 1.992,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -40238,8 +40238,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 0,
           "errors": [],
@@ -40251,7 +40251,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.259,
+          "latency_ms": 0.377,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -40426,8 +40426,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 0,
           "errors": [],
@@ -40439,7 +40439,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.323,
+          "latency_ms": 0.394,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -40614,8 +40614,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 0,
           "errors": [],
@@ -40627,7 +40627,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.496,
+          "latency_ms": 0.178,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -40802,8 +40802,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 0,
           "errors": [],
@@ -40815,7 +40815,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.288,
+          "latency_ms": 0.333,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -40990,8 +40990,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 0,
           "errors": [],
@@ -41003,7 +41003,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.453,
+          "latency_ms": 0.333,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -41178,8 +41178,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 0,
           "errors": [],
@@ -41191,7 +41191,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.471,
+          "latency_ms": 0.302,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -41366,8 +41366,8 @@
         "meta": {
           "model": "policy",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 0,
           "errors": [],
@@ -41379,7 +41379,7 @@
           "attempt_log": [],
           "execution_status": "screened",
           "provider": "policy",
-          "latency_ms": 0.894,
+          "latency_ms": 0.39,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.0
@@ -41550,8 +41550,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -41563,7 +41563,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.916,
+          "latency_ms": 1.586,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -41741,8 +41741,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -41754,7 +41754,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.939,
+          "latency_ms": 1.026,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -41925,8 +41925,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -41938,7 +41938,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.099,
+          "latency_ms": 1.515,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0
@@ -42114,8 +42114,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -42127,7 +42127,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.19,
+          "latency_ms": 2.274,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.7
@@ -42303,8 +42303,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -42316,7 +42316,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 0.812,
+          "latency_ms": 1.296,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.8
@@ -42491,8 +42491,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -42504,7 +42504,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.772,
+          "latency_ms": 1.452,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 0.89
@@ -42675,8 +42675,8 @@
         "meta": {
           "model": "frozen-examples",
           "prompt": "v2",
-          "fingerprint": "356836be4f5a",
-          "prompt_hash": "74ea284bf7b9516aa12f6db160d8962a3e4406dacd8e70299384d87ad51a41c7",
+          "fingerprint": "5e6b980068ab",
+          "prompt_hash": "737c4c82bba8b9ed67d522c4657ca48afeb15bb6bc80d8ed109ae0ed7a87546a",
           "mode": "replay",
           "attempts": 1,
           "errors": [],
@@ -42688,7 +42688,7 @@
           "attempt_log": [],
           "execution_status": "completed",
           "provider": "replay",
-          "latency_ms": 1.249,
+          "latency_ms": 1.757,
           "retry_count": 0,
           "estimated_cost_usd": 0.0,
           "extraction_confidence": 1.0

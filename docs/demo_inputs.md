@@ -2,6 +2,8 @@
 
 All inputs use synthetic identities and offline qualification. The recorded outcomes can be reproduced using the verifier.
 
+> **Reviewer note — use a distinct email/phone for each scenario:** Relay AI resolves leads by normalized email, phone, and handle and merges prior confirmed facts on repeat contacts. When testing manually in **Lead Simulator** or via webhook POSTs, change the email (or phone/username) for each test case so a previous `Hot` submission does not keep subsequent `Warm` or `Cold` messages at `Hot`.
+
 ~~~powershell
 .\.venv\Scripts\python.exe -m scripts.verify_submission
 ~~~

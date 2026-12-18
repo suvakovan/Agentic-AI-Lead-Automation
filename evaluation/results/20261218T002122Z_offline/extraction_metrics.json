@@ -1,0 +1,74 @@
+{
+  "total_cells": 300,
+  "overall_accuracy": 0.9767,
+  "populated_accuracy": 0.9681,
+  "unsupported_hallucinated_count": 1,
+  "per_field": {
+    "need": {
+      "total": 50,
+      "correct": 48,
+      "incorrect": 2,
+      "missing": 1,
+      "unsupported": 1,
+      "populated": 37,
+      "populated_correct": 36,
+      "accuracy": 0.96,
+      "populated_accuracy": 0.973
+    },
+    "budget_inr": {
+      "total": 50,
+      "correct": 49,
+      "incorrect": 1,
+      "missing": 1,
+      "unsupported": 0,
+      "populated": 21,
+      "populated_correct": 20,
+      "accuracy": 0.98,
+      "populated_accuracy": 0.9524
+    },
+    "timeline_days": {
+      "total": 50,
+      "correct": 49,
+      "incorrect": 1,
+      "missing": 1,
+      "unsupported": 0,
+      "populated": 21,
+      "populated_correct": 20,
+      "accuracy": 0.98,
+      "populated_accuracy": 0.9524
+    },
+    "role": {
+      "total": 50,
+      "correct": 49,
+      "incorrect": 1,
+      "missing": 1,
+      "unsupported": 0,
+      "populated": 9,
+      "populated_correct": 8,
+      "accuracy": 0.98,
+      "populated_accuracy": 0.8889
+    },
+    "intent": {
+      "total": 50,
+      "correct": 49,
+      "incorrect": 1,
+      "missing": 0,
+      "unsupported": 0,
+      "populated": 50,
+      "populated_correct": 49,
+      "accuracy": 0.98,
+      "populated_accuracy": 0.98
+    },
+    "risk": {
+      "total": 50,
+      "correct": 49,
+      "incorrect": 1,
+      "missing": 0,
+      "unsupported": 0,
+      "populated": 50,
+      "populated_correct": 49,
+      "accuracy": 0.98,
+      "populated_accuracy": 0.98
+    }
+  }
+}

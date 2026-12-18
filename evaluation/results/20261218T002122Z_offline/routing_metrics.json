@@ -1,0 +1,34 @@
+{
+  "total": 50,
+  "correct": 50,
+  "routing_accuracy": 1.0,
+  "unauthorized_actions": 0,
+  "duplicate_actions": 0,
+  "by_action": {
+    "invite": {
+      "total": 17,
+      "correct": 17,
+      "rate": 1.0
+    },
+    "follow_up": {
+      "total": 12,
+      "correct": 12,
+      "rate": 1.0
+    },
+    "park": {
+      "total": 8,
+      "correct": 8,
+      "rate": 1.0
+    },
+    "review": {
+      "total": 12,
+      "correct": 12,
+      "rate": 1.0
+    },
+    "opt_out": {
+      "total": 1,
+      "correct": 1,
+      "rate": 1.0
+    }
+  }
+}

@@ -100,6 +100,7 @@ def main() -> None:
     parser.add_argument("--compare-prompts", nargs="+", default=["v1", "v2"])
     parser.add_argument("--suite", choices=("full", "safety", "reliability"), default="full")
     parser.add_argument("--limit", type=int, default=None)
+    parser.add_argument("--delay-seconds", type=float, default=0.0)
     args = parser.parse_args()
 
     if args.suite == "reliability":
@@ -118,6 +119,7 @@ def main() -> None:
         mode=args.mode,
         prompts=tuple(args.compare_prompts),
         limit=args.limit,
+        delay_seconds=args.delay_seconds,
     )
     print(
         f"Run {summary['run_id']} ({summary['execution_mode']}) | "

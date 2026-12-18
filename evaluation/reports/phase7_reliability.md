@@ -1,6 +1,6 @@
 # Phase 7 Reliability Evaluation Report
 
-Generated: `2026-12-17T14:05:29.917340+00:00` | Mode: `deterministic_offline`
+Generated: `2026-12-18T00:24:23.420577+00:00` | Mode: `deterministic_offline`
 
 - Circuit breaker activation (`OPEN` after 3 consecutive failures): `True`
 - Duplicate replay prevention: `True`

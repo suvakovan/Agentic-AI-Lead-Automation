@@ -191,6 +191,9 @@ export function LeadSimulator() {
                 {errors.email && <p className="mt-1 text-[11px] text-red-600">{errors.email.message}</p>}
               </div>
             </div>
+            <p className="text-[11px] text-slate-500">
+              Use a unique Email (or Phone for WhatsApp) to score a new lead independently. Reusing an existing contact links to that lead and merges its prior facts.
+            </p>
             {source === "instagram" && (
               <div>
                 <label className="mb-1 block font-medium text-slate-600">Instagram Username</label>

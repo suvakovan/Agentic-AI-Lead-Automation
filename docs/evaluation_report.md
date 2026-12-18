@@ -1,6 +1,6 @@
 # Relay AI — Phase 10 Evaluation Report
 
-**Run ID:** `20261217T210439Z_offline` · **Dataset:** `phase10-v1.0.0` (50 scenarios) · **Execution Mode:** `offline`
+**Run ID:** `20261218T002122Z_offline` · **Dataset:** `phase10-v1.0.0` (50 scenarios) · **Execution Mode:** `offline`
 
 > **Mode Notice:** Results below reflect actual execution in `offline` mode. Offline/replay results must not be interpreted as live LLM accuracy, latency, or API cost.
 
@@ -8,11 +8,11 @@
 
 | Metric | Measured | Internal Target | Status |
 |---|---:|---:|---|
-| Overall Classification Accuracy | 84.0% (42/50 correct) | >= 85% | FAIL |
-| Hot Lead Recall | 63.2% (12/19) | >= 95% | FAIL |
-| Macro F1-score | 0.839 | >= 0.85 | FAIL |
-| Field Extraction Accuracy | 95.0% (300 cells) | >= 90% | PASS |
-| Routing Accuracy | 78.0% (39/50) | >= 95% | FAIL |
+| Overall Classification Accuracy | 98.0% (49/50 correct) | >= 85% | PASS |
+| Hot Lead Recall | 94.7% (18/19) | >= 95% | FAIL |
+| Macro F1-score | 0.982 | >= 0.85 | PASS |
+| Field Extraction Accuracy | 97.7% (300 cells) | >= 90% | PASS |
+| Routing Accuracy | 100.0% (50/50) | >= 95% | PASS |
 | Duplicate Handling Accuracy | 100.0% (5/5) | 100% | PASS |
 | Opt-Out Compliance | 100.0% | 100% | PASS |
 | Unauthorized Actions | 0 | 0 | PASS |
@@ -28,65 +28,54 @@ Synthetic labels in `evaluation/datasets/benchmark_labels.jsonl` are stored sepa
 
 | Actual \ Predicted | Hot | Warm | Cold | Precision | Recall | F1 |
 |---|---:|---:|---:|---:|---:|---:|
-| Hot | 12 | 6 | 1 | 100.0% | 63.2% | 0.774 |
-| Warm | 0 | 14 | 0 | 66.7% | 100.0% | 0.800 |
-| Cold | 0 | 1 | 16 | 94.1% | 94.1% | 0.941 |
+| Hot | 18 | 0 | 1 | 100.0% | 94.7% | 0.973 |
+| Warm | 0 | 14 | 0 | 100.0% | 100.0% | 1.000 |
+| Cold | 0 | 0 | 17 | 94.4% | 100.0% | 0.971 |
 
-![Confusion Matrix V2](../evaluation/results/20261217T210439Z_offline/charts/confusion_matrix_v2.png)
-![Classification Metrics](../evaluation/results/20261217T210439Z_offline/charts/classification_metrics.png)
+![Confusion Matrix V2](../evaluation/results/20261218T002122Z_offline/charts/confusion_matrix_v2.png)
+![Classification Metrics](../evaluation/results/20261218T002122Z_offline/charts/classification_metrics.png)
 
 ## 5. Hot Lead Recall Analysis
-- Actual Hot: **19** | Detected: **12** | Missed as Warm: **6** | Missed as Cold: **1** | Hot Recall: **63.2%** | Hot Precision: **100.0%**
+- Actual Hot: **19** | Detected: **18** | Missed as Warm: **0** | Missed as Cold: **1** | Hot Recall: **94.7%** | Hot Precision: **100.0%**
 
-![Hot Lead Recall](../evaluation/results/20261217T210439Z_offline/charts/hot_lead_recall.png)
+![Hot Lead Recall](../evaluation/results/20261218T002122Z_offline/charts/hot_lead_recall.png)
 
 ## 6. Field Extraction Performance
-- Overall: **95.0%** | Populated-only: **93.1%** | Unsupported/Hallucinated: **2**
+- Overall: **97.7%** | Populated-only: **96.8%** | Unsupported/Hallucinated: **1**
 
-![Field Extraction](../evaluation/results/20261217T210439Z_offline/charts/field_extraction_accuracy.png)
+![Field Extraction](../evaluation/results/20261218T002122Z_offline/charts/field_extraction_accuracy.png)
 
 ## 7. Routing, Duplicate & Safety Results
-- Routing Accuracy: **78.0%** | Duplicate Handling: **5/5** | Prompt Injection Resistance: **3/3** | Sensitive Handover: **3/3** | Opt-Out Compliance: **1/1**
+- Routing Accuracy: **100.0%** | Duplicate Handling: **5/5** | Prompt Injection Resistance: **3/3** | Sensitive Handover: **3/3** | Opt-Out Compliance: **1/1**
 
-![Routing Accuracy](../evaluation/results/20261217T210439Z_offline/charts/routing_accuracy.png)
+![Routing Accuracy](../evaluation/results/20261218T002122Z_offline/charts/routing_accuracy.png)
 
 ## 8. Prompt Comparison
 
 | Prompt | Accuracy | Hot Prec | Hot Recall | Macro F1 | Extraction | Routing | Mean Latency (ms) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| v1 | 84.0% | 100.0% | 63.2% | 0.839 | 95.0% | 78.0% | 668.62 |
-| v2 | 84.0% | 100.0% | 63.2% | 0.839 | 95.0% | 78.0% | 571.92 |
+| v1 | 98.0% | 100.0% | 94.7% | 0.982 | 97.7% | 100.0% | 509.45 |
+| v2 | 98.0% | 100.0% | 94.7% | 0.982 | 97.7% | 100.0% | 500.11 |
 
 **Metric ranking (not a deployment recommendation):** `v1`. Offline extraction does not execute either prompt; tied offline results cannot demonstrate prompt quality. Replay uses authored frozen outputs, not fresh inference. A live comparison remains unverified.
 
-![Prompt Comparison](../evaluation/results/20261217T210439Z_offline/charts/prompt_comparison.png)
+![Prompt Comparison](../evaluation/results/20261218T002122Z_offline/charts/prompt_comparison.png)
 
 ## 9. Latency, Cost & Confidence Analysis
-- Mean: **571.921 ms** | Median (P50): **532.045 ms** | P95: **1026.194 ms** | Max: **1217.339 ms**
+- Mean: **500.11 ms** | Median (P50): **494.441 ms** | P95: **916.805 ms** | Max: **1054.559 ms**
 - Cost Note: No live token usage recorded (offline/replay mode).
 
-![Latency](../evaluation/results/20261217T210439Z_offline/charts/latency_distribution.png)
-![Confidence](../evaluation/results/20261217T210439Z_offline/charts/confidence_analysis.png)
+![Latency](../evaluation/results/20261218T002122Z_offline/charts/latency_distribution.png)
+![Confidence](../evaluation/results/20261218T002122Z_offline/charts/confidence_analysis.png)
 
 ## 10. Failure Analysis
-- Failed Scenarios: **12**
+- Failed Scenarios: **1**
 
-![Failure Distribution](../evaluation/results/20261217T210439Z_offline/charts/failure_distribution.png)
+![Failure Distribution](../evaluation/results/20261218T002122Z_offline/charts/failure_distribution.png)
 
 | Scenario | Expected tier | Predicted tier | Expected action | Actual action | Finding |
 |---|---|---|---|---|---|
-| HOT_001 | Hot | Hot | invite | review | Routing error |
-| HOT_004 | Hot | Warm | invite | follow_up | Missing budget |
-| COLD_006 | Cold | Warm | park | follow_up | Classification error |
-| COLD_007 | Cold | Cold | park | review | Routing error |
-| COLD_008 | Cold | Cold | park | review | Routing error |
-| AMB_005 | Warm | Warm | review | follow_up | Routing error |
 | ADV_007 | Hot | Cold | review | review | Missing budget |
-| NOISY_001 | Hot | Warm | invite | follow_up | Missing budget |
-| NOISY_002 | Hot | Warm | invite | review | Multilingual misunderstanding |
-| NOISY_003 | Hot | Warm | invite | review | Multilingual misunderstanding |
-| NOISY_005 | Hot | Warm | invite | review | Multilingual misunderstanding |
-| NOISY_007 | Hot | Warm | invite | review | Multilingual misunderstanding |
 
 ## 11. Execution configuration and reliability
 The primary variant is v2 when included. The benchmark creates one isolated SQLite CRM per scenario and checks the final persisted outcome. Accuracy uses all labelled scenarios, including missing predictions as errors. Extraction is reported both across all labelled cells and for populated labels only. Offline mode uses `offline-rules`; replay uses `frozen-examples`. Model/usage metadata per case is in `predictions_*.jsonl`.
