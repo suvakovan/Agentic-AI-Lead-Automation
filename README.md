@@ -26,7 +26,7 @@ $env:WHATSAPP_ENABLED = 'false'
 .\.venv\Scripts\python.exe start.py --database assessment-demo.db --seed --open-browser
 ~~~
 
-Open the [dashboard](http://127.0.0.1:5173) and [Swagger](http://127.0.0.1:8000/docs). Use Lead Simulator for synthetic enquiries. For Workflow, Meetings, Human Review and Evaluation, set a private `WORKFLOW_REVIEWER_TOKEN` in the ignored `.env`, restart and enter the same value in Settings. The launcher keeps the token out of terminal output. If `py` is unavailable, use a verified Python 3.12 executable with `-m venv .venv`.
+Open the [dashboard](http://127.0.0.1:5173) and [Swagger](http://127.0.0.1:8000/docs). Use Lead Simulator for synthetic enquiries. **Always enter a distinct email (or phone/username) when testing a new standalone scenario** (`Hot`, `Warm`, `Cold`, `Adversarial`, `Opt-out`, `Ambiguous`); reusing an existing email resolves to that CRM lead and merges previously confirmed facts instead of scoring the new message from scratch. For Workflow, Meetings, Human Review and Evaluation, set a private `WORKFLOW_REVIEWER_TOKEN` in the ignored `.env`, restart and enter the same value in Settings. The launcher keeps the token out of terminal output. If `py` is unavailable, use a verified Python 3.12 executable with `-m venv .venv`.
 
 ## Project overview
 
@@ -87,7 +87,7 @@ Service fit 35, confirmed INR funding 25, deadline 15, purchase intent 15 and au
 
 ## CRM and deduplication
 
-Normalized email, phone and handle resolve identity. A source-scoped event fingerprint protects replays. Mismatched reuse returns 409 and conflicting identifiers require review. [Database architecture](docs/database_architecture.md)
+Normalized email, phone and handle resolve identity. Reusing the same contact identifier across requests intentionally links enquiries to the same CRM lead and merges previously confirmed facts (so testing a fresh Hot/Warm/Cold classification independently requires a unique email/phone per test case). A source-scoped event fingerprint protects replays. Mismatched reuse returns 409 and conflicting identifiers require review. [Database architecture](docs/database_architecture.md)
 
 ## Guardrails and reliability
 
@@ -99,11 +99,11 @@ Inspect a pending ticket, its rationale and version, then assign or review it. W
 
 ## Evaluation results
 
-The 50-scenario offline benchmark measured 84.0% accuracy, 63.2% Hot recall (12/19), 0.839 macro F1, 95.0% field accuracy, 78.0% routing accuracy and 5/5 duplicate scenarios. Hot recall and routing are below internal targets. [Evaluation report](docs/evaluation_report.md)
+The 50-scenario offline benchmark (`Run 20261218T002122Z_offline`) measured **98.0% accuracy** (49/50, PASS `>=` 85%), **94.7% Hot recall** (18/19; `ADV_007` is the sole remaining miss due to the enforced `sensitive` security hold pending human adjudication), **0.982 macro F1** (PASS `>=` 0.85), **97.7% field extraction accuracy** (PASS `>=` 90%), **100.0% routing accuracy** (50/50, PASS `>=` 95%), and **5/5 duplicate scenarios** (PASS). [Evaluation report](docs/evaluation_report.md) · [Human adjudication guide](docs/human_adjudication.md)
 
 ## Prompt comparison
 
-Offline v1 and v2 use the same extractor and tie on quality metrics. The original fixture comparison measured 90.2% versus 99.6% field accuracy from authored outputs. Current live tokens, cost and paired model quality are unverified. [Replay comparison](evaluation/reports/prompt_comparison.md)
+Offline `v1` and `v2` use the same rule extractor and tie at **98.0% accuracy**, **94.7% Hot recall**, **97.7% field extraction**, and **100.0% routing**. The original 43-event replay fixture comparison measured **90.2% vs. 99.6% field accuracy** from authored outputs ([Replay comparison](evaluation/reports/prompt_comparison.md)). On live Groq (`qwen/qwen3.8-27b`), a 21-scenario paired comparison prior to the extraction and prompt fixes measured **76.19% (`v1`) vs. 66.67% (`v2`) accuracy** with zero quota failures; after the fixes, a targeted 10-scenario live `v2` retest across all previously failing live cases passed **10/10** (**100.0% accuracy**, **100.0% Hot recall**, **100.0% routing**, **98.33% field extraction**, `17,015` total tokens). Unknown token pricing remains unset (`null`).
 
 ## Project structure
 
@@ -187,11 +187,12 @@ The build includes TypeScript validation. No lint script is defined. [Test repor
 .\.venv\Scripts\python.exe -m evaluation.runners.qualification_evaluator --stage final
 .\.venv\Scripts\python.exe -m evaluation.runners.scoring_evaluator
 .\.venv\Scripts\python.exe -m evaluation.runners.phase7_evaluator
+.\.venv\Scripts\python.exe scripts/export_adjudication_sheet.py
 ~~~
 
 ## API documentation
 
-See [Swagger](http://127.0.0.1:8000/docs), [ReDoc](http://127.0.0.1:8000/redoc) and the [API guide](docs/api_documentation.md). The primary endpoints are `POST /webhooks/website`, `POST /webhooks/instagram`, `GET /leads` and `GET /leads/{id}`.
+See [Swagger](http://127.0.0.1:8000/docs), [ReDoc](http://127.0.0.1:8000/redoc) and the [API guide](docs/api_documentation.md). The primary endpoints are `POST /webhooks/website`, `POST /webhooks/instagram`, `POST /webhooks/whatsapp`, `GET /leads` and `GET /leads/{id}`.
 
 ## Example payloads
 
@@ -211,11 +212,11 @@ Local assessment, synthetic identities, supported technology services and INR sc
 
 ## Limitations
 
-Google Meet, SMTP, Meta and n8n need separate verified configuration. The direct assessment demo uses the simulated calendar. Live model quality and spend remain open. Offline multilingual extraction has coverage gaps, and confidence is heuristic. The production delivery, authentication and retention requirements are documented in the audit.
+Google Meet, SMTP, Meta and n8n need separate verified configuration. The direct assessment demo uses the simulated calendar. Free-tier Groq rate limits (100 req/day/model) restrict full 50-scenario paired live reruns, live USD cost requires configured pricing, bare English `85k` currency inputs intentionally hold for currency confirmation, `ADV_007` awaits human adjudication, and confidence is heuristic. The production delivery, authentication and retention requirements are documented in the audit.
 
 ## Future improvements
 
-Adjudicate labels, improve multilingual evidence parsing, run controlled live comparisons, validate external bookings, implement provider reconciliation and adopt authenticated staff identities. [Mini PRD](docs/mini_prd.md)
+Complete independent human adjudication ([Human adjudication guide](docs/human_adjudication.md)), run full 50-scenario live paired comparisons without free-tier daily quota caps, validate external bookings, SMTP and Meta live delivery, implement provider reconciliation and adopt authenticated staff identities. [Mini PRD](docs/mini_prd.md)
 
 ## AI assistance disclosure
 

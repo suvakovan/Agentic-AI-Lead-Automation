@@ -1,15 +1,15 @@
 # Phase 6 Scoring Evaluation Report
 
-Generated: `2026-12-17T14:04:22.304106+00:00` | Rubric: `v1.0.0` (`b26a38c43ac8`)
+Generated: `2026-12-18T00:23:08.825650+00:00` | Rubric: `v1.0.0` (`b26a38c43ac8`)
 
 ## 1. Evaluation Summary (Development Dataset: 39 unique leads, 43 total events)
 
 | View | Mode | Accuracy | Macro F1 | Hot Prec | Hot Recall | Routing Acc | Avg Latency (ms) |
 |---|---|---:|---:|---:|---:|---:|---:|
-| Scoring-Only | Deterministic | 98.4% | 0.976 | 100.0% | 91.7% | 98.4% | 0.251 |
-| End-to-End | Replay (v2 fixtures) | 96.7% | 0.961 | 100.0% | 91.7% | 93.4% | 454.292 |
-| End-to-End | Offline (rule parser) | 96.7% | 0.961 | 100.0% | 91.7% | 96.7% | 453.925 |
-| Holdout Scoring-Only | Deterministic (12 unique) | 100.0% | 0.667 | 100.0% | 100.0% | 100.0% | 0.285 |
+| Scoring-Only | Deterministic | 98.4% | 0.976 | 100.0% | 91.7% | 98.4% | 0.487 |
+| End-to-End | Replay (v2 fixtures) | 96.7% | 0.961 | 100.0% | 91.7% | 93.4% | 458.759 |
+| End-to-End | Offline (rule parser) | 96.7% | 0.961 | 100.0% | 91.7% | 96.7% | 475.205 |
+| Holdout Scoring-Only | Deterministic (12 unique) | 100.0% | 0.667 | 100.0% | 100.0% | 100.0% | 0.161 |
 
 ## 2. Confusion Matrix — Scoring-Only (Development)
 

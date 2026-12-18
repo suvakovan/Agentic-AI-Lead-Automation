@@ -4,7 +4,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from time import perf_counter
+from time import perf_counter, sleep
 
 from app.config import Settings, load_settings
 from app.engine import Conflict, Engine
@@ -43,6 +43,7 @@ def evaluate_variant(
     mode: str,
     inputs: list[dict],
     labels: dict[str, dict],
+    delay_seconds: float = 0.0,
 ) -> dict:
     cfg = load_settings() if mode == "live" else Settings(mode=mode, prompt_version=prompt_version, llm_max_attempts=3)
     if mode == "live":
@@ -172,6 +173,13 @@ def evaluate_variant(
                 "error": err_msg,
                 "passed": passed,
             })
+        if (
+            delay_seconds > 0
+            and mode == "live"
+            and idx < len(inputs)
+            and any(m.get("provider") not in (None, "replay", "policy") for m in event_metadata)
+        ):
+            sleep(delay_seconds)
 
     total_time = round(perf_counter() - t_start, 3)
     return {
@@ -200,6 +208,7 @@ def run_benchmark(
     prompts: tuple[str, ...] = ("v1", "v2"),
     limit: int | None = None,
     results_dir: Path | None = None,
+    delay_seconds: float = 0.0,
 ) -> dict:
     inputs, labels, manifest = load_benchmark(limit=limit, validate_full=(limit is None))
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + f"_{mode}"
@@ -208,7 +217,13 @@ def run_benchmark(
 
     variants = {}
     for pv in prompts:
-        variants[pv] = evaluate_variant(prompt_version=pv, mode=mode, inputs=inputs, labels=labels)
+        variants[pv] = evaluate_variant(
+            prompt_version=pv,
+            mode=mode,
+            inputs=inputs,
+            labels=labels,
+            delay_seconds=delay_seconds,
+        )
         (out_base / f"predictions_{pv}.jsonl").write_text(
             "\n".join(json.dumps(r, ensure_ascii=False) for r in variants[pv]["records"]) + "\n",
             "utf8",

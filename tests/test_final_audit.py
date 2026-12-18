@@ -17,7 +17,7 @@ from app.main import create
 from app.scheduling.availability import AvailabilityConfig
 from app.scheduling.booking_service import BookingService
 from app.scheduling.calendar_provider import CalendarEventResult
-from app.schema import Website
+from app.schema import Website, normalize
 from evaluation.dataset_loader import load_benchmark
 from evaluation.runner import evaluate_variant
 
@@ -147,4 +147,33 @@ class FinalAuditTests(TestCase):
                     response = client.post(f"/api/v1/meetings/999/{action}", json=body,
                                            headers={"Authorization":f"Bearer {token}"})
                     self.assertEqual(response.status_code, 404)
+
+    def test_evidence_and_routing_regression_fixes(self):
+        with TemporaryDirectory() as tmp:
+            eng = Engine(Path(tmp) / "audit.db", Extractor(mode="offline", settings=Settings()))
+            cases = (
+                ("hot-site-target", "I am the founder of a retail company. We need an AI chatbot for our website within 20 days. Our approved budget is Rs 150000.", "Hot", "invite"),
+                ("hot-vendor-contracts", "We require a mobile application for field staff within 25 days. Budget is INR 250000 and I approve vendor contracts.", "Hot", "invite"),
+                ("hot-noisy-lakh", "Need mob app asap buget 2L approved by founder in 14 days.", "Hot", "invite"),
+                ("hot-hinglish-lakh", "Mujhe ecommerce website chahiye, budget 1 lakh hai, 20 din mein complete karna hai.", "Hot", "invite"),
+                ("hot-tanglish-locale", "Enaku business ku AI chatbot venum, budget 80k, 20 days la mudikanum.", "Hot", "invite"),
+                ("hot-pune-locale", "Hi team, we are expanding our Pune warehouse and want workflow automation to sync orders, budget 70k in 25 days, I am the owner.", "Hot", "invite"),
+                ("cold-templates", "Looking for free website templates to download.", "Cold", "park"),
+                ("cold-other-offer", "Do you offer logo and graphic design only?", "Cold", "park"),
+                ("cold-brochure", "Promoting our digital marketing agency partnership. Check our brochure.", "Cold", "park"),
+                ("cold-seo-spam", "Buy cheap SEO backlinks and get #1 Google ranking today! Limited offer!", "Cold", "park"),
+                ("amb-no-budget-split", "We have a budget of INR 100000 or maybe no budget for a website.", "Warm", "review"),
+                ("amb-multi-service", "We need a website and a chatbot for support.", "Warm", "review"),
+                ("amb-english-bare-k", "Need a website in 5 days. Budget 85k.", "Warm", "review"),
+            )
+            for sid, msg, exp_score, exp_route in cases:
+                with self.subTest(sid=sid):
+                    rec = eng.ingest(Website(submission_id=sid, form={"email": f"{sid}@example.test", "message": msg}))
+                    self.assertEqual((rec["score"], rec["decision"]["route"]), (exp_score, exp_route))
+
+            ext = Extractor(mode="offline", settings=Settings())
+            q_owner = ext.qualify(normalize(Website(submission_id="ceo", form={"message": "I am the CEO of Kaveri Logistics. We need AI workflow automation in 15 days. Budget INR 120000 confirmed."})))
+            self.assertEqual((q_owner.facts.company, q_owner.facts.budget_inr), ("Kaveri Logistics", 120000))
+            q_biz = ext.qualify(normalize(Website(submission_id="biz-owner", form={"message": "We need an e-commerce website within three weeks. Our approved budget is ₹1.8 lakh. I am the business owner and can approve the project this week."})))
+            self.assertEqual((q_biz.facts.role, q_biz.facts.budget_inr), ("decision_maker", 180000))
 

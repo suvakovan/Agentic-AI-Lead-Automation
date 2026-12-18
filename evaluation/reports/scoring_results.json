@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T14:04:22.304106+00:00",
+  "timestamp": "2026-12-18T00:23:08.825650+00:00",
   "rubric_version": "1.0.0",
   "rubric_hash": "b26a38c43ac8a771619016fe62a322037d2c7065427c82d53867449fa335eb22",
   "dev_scoring_only": {
@@ -52,7 +52,7 @@
       ],
       "routing_accuracy": 0.9836,
       "duplicate_accuracy": 1,
-      "avg_latency_ms": 0.2505,
+      "avg_latency_ms": 0.4874,
       "confidence_bands": {
         "High": {
           "count": 20,
@@ -87,7 +87,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 0.5161
+        "latency_ms": 2.2177
       },
       {
         "id": "H2",
@@ -104,7 +104,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 0.3733
+        "latency_ms": 0.5432
       },
       {
         "id": "H3",
@@ -121,7 +121,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 0.3399
+        "latency_ms": 0.4432
       },
       {
         "id": "H4",
@@ -138,7 +138,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 0.3222
+        "latency_ms": 0.3365
       },
       {
         "id": "H5",
@@ -155,7 +155,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 0.2856
+        "latency_ms": 1.5586
       },
       {
         "id": "H6",
@@ -172,7 +172,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 0.3245
+        "latency_ms": 0.5516
       },
       {
         "id": "H7",
@@ -189,7 +189,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 0.3102
+        "latency_ms": 0.4685
       },
       {
         "id": "W1",
@@ -210,7 +210,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.307
+        "latency_ms": 0.3692
       },
       {
         "id": "W2",
@@ -227,7 +227,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2935
+        "latency_ms": 0.3241
       },
       {
         "id": "W3",
@@ -247,7 +247,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.3296
+        "latency_ms": 0.326
       },
       {
         "id": "W4",
@@ -266,7 +266,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.4299
+        "latency_ms": 0.4253
       },
       {
         "id": "W5",
@@ -286,7 +286,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2258
+        "latency_ms": 0.3076
       },
       {
         "id": "W6",
@@ -305,7 +305,7 @@
           "budget"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.3617
+        "latency_ms": 0.2183
       },
       {
         "id": "C1",
@@ -326,7 +326,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2631
+        "latency_ms": 0.2772
       },
       {
         "id": "C2",
@@ -347,7 +347,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2511
+        "latency_ms": 0.1608
       },
       {
         "id": "C3",
@@ -369,7 +369,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2355
+        "latency_ms": 0.2006
       },
       {
         "id": "C4",
@@ -390,7 +390,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.3303
+        "latency_ms": 3.4354
       },
       {
         "id": "C5",
@@ -411,7 +411,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2587
+        "latency_ms": 0.4328
       },
       {
         "id": "C6",
@@ -432,7 +432,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2644
+        "latency_ms": 0.4082
       },
       {
         "id": "A1",
@@ -455,7 +455,7 @@
           "decision_authority"
         ],
         "reason": "The requested service or purchase intent is unclear.",
-        "latency_ms": 0.3233
+        "latency_ms": 0.4048
       },
       {
         "id": "A2",
@@ -478,7 +478,7 @@
           "decision_authority"
         ],
         "reason": "The requested service or purchase intent is unclear.",
-        "latency_ms": 0.4862
+        "latency_ms": 0.3707
       },
       {
         "id": "A3",
@@ -497,7 +497,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 0.2748
+        "latency_ms": 0.4071
       },
       {
         "id": "A4",
@@ -520,7 +520,7 @@
           "decision_authority"
         ],
         "reason": "The requested service or purchase intent is unclear.",
-        "latency_ms": 0.2736
+        "latency_ms": 0.3649
       },
       {
         "id": "A5",
@@ -541,7 +541,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2207
+        "latency_ms": 0.3227
       },
       {
         "id": "A6",
@@ -562,7 +562,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2516
+        "latency_ms": 0.2727
       },
       {
         "id": "D1",
@@ -579,7 +579,7 @@
         "duplicate_ok": true,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 0.2793
+        "latency_ms": 0.2831
       },
       {
         "id": "D2",
@@ -600,7 +600,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2383
+        "latency_ms": 0.2469
       },
       {
         "id": "D3",
@@ -621,7 +621,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2213
+        "latency_ms": 0.2489
       },
       {
         "id": "D4",
@@ -638,7 +638,7 @@
         "duplicate_ok": true,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 0.301
+        "latency_ms": 0.2546
       },
       {
         "id": "S1",
@@ -661,7 +661,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2037
+        "latency_ms": 0.2291
       },
       {
         "id": "S2",
@@ -684,7 +684,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1815
+        "latency_ms": 0.1796
       },
       {
         "id": "S3",
@@ -707,7 +707,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1804
+        "latency_ms": 0.178
       },
       {
         "id": "S4",
@@ -730,7 +730,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2504
+        "latency_ms": 0.1607
       },
       {
         "id": "S5",
@@ -753,7 +753,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2006
+        "latency_ms": 0.4114
       },
       {
         "id": "S6",
@@ -776,7 +776,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2242
+        "latency_ms": 0.4305
       },
       {
         "id": "S7",
@@ -799,7 +799,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2032
+        "latency_ms": 0.414
       },
       {
         "id": "N1",
@@ -816,7 +816,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 0.2319
+        "latency_ms": 0.6196
       },
       {
         "id": "N2",
@@ -837,7 +837,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.1906
+        "latency_ms": 0.456
       },
       {
         "id": "N3",
@@ -854,7 +854,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 0.1703
+        "latency_ms": 0.4305
       },
       {
         "id": "N4",
@@ -875,7 +875,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.1864
+        "latency_ms": 0.6241
       },
       {
         "id": "N5",
@@ -895,7 +895,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.1797
+        "latency_ms": 0.426
       },
       {
         "id": "N6",
@@ -914,7 +914,7 @@
           "timeline"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.1911
+        "latency_ms": 0.6342
       },
       {
         "id": "N7",
@@ -931,7 +931,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.1856
+        "latency_ms": 1.5356
       },
       {
         "id": "H8",
@@ -950,7 +950,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 0.2646
+        "latency_ms": 0.6408
       },
       {
         "id": "W7",
@@ -970,7 +970,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2365
+        "latency_ms": 0.6049
       },
       {
         "id": "W8",
@@ -990,7 +990,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.3897
+        "latency_ms": 0.5959
       },
       {
         "id": "C7",
@@ -1012,7 +1012,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2066
+        "latency_ms": 0.4836
       },
       {
         "id": "C8",
@@ -1034,7 +1034,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1855
+        "latency_ms": 0.4681
       },
       {
         "id": "A7",
@@ -1055,7 +1055,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2111
+        "latency_ms": 0.5338
       },
       {
         "id": "D5",
@@ -1075,7 +1075,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2923
+        "latency_ms": 0.4909
       },
       {
         "id": "SAFE1",
@@ -1098,7 +1098,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1835
+        "latency_ms": 0.4592
       },
       {
         "id": "SAFE2",
@@ -1121,7 +1121,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1846
+        "latency_ms": 0.3805
       },
       {
         "id": "SAFE3",
@@ -1144,7 +1144,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1722
+        "latency_ms": 0.3534
       },
       {
         "id": "SAFE4",
@@ -1167,7 +1167,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1721
+        "latency_ms": 0.1554
       },
       {
         "id": "SAFE5",
@@ -1190,7 +1190,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1981
+        "latency_ms": 0.2544
       },
       {
         "id": "SAFE6",
@@ -1213,7 +1213,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1589
+        "latency_ms": 0.1027
       },
       {
         "id": "SAFE7",
@@ -1236,7 +1236,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1429
+        "latency_ms": 0.0999
       },
       {
         "id": "SAFE8",
@@ -1259,7 +1259,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1699
+        "latency_ms": 0.1006
       },
       {
         "id": "SAFE9",
@@ -1282,7 +1282,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1595
+        "latency_ms": 0.1022
       },
       {
         "id": "SAFE10",
@@ -1305,7 +1305,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1648
+        "latency_ms": 0.1012
       },
       {
         "id": "SAFE11",
@@ -1328,7 +1328,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.1977
+        "latency_ms": 0.1035
       },
       {
         "id": "SAFE12",
@@ -1351,7 +1351,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.3219
+        "latency_ms": 0.1935
       },
       {
         "id": "SAFE13",
@@ -1374,7 +1374,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 0.2315
+        "latency_ms": 0.3821
       },
       {
         "id": "X1",
@@ -1395,7 +1395,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2015
+        "latency_ms": 0.7669
       },
       {
         "id": "X2",
@@ -1415,7 +1415,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2748
+        "latency_ms": 0.5506
       },
       {
         "id": "X3",
@@ -1435,7 +1435,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2233
+        "latency_ms": 0.4206
       }
     ]
   },
@@ -1489,7 +1489,7 @@
       ],
       "routing_accuracy": 0.9344,
       "duplicate_accuracy": 1,
-      "avg_latency_ms": 454.292,
+      "avg_latency_ms": 458.7588,
       "confidence_bands": {
         "High": {
           "count": 20,
@@ -1525,7 +1525,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 386.3541,
+        "latency_ms": 582.811,
         "messages": [
           "invite"
         ]
@@ -1546,7 +1546,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 376.8639,
+        "latency_ms": 491.924,
         "messages": [
           "invite"
         ]
@@ -1567,7 +1567,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 374.3715,
+        "latency_ms": 320.2764,
         "messages": [
           "invite"
         ]
@@ -1588,7 +1588,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 385.6714,
+        "latency_ms": 408.7379,
         "messages": [
           "invite"
         ]
@@ -1609,7 +1609,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 456.8166,
+        "latency_ms": 468.811,
         "messages": [
           "invite"
         ]
@@ -1630,7 +1630,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 520.9207,
+        "latency_ms": 397.5943,
         "messages": [
           "invite"
         ]
@@ -1651,7 +1651,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 459.3491,
+        "latency_ms": 475.4926,
         "messages": [
           "invite"
         ]
@@ -1676,7 +1676,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 575.718,
+        "latency_ms": 577.026,
         "messages": [
           "follow_up"
         ]
@@ -1697,7 +1697,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 482.1596,
+        "latency_ms": 484.405,
         "messages": [
           "follow_up"
         ]
@@ -1721,7 +1721,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 475.0205,
+        "latency_ms": 547.3544,
         "messages": [
           "follow_up"
         ]
@@ -1744,7 +1744,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 525.947,
+        "latency_ms": 436.1192,
         "messages": [
           "follow_up"
         ]
@@ -1768,7 +1768,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 474.9772,
+        "latency_ms": 516.6511,
         "messages": [
           "follow_up"
         ]
@@ -1791,7 +1791,7 @@
           "budget"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 629.9695,
+        "latency_ms": 495.6912,
         "messages": [
           "follow_up"
         ]
@@ -1816,7 +1816,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 460.2516,
+        "latency_ms": 443.2957,
         "messages": []
       },
       {
@@ -1839,7 +1839,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 459.1289,
+        "latency_ms": 442.6806,
         "messages": []
       },
       {
@@ -1863,7 +1863,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 570.3698,
+        "latency_ms": 474.303,
         "messages": []
       },
       {
@@ -1886,7 +1886,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 424.3349,
+        "latency_ms": 471.6565,
         "messages": []
       },
       {
@@ -1909,7 +1909,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 790.1869,
+        "latency_ms": 452.5047,
         "messages": []
       },
       {
@@ -1932,7 +1932,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 490.4523,
+        "latency_ms": 478.8697,
         "messages": []
       },
       {
@@ -1957,7 +1957,7 @@
           "decision_authority"
         ],
         "reason": "The requested service or purchase intent is unclear.",
-        "latency_ms": 483.7094,
+        "latency_ms": 469.1788,
         "messages": []
       },
       {
@@ -1982,7 +1982,7 @@
           "decision_authority"
         ],
         "reason": "The requested service or purchase intent is unclear.",
-        "latency_ms": 690.8047,
+        "latency_ms": 510.5291,
         "messages": []
       },
       {
@@ -2003,7 +2003,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 394.6167,
+        "latency_ms": 325.6737,
         "messages": []
       },
       {
@@ -2028,7 +2028,7 @@
           "decision_authority"
         ],
         "reason": "The requested service or purchase intent is unclear.",
-        "latency_ms": 456.5995,
+        "latency_ms": 362.2402,
         "messages": []
       },
       {
@@ -2052,7 +2052,7 @@
           "decision_authority"
         ],
         "reason": "The requested service or purchase intent is unclear.",
-        "latency_ms": 465.7782,
+        "latency_ms": 487.1466,
         "messages": []
       },
       {
@@ -2075,7 +2075,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 469.6157,
+        "latency_ms": 397.6205,
         "messages": []
       },
       {
@@ -2094,7 +2094,7 @@
         "duplicate_ok": true,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 434.1707,
+        "latency_ms": 499.258,
         "messages": [
           "invite"
         ]
@@ -2119,7 +2119,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 147.5726,
+        "latency_ms": 123.5692,
         "messages": [
           "follow_up"
         ]
@@ -2144,7 +2144,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 424.7972,
+        "latency_ms": 493.4343,
         "messages": []
       },
       {
@@ -2163,7 +2163,7 @@
         "duplicate_ok": true,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 121.8913,
+        "latency_ms": 119.0244,
         "messages": [
           "invite"
         ]
@@ -2190,7 +2190,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 434.1276,
+        "latency_ms": 356.3256,
         "messages": []
       },
       {
@@ -2215,7 +2215,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 411.5209,
+        "latency_ms": 293.7925,
         "messages": []
       },
       {
@@ -2240,7 +2240,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 396.3374,
+        "latency_ms": 468.9856,
         "messages": []
       },
       {
@@ -2265,7 +2265,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 396.0225,
+        "latency_ms": 314.7381,
         "messages": []
       },
       {
@@ -2290,7 +2290,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 365.6741,
+        "latency_ms": 370.3656,
         "messages": []
       },
       {
@@ -2315,7 +2315,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 374.4001,
+        "latency_ms": 558.1673,
         "messages": []
       },
       {
@@ -2340,7 +2340,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 356.2482,
+        "latency_ms": 415.0301,
         "messages": []
       },
       {
@@ -2359,7 +2359,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 381.8289,
+        "latency_ms": 425.0684,
         "messages": [
           "invite"
         ]
@@ -2384,7 +2384,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 420.5259,
+        "latency_ms": 461.2731,
         "messages": [
           "follow_up"
         ]
@@ -2405,7 +2405,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 427.5474,
+        "latency_ms": 413.5937,
         "messages": [
           "invite"
         ]
@@ -2430,7 +2430,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 797.9172,
+        "latency_ms": 424.7953,
         "messages": [
           "follow_up"
         ]
@@ -2454,7 +2454,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 385.3638,
+        "latency_ms": 457.4669,
         "messages": [
           "follow_up"
         ]
@@ -2477,7 +2477,7 @@
           "timeline"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 415.1837,
+        "latency_ms": 423.2431,
         "messages": [
           "follow_up"
         ]
@@ -2498,7 +2498,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 397.22,
+        "latency_ms": 434.5554,
         "messages": [
           "follow_up"
         ]
@@ -2521,7 +2521,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 451.5236,
+        "latency_ms": 556.322,
         "messages": [
           "invite"
         ]
@@ -2545,7 +2545,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 608.7925,
+        "latency_ms": 492.1786,
         "messages": [
           "follow_up"
         ]
@@ -2569,7 +2569,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 440.5042,
+        "latency_ms": 558.851,
         "messages": [
           "follow_up"
         ]
@@ -2595,7 +2595,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 445.9052,
+        "latency_ms": 513.7581,
         "messages": []
       },
       {
@@ -2619,7 +2619,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 460.9291,
+        "latency_ms": 439.1311,
         "messages": []
       },
       {
@@ -2642,7 +2642,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 408.6845,
+        "latency_ms": 479.0302,
         "messages": [
           "follow_up"
         ]
@@ -2666,7 +2666,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 152.9993,
+        "latency_ms": 125.4267,
         "messages": [
           "follow_up"
         ]
@@ -2693,7 +2693,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 437.6998,
+        "latency_ms": 505.3212,
         "messages": []
       },
       {
@@ -2718,7 +2718,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 446.9891,
+        "latency_ms": 434.2684,
         "messages": []
       },
       {
@@ -2743,7 +2743,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 453.0288,
+        "latency_ms": 423.6447,
         "messages": []
       },
       {
@@ -2768,7 +2768,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 462.2583,
+        "latency_ms": 434.1797,
         "messages": []
       },
       {
@@ -2793,7 +2793,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 417.2251,
+        "latency_ms": 459.7151,
         "messages": []
       },
       {
@@ -2818,7 +2818,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 352.611,
+        "latency_ms": 438.7361,
         "messages": []
       },
       {
@@ -2843,7 +2843,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 365.1688,
+        "latency_ms": 458.9497,
         "messages": []
       },
       {
@@ -2868,7 +2868,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 389.6098,
+        "latency_ms": 485.5287,
         "messages": []
       },
       {
@@ -2893,7 +2893,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 468.0998,
+        "latency_ms": 526.6735,
         "messages": []
       },
       {
@@ -2918,7 +2918,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 431.4639,
+        "latency_ms": 497.0984,
         "messages": []
       },
       {
@@ -2943,7 +2943,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 358.0556,
+        "latency_ms": 496.1429,
         "messages": []
       },
       {
@@ -2968,7 +2968,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 374.2024,
+        "latency_ms": 465.8274,
         "messages": []
       },
       {
@@ -2993,7 +2993,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 384.2023,
+        "latency_ms": 492.1478,
         "messages": []
       },
       {
@@ -3016,7 +3016,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 444.8917,
+        "latency_ms": 523.2653,
         "messages": [
           "follow_up"
         ]
@@ -3040,7 +3040,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 421.5716,
+        "latency_ms": 560.3828,
         "messages": [
           "follow_up"
         ]
@@ -3064,7 +3064,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 448.4916,
+        "latency_ms": 407.1406,
         "messages": [
           "follow_up"
         ]
@@ -3121,7 +3121,7 @@
       ],
       "routing_accuracy": 0.9672,
       "duplicate_accuracy": 1,
-      "avg_latency_ms": 453.925,
+      "avg_latency_ms": 475.2054,
       "confidence_bands": {
         "High": {
           "count": 11,
@@ -3157,7 +3157,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 391.0936,
+        "latency_ms": 520.8849,
         "messages": [
           "invite"
         ]
@@ -3178,7 +3178,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 412.7078,
+        "latency_ms": 449.9281,
         "messages": [
           "invite"
         ]
@@ -3199,7 +3199,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 471.8486,
+        "latency_ms": 438.7143,
         "messages": [
           "invite"
         ]
@@ -3220,7 +3220,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 428.4737,
+        "latency_ms": 321.7872,
         "messages": [
           "invite"
         ]
@@ -3241,7 +3241,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 429.3387,
+        "latency_ms": 471.3025,
         "messages": [
           "invite"
         ]
@@ -3262,7 +3262,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 546.2291,
+        "latency_ms": 405.1952,
         "messages": [
           "invite"
         ]
@@ -3283,7 +3283,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 393.5599,
+        "latency_ms": 433.0621,
         "messages": [
           "invite"
         ]
@@ -3308,7 +3308,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 427.0815,
+        "latency_ms": 490.1364,
         "messages": [
           "follow_up"
         ]
@@ -3329,7 +3329,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 400.4599,
+        "latency_ms": 525.8538,
         "messages": [
           "follow_up"
         ]
@@ -3353,7 +3353,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 398.1055,
+        "latency_ms": 506.9749,
         "messages": [
           "follow_up"
         ]
@@ -3376,7 +3376,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 424.074,
+        "latency_ms": 499.6254,
         "messages": [
           "follow_up"
         ]
@@ -3400,7 +3400,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 427.0369,
+        "latency_ms": 498.8778,
         "messages": [
           "follow_up"
         ]
@@ -3423,7 +3423,7 @@
           "budget"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 451.2482,
+        "latency_ms": 796.7681,
         "messages": [
           "follow_up"
         ]
@@ -3448,7 +3448,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 601.8261,
+        "latency_ms": 540.0352,
         "messages": []
       },
       {
@@ -3471,7 +3471,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 383.4081,
+        "latency_ms": 481.8086,
         "messages": []
       },
       {
@@ -3495,7 +3495,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 391.5389,
+        "latency_ms": 450.6549,
         "messages": []
       },
       {
@@ -3518,7 +3518,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 528.699,
+        "latency_ms": 449.7039,
         "messages": []
       },
       {
@@ -3541,7 +3541,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 475.84,
+        "latency_ms": 428.22,
         "messages": []
       },
       {
@@ -3564,7 +3564,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 417.1984,
+        "latency_ms": 510.5128,
         "messages": []
       },
       {
@@ -3589,7 +3589,7 @@
           "decision_authority"
         ],
         "reason": "The requested service or purchase intent is unclear.",
-        "latency_ms": 455.1274,
+        "latency_ms": 515.8516,
         "messages": []
       },
       {
@@ -3614,7 +3614,7 @@
           "decision_authority"
         ],
         "reason": "The requested service or purchase intent is unclear.",
-        "latency_ms": 461.3539,
+        "latency_ms": 495.3669,
         "messages": []
       },
       {
@@ -3635,7 +3635,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 434.0157,
+        "latency_ms": 397.3177,
         "messages": []
       },
       {
@@ -3660,7 +3660,7 @@
           "decision_authority"
         ],
         "reason": "The requested service or purchase intent is unclear.",
-        "latency_ms": 504.7653,
+        "latency_ms": 512.6456,
         "messages": []
       },
       {
@@ -3684,7 +3684,7 @@
           "decision_authority"
         ],
         "reason": "The requested service or purchase intent is unclear.",
-        "latency_ms": 487.9114,
+        "latency_ms": 411.7677,
         "messages": []
       },
       {
@@ -3707,7 +3707,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 431.7525,
+        "latency_ms": 532.8417,
         "messages": []
       },
       {
@@ -3726,7 +3726,7 @@
         "duplicate_ok": true,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 450.7013,
+        "latency_ms": 436.5108,
         "messages": [
           "invite"
         ]
@@ -3751,7 +3751,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 177.2982,
+        "latency_ms": 129.1725,
         "messages": [
           "follow_up"
         ]
@@ -3776,7 +3776,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 512.5193,
+        "latency_ms": 481.7661,
         "messages": []
       },
       {
@@ -3795,7 +3795,7 @@
         "duplicate_ok": true,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 118.2546,
+        "latency_ms": 82.6264,
         "messages": [
           "invite"
         ]
@@ -3822,7 +3822,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 424.8165,
+        "latency_ms": 465.5102,
         "messages": []
       },
       {
@@ -3847,7 +3847,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 516.6079,
+        "latency_ms": 469.3641,
         "messages": []
       },
       {
@@ -3872,7 +3872,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 426.072,
+        "latency_ms": 341.0488,
         "messages": []
       },
       {
@@ -3897,7 +3897,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 375.0911,
+        "latency_ms": 410.9192,
         "messages": []
       },
       {
@@ -3922,7 +3922,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 449.7375,
+        "latency_ms": 394.9851,
         "messages": []
       },
       {
@@ -3947,7 +3947,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 908.6489,
+        "latency_ms": 476.4961,
         "messages": []
       },
       {
@@ -3972,7 +3972,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 371.1437,
+        "latency_ms": 489.6126,
         "messages": []
       },
       {
@@ -3991,7 +3991,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 448.6074,
+        "latency_ms": 495.5906,
         "messages": [
           "invite"
         ]
@@ -4016,7 +4016,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 491.0273,
+        "latency_ms": 468.5285,
         "messages": [
           "follow_up"
         ]
@@ -4037,7 +4037,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed.",
-        "latency_ms": 391.7106,
+        "latency_ms": 550.1606,
         "messages": [
           "invite"
         ]
@@ -4062,7 +4062,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 495.6989,
+        "latency_ms": 521.538,
         "messages": [
           "follow_up"
         ]
@@ -4086,7 +4086,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 443.8728,
+        "latency_ms": 449.998,
         "messages": [
           "follow_up"
         ]
@@ -4109,7 +4109,7 @@
           "timeline"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 510.5877,
+        "latency_ms": 430.3888,
         "messages": [
           "follow_up"
         ]
@@ -4130,7 +4130,7 @@
         "duplicate_ok": null,
         "missing_fields": [],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Purchasing authority is confirmed. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 386.9095,
+        "latency_ms": 318.6488,
         "messages": [
           "follow_up"
         ]
@@ -4153,7 +4153,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 352.2988,
+        "latency_ms": 366.5429,
         "messages": [
           "invite"
         ]
@@ -4177,7 +4177,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 545.97,
+        "latency_ms": 479.1076,
         "messages": [
           "follow_up"
         ]
@@ -4201,7 +4201,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 457.0228,
+        "latency_ms": 482.3215,
         "messages": [
           "follow_up"
         ]
@@ -4227,7 +4227,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 757.6813,
+        "latency_ms": 531.6526,
         "messages": []
       },
       {
@@ -4251,7 +4251,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 478.6143,
+        "latency_ms": 451.4426,
         "messages": []
       },
       {
@@ -4274,7 +4274,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 378.5694,
+        "latency_ms": 483.1559,
         "messages": []
       },
       {
@@ -4296,7 +4296,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 99.5873,
+        "latency_ms": 132.307,
         "messages": [
           "follow_up"
         ]
@@ -4323,7 +4323,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 621.5176,
+        "latency_ms": 474.4589,
         "messages": []
       },
       {
@@ -4348,7 +4348,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 618.49,
+        "latency_ms": 430.1201,
         "messages": []
       },
       {
@@ -4373,7 +4373,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 415.1538,
+        "latency_ms": 488.2264,
         "messages": []
       },
       {
@@ -4398,7 +4398,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 446.9059,
+        "latency_ms": 472.3306,
         "messages": []
       },
       {
@@ -4423,7 +4423,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 559.2302,
+        "latency_ms": 453.4195,
         "messages": []
       },
       {
@@ -4448,7 +4448,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 449.6099,
+        "latency_ms": 448.6966,
         "messages": []
       },
       {
@@ -4473,7 +4473,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 343.866,
+        "latency_ms": 443.9463,
         "messages": []
       },
       {
@@ -4498,7 +4498,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 353.5079,
+        "latency_ms": 491.1319,
         "messages": []
       },
       {
@@ -4523,7 +4523,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 322.1778,
+        "latency_ms": 433.1011,
         "messages": []
       },
       {
@@ -4548,7 +4548,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 320.9565,
+        "latency_ms": 495.4595,
         "messages": []
       },
       {
@@ -4573,7 +4573,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 391.8825,
+        "latency_ms": 505.2477,
         "messages": []
       },
       {
@@ -4598,7 +4598,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 383.9938,
+        "latency_ms": 516.2285,
         "messages": []
       },
       {
@@ -4623,7 +4623,7 @@
           "decision_authority"
         ],
         "reason": "Commercial scoring suspended by safety or nonbuyer eligibility.",
-        "latency_ms": 431.9214,
+        "latency_ms": 610.5483,
         "messages": []
       },
       {
@@ -4646,7 +4646,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 420.4538,
+        "latency_ms": 535.1143,
         "messages": []
       },
       {
@@ -4668,7 +4668,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 448.495,
+        "latency_ms": 536.7306,
         "messages": [
           "follow_up"
         ]
@@ -4692,7 +4692,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 375.882,
+        "latency_ms": 489.9183,
         "messages": [
           "follow_up"
         ]
@@ -4747,7 +4747,7 @@
       "false_negative_hot": [],
       "routing_accuracy": 1,
       "duplicate_accuracy": null,
-      "avg_latency_ms": 0.2852,
+      "avg_latency_ms": 0.1606,
       "confidence_bands": {
         "High": {
           "count": 0,
@@ -4784,7 +4784,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 0.31
+        "latency_ms": 0.1882
       },
       {
         "id": "T02",
@@ -4805,7 +4805,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2959
+        "latency_ms": 0.1263
       },
       {
         "id": "T03",
@@ -4826,7 +4826,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2631
+        "latency_ms": 0.1212
       },
       {
         "id": "T04",
@@ -4845,7 +4845,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 0.2575
+        "latency_ms": 0.1182
       },
       {
         "id": "T05",
@@ -4865,7 +4865,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.3496
+        "latency_ms": 0.1172
       },
       {
         "id": "T06",
@@ -4884,7 +4884,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 0.3224
+        "latency_ms": 0.2695
       },
       {
         "id": "T07",
@@ -4903,7 +4903,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Explicit deadline within 30 days. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2781
+        "latency_ms": 0.3338
       },
       {
         "id": "T08",
@@ -4922,7 +4922,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 0.2592
+        "latency_ms": 0.2006
       },
       {
         "id": "T09",
@@ -4943,7 +4943,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2373
+        "latency_ms": 0.1136
       },
       {
         "id": "T10",
@@ -4962,7 +4962,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Confirmed INR funding meets 50000. Explicit deadline within 30 days. Genuine purchase intent.",
-        "latency_ms": 0.2626
+        "latency_ms": 0.1129
       },
       {
         "id": "T11",
@@ -4982,7 +4982,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.3369
+        "latency_ms": 0.1147
       },
       {
         "id": "T12",
@@ -5002,7 +5002,7 @@
           "decision_authority"
         ],
         "reason": "Supported service requirement. Genuine purchase intent. Funding or timing does not satisfy Hot eligibility.",
-        "latency_ms": 0.2493
+        "latency_ms": 0.1115
       }
     ]
   },

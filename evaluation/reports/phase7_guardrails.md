@@ -1,6 +1,6 @@
 # Phase 7 Guardrails Evaluation Report
 
-Generated: `2026-12-17T14:05:29.917340+00:00` | Mode: `deterministic_offline` (no live LLM calls)
+Generated: `2026-12-18T00:24:23.420577+00:00` | Mode: `deterministic_offline` (no live LLM calls)
 
 | Metric | Observed | Denominator | Rate |
 |---|---:|---:|---:|

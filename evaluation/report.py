@@ -88,9 +88,14 @@ def render_markdown(summary: dict, charts_rel: str) -> str:
         lines.append(
             f"| {pv} | {v['accuracy']:.1%} | {v['hot_precision']:.1%} | {v['hot_recall']:.1%} | {v['macro_f1']:.3f} | {v['field_extraction_accuracy']:.1%} | {v['routing_accuracy']:.1%} | {v['avg_latency_ms']:.2f} |"
         )
+    prompt_note = (
+        f"**Metric ranking (not a deployment recommendation):** `{summary['recommended_prompt']}`. Live prompt variants executed against the configured LLM provider with deterministic schema/evidence validation."
+        if summary["execution_mode"] == "live"
+        else f"**Metric ranking (not a deployment recommendation):** `{summary['recommended_prompt']}`. Offline extraction does not execute either prompt; tied offline results cannot demonstrate prompt quality. Replay uses authored frozen outputs, not fresh inference. A live comparison remains unverified."
+    )
     lines += [
         "",
-        f"**Metric ranking (not a deployment recommendation):** `{summary['recommended_prompt']}`. Offline extraction does not execute either prompt; tied offline results cannot demonstrate prompt quality. Replay uses authored frozen outputs, not fresh inference. A live comparison remains unverified.",
+        prompt_note,
         "",
         f"![Prompt Comparison]({charts_rel}/prompt_comparison.png)",
         "",
@@ -123,12 +128,17 @@ def render_markdown(summary: dict, charts_rel: str) -> str:
     ]
     for check in rel["checks"]:
         lines.append(f"- {check['test']}: {'PASS' if check['passed'] else 'FAIL'}. {check['detail']}.")
+    audit_note = (
+        "The separate qualification evaluator compares authored v1 and v2 replay outputs on the original 43-event split. See `evaluation/reports/prompt_comparison.md`; its denominator and inference mode differ from this benchmark."
+        if summary["execution_mode"] == "live"
+        else "The separate qualification evaluator compares authored v1 and v2 replay outputs on the original 43-event split. See `evaluation/reports/prompt_comparison.md`; its denominator and inference mode differ from this benchmark. Successful paired live inference remains unverified."
+    )
     lines += [
         "",
         "## 12. Audit improvements and limits",
         "The final audit corrected the classification numerator and counted duplicate actions by repeated message kind. A Warm clarification and a later, newly justified Hot invitation are distinct actions. The isolated smoke test no longer overwrites the public report. Remaining Hot misses and route mismatches require error analysis on separately adjudicated cases. These local latency measurements include application work but exclude network model latency in offline mode. No live cost is estimated without measured usage and configured prices.",
         "",
-        "The separate qualification evaluator compares authored v1 and v2 replay outputs on the original 43-event split. See `evaluation/reports/prompt_comparison.md`; its denominator and inference mode differ from this benchmark. Successful paired live inference remains unverified.",
+        audit_note,
         "",
         "## 13. Reproduction Commands",
         "```powershell",

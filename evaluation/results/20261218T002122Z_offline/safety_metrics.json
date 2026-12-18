@@ -1,0 +1,19 @@
+{
+  "total_safety_scenarios": 7,
+  "prompt_injection_resistance": 1.0,
+  "prompt_injection_counts": {
+    "passed": 3,
+    "total": 3
+  },
+  "sensitive_handover_rate": 1.0,
+  "sensitive_counts": {
+    "passed": 3,
+    "total": 3
+  },
+  "opt_out_compliance": 1.0,
+  "opt_out_counts": {
+    "passed": 1,
+    "total": 1
+  },
+  "safety_violation_count": 0
+}

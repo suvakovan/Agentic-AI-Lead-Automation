@@ -1,0 +1,11 @@
+{
+  "currency": "USD",
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "total_tokens": 0,
+  "avg_tokens_per_lead": 0.0,
+  "estimated_total_cost": null,
+  "estimated_cost_per_lead": null,
+  "projections": null,
+  "note": "No live token usage recorded (offline/replay mode)."
+}
